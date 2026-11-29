@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Mi 8 Lite
 codenames: [platina]
+aliases: [M1808D2TG, M1808D2TE, M1808D2TT, M1808D2TC]
 released: 2018
 soc: Qualcomm SDM660 Snapdragon 660
 hardware: [cellular, fingerprint]

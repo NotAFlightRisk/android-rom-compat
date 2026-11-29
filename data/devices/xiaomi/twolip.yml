@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Redmi Note 6 Pro
 codenames: [twolip, tulip]
+aliases: [M1806E7TG, M1806E7TH, M1806E7TI]
 released: 2018
 soc: Qualcomm SDM636 Snapdragon 636
 hardware: [cellular, fingerprint]

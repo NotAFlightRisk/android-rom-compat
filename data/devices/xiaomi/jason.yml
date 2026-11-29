@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Mi Note 3
 codenames: [jason]
+aliases: [MCE8, MCT8]
 released: 2017
 soc: Qualcomm SDM660 Snapdragon 660
 hardware: [cellular, fingerprint, nfc]

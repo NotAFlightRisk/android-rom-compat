@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: RN10 5G/10T/11SE/M3 Pro
-codenames: [camellia]
+codenames: [camellia, camellian]
+aliases: [Redmi Note 10 5G, Redmi Note 10T, Redmi Note 11SE 5G, POCO M3 Pro 5G, M2103K19G, M2103K19Y, M2103K19I, M2103K19C, M2103K19PG, M2103K19PY, M2103K19PI]
 hardware: [5g, cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

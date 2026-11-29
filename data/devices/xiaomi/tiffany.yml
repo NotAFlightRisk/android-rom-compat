@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Mi 5X
 codenames: [tiffany]
+aliases: [MDE2, MDT2]
 bootloader:
   unlock: unknown

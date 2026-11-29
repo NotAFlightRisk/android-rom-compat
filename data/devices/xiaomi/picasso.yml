@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Redmi K30 5G
 codenames: [picasso]
+aliases: [M2001G7AE, M2001G7AC]
 hardware: [5g, cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Mi A2 Lite
 codenames: [daisy]
+aliases: [M1805D1SG]
 bootloader:
   unlock: unknown

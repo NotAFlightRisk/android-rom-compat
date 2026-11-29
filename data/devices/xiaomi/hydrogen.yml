@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Mi Max
 codenames: [hydrogen]
+aliases: ["2016002", "2016001"]
 released: 2016
 soc: Qualcomm MSM8956 Snapdragon 650
 hardware: [cellular, fingerprint]

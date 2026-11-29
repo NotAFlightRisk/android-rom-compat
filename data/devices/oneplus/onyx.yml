@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: X
 codenames: [onyx]
+aliases: [E1000, E1001, E1003, E1005]
 released: 2015
 soc: Qualcomm MSM8974AC Snapdragon 801
 hardware: [cellular]

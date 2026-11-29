@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: 12X
 codenames: [psyche]
+aliases: [2112123AG, 2112123AC]
 hardware: [5g, cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

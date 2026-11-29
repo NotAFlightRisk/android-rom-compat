@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Mi 4c
 codenames: [libra]
+aliases: ["2015561", "2015562"]
 released: 2015
 soc: Qualcomm MSM8992 Snapdragon 808
 hardware: [cellular]

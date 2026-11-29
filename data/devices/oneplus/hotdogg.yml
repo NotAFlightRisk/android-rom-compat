@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: 7T Pro 5G Mclaren
 codenames: [hotdogg]
+aliases: [HD1925]
 hardware: [5g, cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

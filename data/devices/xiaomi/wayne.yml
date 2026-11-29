@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Mi 6X
 codenames: [wayne]
+aliases: [M1804D2SE, M1804D2ST, M1804D2SC]
 released: 2018
 soc: Qualcomm SDM660 Snapdragon 660
 hardware: [cellular, fingerprint]

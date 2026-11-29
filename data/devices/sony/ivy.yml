@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Xperia Z3+
 codenames: [ivy]
+aliases: [E6553, E6533]
 released: 2015
 soc: Qualcomm MSM8994 Snapdragon 810
 hardware: [cellular, nfc]

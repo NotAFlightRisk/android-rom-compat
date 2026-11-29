@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Redmi 9T
 codenames: [lime, pomelo, lemon]
+aliases: [Redmi 9 Power, Redmi Note 9 4G]
 hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

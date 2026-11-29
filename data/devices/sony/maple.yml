@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Xperia XZ Premium
 codenames: [maple]
+aliases: [G8141, G8142, G8188]
 hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown
