@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Fire HD 8 (2022)
+codenames: [raspite]
+aliases: [Fire HD 8 Plus (2022), Fire HD 8 (2024), KFRAWI, KFRAPWI, KFRASWI]
+released: 2022
+soc: MediaTek MT8169A
+type: tablet
+hardware: []
+bootloader:
+  unlock: no
+  notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.
+  source: https://wiki.lineageos.org/devices/raspite/install/variant1/

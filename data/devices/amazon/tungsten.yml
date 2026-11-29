@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Fire HD 10 (2023)
+codenames: [tungsten]
+aliases: [KFTUWI]
+released: 2023
+soc: MediaTek MT8186A
+type: tablet
+hardware: []
+bootloader:
+  unlock: no
+  notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.
+  source: https://wiki.lineageos.org/devices/tungsten/install/
