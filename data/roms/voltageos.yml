@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/rom.json
+name: VoltageOS
+description: AOSP-based ROM with GrapheneOS's sandboxed Google Play, which you install yourself, plus plenty of customisation.
+status: active
+base: aosp
+focus: [privacy, customisation]
+google: sandboxed
+app_store: none
+org: community
+security:
+  relockable_bootloader: false
+  verified_boot: false
+  patches: best-effort
+install: [recovery]
+root: false
+links:
+  website: https://www.voltageos.com
+  source: https://github.com/VoltageOS
+  community: https://t.me/voltageos
+features:
+  wallet: { status: broken, inferred: true, note: "Google says tap-to-pay doesn't run on custom ROMs or unlocked bootloaders", source: https://support.google.com/wallet/answer/12200245 }

@@ -12,7 +12,7 @@ const DAY = 24 * 60 * 60 * 1000;
 /** Android version from a build's SDK level, as in post-sdk-level=37 */
 export const androidOf = (metadata) => {
   const sdk = Number(metadata?.['post-sdk-level']);
-  return sdk >= 34 ? sdk - 20 : undefined;
+  return sdk >= 33 ? sdk - 20 : undefined;
 };
 
 /** A codename's variants (GAPPS, CORE, VANILLA, MICROG), newest build first */

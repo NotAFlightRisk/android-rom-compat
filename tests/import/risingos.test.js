@@ -18,6 +18,8 @@ const now = Date.parse('2026-11-17');
 test('Android comes from the SDK level the zip was built for', () => {
   assert.equal(androidOf({ 'post-sdk-level': '37' }), 17);
   assert.equal(androidOf({ 'post-sdk-level': '35' }), 15);
+  assert.equal(androidOf({ 'post-sdk-level': '33' }), 13);
+  assert.equal(androidOf({ 'post-sdk-level': '32' }), undefined);
   assert.equal(androidOf({}), undefined);
   assert.equal(androidOf(undefined), undefined);
 });
