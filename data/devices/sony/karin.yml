@@ -4,6 +4,6 @@ codenames: [karin]
 released: 2015
 soc: Qualcomm MSM8994 Snapdragon 810
 type: tablet
-hardware: [cellular]
+hardware: [cellular, nfc]
 bootloader:
   unlock: unknown

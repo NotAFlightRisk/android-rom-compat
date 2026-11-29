@@ -4,6 +4,6 @@ codenames: [flounder_lte]
 released: 2014
 soc: NVIDIA Tegra K1 (T124)
 type: tablet
-hardware: [cellular]
+hardware: [cellular, nfc]
 bootloader:
   unlock: unknown

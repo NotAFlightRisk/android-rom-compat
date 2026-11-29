@@ -4,5 +4,6 @@ codenames: [roth]
 released: 2013
 soc: NVIDIA Tegra 4 (T114)
 type: handheld
+hardware: []
 bootloader:
   unlock: unknown

@@ -4,5 +4,6 @@ codenames: [ytx703f]
 released: 2016
 soc: Qualcomm APQ8076 Snapdragon 652
 type: tablet
+hardware: []
 bootloader:
   unlock: unknown

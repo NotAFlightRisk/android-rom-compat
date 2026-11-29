@@ -4,6 +4,6 @@ codenames: [deb]
 released: 2013
 soc: Qualcomm MSM8960T Snapdragon S4 Pro
 type: tablet
-hardware: [cellular]
+hardware: [cellular, nfc]
 bootloader:
   unlock: unknown

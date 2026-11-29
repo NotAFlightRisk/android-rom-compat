@@ -5,5 +5,6 @@ aliases: [SM-P900]
 released: 2014
 soc: Samsung Exynos 5420
 type: tablet
+hardware: []
 bootloader:
   unlock: unknown

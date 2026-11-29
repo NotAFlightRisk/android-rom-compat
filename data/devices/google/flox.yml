@@ -4,6 +4,7 @@ codenames: [flox]
 released: 2013
 soc: Qualcomm MSM8960T Snapdragon S4 Pro
 type: tablet
+hardware: [nfc]
 bootloader:
   unlock: unknown
 relock:

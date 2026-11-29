@@ -4,5 +4,6 @@ codenames: [dragon]
 released: 2015
 soc: NVIDIA Tegra X1 (T210)
 type: tablet
+hardware: []
 bootloader:
   unlock: unknown

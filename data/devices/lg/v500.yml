@@ -4,5 +4,6 @@ codenames: [v500]
 released: 2013
 soc: Qualcomm APQ8064T Snapdragon 600
 type: tablet
+hardware: []
 bootloader:
   unlock: unknown

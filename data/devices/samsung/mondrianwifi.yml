@@ -4,5 +4,6 @@ codenames: [mondrianwifi]
 released: 2014
 soc: Qualcomm MSM8974 Snapdragon 800
 type: tablet
+hardware: []
 bootloader:
   unlock: unknown

@@ -1,5 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Redmi 4X
 codenames: [santoni]
+released: 2017
+soc: Qualcomm MSM8940 Snapdragon 435
+hardware: [cellular, fingerprint]
 bootloader:
   unlock: unknown

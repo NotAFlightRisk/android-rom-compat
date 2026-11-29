@@ -1,5 +1,9 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Tab A6 (SM-T580)
 codenames: [gtaxlwifi]
+aliases: [Galaxy Tab A 10.1 (2016), SM-T580]
+released: 2016
+type: tablet
+hardware: []
 bootloader:
   unlock: unknown
