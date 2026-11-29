@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Moto G51 5G
 codenames: [cypfq]
+hardware: [5g, cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

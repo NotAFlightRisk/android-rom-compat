@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Redmi 8A Series
 codenames: [olives]
+hardware: [cellular]
 bootloader:
   unlock: unknown

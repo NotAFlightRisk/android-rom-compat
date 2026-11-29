@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Galaxy A40
 codenames: [a40]
+hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

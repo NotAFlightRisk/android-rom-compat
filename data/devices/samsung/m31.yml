@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Galaxy M31
 codenames: [m31]
+hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

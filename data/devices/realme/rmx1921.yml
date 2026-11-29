@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: XT
 codenames: [rmx1921]
+hardware: [cellular, fingerprint]
 bootloader:
   unlock: unknown

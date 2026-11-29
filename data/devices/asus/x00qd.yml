@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: ZenFone 5
 codenames: [x00qd]
+hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

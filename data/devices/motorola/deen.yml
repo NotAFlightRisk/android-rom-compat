@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: One
 codenames: [deen]
+hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

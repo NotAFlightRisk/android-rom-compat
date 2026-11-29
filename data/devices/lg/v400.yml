@@ -4,6 +4,7 @@ codenames: [v400]
 released: 2014
 soc: Qualcomm MSM8226 Snapdragon 400
 type: tablet
+hardware: []
 bootloader:
   unlock: no
   notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.

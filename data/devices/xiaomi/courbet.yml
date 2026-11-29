@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Mi 11 Lite 4G
 codenames: [courbet]
+hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

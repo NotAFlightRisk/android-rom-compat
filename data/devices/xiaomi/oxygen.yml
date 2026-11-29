@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Mi Max 2
 codenames: [oxygen]
+hardware: [cellular, fingerprint]
 bootloader:
   unlock: unknown

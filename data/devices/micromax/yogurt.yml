@@ -2,5 +2,6 @@
 name: IN Note 1
 codenames: [yogurt]
 aliases: [IN1]
+hardware: [cellular, fingerprint]
 bootloader:
   unlock: unknown

@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Redmi 5
 codenames: [rosy]
+hardware: [cellular, fingerprint]
 bootloader:
   unlock: unknown

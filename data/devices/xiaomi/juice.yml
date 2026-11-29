@@ -2,5 +2,6 @@
 name: POCO M3
 slug: poco-m3-juice
 codenames: [juice]
+hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

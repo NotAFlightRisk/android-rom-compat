@@ -2,5 +2,6 @@
 name: Redmi 7A
 slug: redmi-7a-pine
 codenames: [pine]
+hardware: [cellular]
 bootloader:
   unlock: unknown
