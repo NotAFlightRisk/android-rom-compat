@@ -42,7 +42,7 @@ DOI: [10.5281/zenodo.24696053](https://doi.org/10.5281/zenodo.24696053)
 | `roms.csv` | a ROM | `rom`, `name`, `description`, `status`, `base`, `focus`, `google`, `relockable_bootloader`, `verified_boot`, `security_patches`, `website`, `url` |
 | `brands.csv` | a phone maker | `brand`, `name`, `bootloader_unlock`, `bootloader_notes`, `bootloader_source`, `url` |
 
-`brand`, `device` and `rom` are the keys that join the files up. A support row goes stalled once the ROM still lists the device but hasn't built for it in a year. A feature that nobody's checked is left out of `features.csv` rather than guessed at, and lists inside a cell are split by commas.
+`brand`, `device` and `rom` are the keys that join the files up. A support row goes stalled once the ROM still lists the device but hasn't built for it in a year. A feature with no answer yet (unknown on the site) is left out of `features.csv` rather than guessed at, and lists inside a cell are split by commas.
 
 ## Updates
 

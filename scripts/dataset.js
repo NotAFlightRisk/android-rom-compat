@@ -1,5 +1,6 @@
 import { copyFileSync, mkdirSync, writeFileSync } from 'node:fs';
 import { getModel } from '../src/lib/data/model.js';
+import { maintainerOf } from '../src/lib/facts.js';
 import { site } from '../src/lib/site.js';
 
 const out = 'dataset';
@@ -80,7 +81,7 @@ csv(
     latest_version: row.latest?.version,
     latest_date: row.latest?.date,
     security_patch: row.latest?.patch,
-    maintainer: row.maintainer,
+    maintainer: maintainerOf(row)?.name,
     source: row.source,
   })),
 );
