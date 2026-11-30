@@ -6,7 +6,6 @@
 <i>Which Android ROMs run on your phone, what works on them, and whether the bootloader unlocks</i>
 <br />
 <b>🌐 <a href="https://android-rom-compat.peng.ly/">android-rom-compat.peng.ly</a></b><br />
-<a href="https://doi.org/10.5281/zenodo.24696053"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24696053.svg" alt="DOI" /></a>
 </p>
 
 <p align="center">
@@ -40,7 +39,7 @@ The whole dataset is published as static JSON, rebuilt every time the data chang
 
 Device and ROM entries carry a `url` you can stick on the end of the site address to get the page.
 
-Get the data as CSVs from [Hugging Face](https://huggingface.co/datasets/NotAFlightRisk/android-rom-compat) or [Zenodo](https://doi.org/10.5281/zenodo.24696053) too, where it has a DOI to cite it by.
+Get the data as CSVs from [Hugging Face](https://huggingface.co/datasets/NotAFlightRisk/android-rom-compat) too.
 
 ---
 

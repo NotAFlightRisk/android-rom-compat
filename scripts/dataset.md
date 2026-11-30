@@ -30,8 +30,6 @@ configs:
 
 Which custom Android ROMs officially support which phones, their latest builds, whether the bootloader unlocks, and what works on each. It's the data behind [android-rom-compat.peng.ly](https://android-rom-compat.peng.ly), and the source lives at [NotAFlightRisk/android-rom-compat](https://github.com/NotAFlightRisk/android-rom-compat).
 
-DOI: [10.5281/zenodo.24696053](https://doi.org/10.5281/zenodo.24696053)
-
 ## Files
 
 | File | One row is | Columns |
@@ -46,7 +44,7 @@ DOI: [10.5281/zenodo.24696053](https://doi.org/10.5281/zenodo.24696053)
 
 ## Updates
 
-Hugging Face gets a fresh copy with every release of the site, and Zenodo once a month when something's changed. The site and its [JSON API](https://android-rom-compat.peng.ly/about/#api) are always the newest.
+It gets a fresh copy with every release of the site. The site and its [JSON API](https://android-rom-compat.peng.ly/about/#api) are always the newest.
 
 ## Licence
 
@@ -56,4 +54,4 @@ Device lists were seeded from each ROM's own published lists, and every support 
 
 ## Citing
 
-Cite it by its DOI, [10.5281/zenodo.24696053](https://doi.org/10.5281/zenodo.24696053), which always points at the latest version.
+The details for citing it are in [CITATION.cff](https://github.com/NotAFlightRisk/android-rom-compat/blob/main/CITATION.cff).
