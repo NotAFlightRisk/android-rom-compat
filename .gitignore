@@ -58,3 +58,6 @@ iains-notes/
 
 # Importer output, it becomes the PR body
 import-summary.md
+
+# CSVs for Hugging Face and Zenodo, from npm run dataset
+/dataset/

@@ -80,3 +80,16 @@ jobs:
     uses: ./.github/workflows/docker.yml
     with:
       tag: ${{ needs.tag.outputs.tag }}
+
+  dataset:
+    name: 📚 Hugging Face
+    needs: [tag, release]
+    permissions:
+      contents: read
+    secrets:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    uses: NotAFlightRisk/.github/.github/workflows/dataset.yml@826582509fe212cb8172ab100032d27dcebe50b4
+    with:
+      to: huggingface
+      hf-repo: NotAFlightRisk/android-rom-compat
+      tag: ${{ needs.tag.outputs.tag }}

@@ -50,6 +50,10 @@ const endpoints = [
   { name: 'features', hint: 'The features we track.' },
 ];
 
+const doi = '10.5281/zenodo.24696053';
+const doiUrl = `https://doi.org/${doi}`;
+const huggingFace = 'https://huggingface.co/datasets/NotAFlightRisk/android-rom-compat';
+
 const dataset = {
   '@type': 'Dataset',
   name: `${site.name} data`,
@@ -57,6 +61,8 @@ const dataset = {
     'Which custom Android ROMs officially support which phones, their latest builds, whether the bootloader unlocks, and what works on each, as static JSON.',
   url: new URL('/about/', Astro.site).href,
   license: 'https://creativecommons.org/licenses/by-sa/4.0/',
+  identifier: doiUrl,
+  sameAs: [doiUrl, huggingFace],
   isAccessibleForFree: true,
   distribution: endpoints.map(({ name }) => ({
     '@type': 'DataDownload',
@@ -124,6 +130,10 @@ const dataset = {
     <p>
       The whole dataset is static JSON, rebuilt on every change. No key, no rate limit. Features
       missing from a support row are unknown.
+    </p>
+    <p>
+      It's also on <a href={huggingFace}>Hugging Face</a> and <a href={doiUrl}>Zenodo</a> as CSVs,
+      with a DOI to cite it by: <code>{doi}</code>.
     </p>
     <dl class="pairs">
       {endpoints.map(({ name, hint }) => (

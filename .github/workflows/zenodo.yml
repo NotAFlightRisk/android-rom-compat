@@ -1,0 +1,22 @@
+name: 📚 Zenodo
+
+on:
+  schedule:
+    - cron: '23 5 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dataset:
+    name: 📚 Zenodo
+    permissions:
+      contents: read
+    secrets:
+      ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+    uses: NotAFlightRisk/.github/.github/workflows/dataset.yml@826582509fe212cb8172ab100032d27dcebe50b4
+    with:
+      to: zenodo
+      hf-repo: NotAFlightRisk/android-rom-compat
+      zenodo-id: '24696054'
