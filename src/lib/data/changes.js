@@ -72,7 +72,7 @@ export function subjectsIn(file, { read, idOf }) {
   return [];
 }
 
-/** One thing as it stood, with a pair's own report laid over what its ROM publishes */
+/** One thing as it stood, with a pair's listing and report joined the way the site joins them */
 export function recordOf({ type, id, rom }, { read }) {
   if (type === 'brand') return read('data/brands.yml')?.find((brand) => brand.key === id);
   if (type !== 'support') return read(`data/${type}s/${id}.yml`);
@@ -82,7 +82,12 @@ export function recordOf({ type, id, rom }, { read }) {
   const report =
     read(`data/support/${id}/${rom}.yml`) ?? read(`data/support/${codename}/${rom}.yml`);
   if (!docs && !report) return;
-  return { ...docs, ...report, features: { ...docs?.features, ...report?.features } };
+  const { features: reported = {}, ...facts } = report ?? {};
+  const { features: documented = {}, ...row } = docs ?? facts;
+  // both answers, since which one shows depends on more than this file
+  const keys = new Set([...Object.keys(documented), ...Object.keys(reported)]);
+  const features = [...keys].map((key) => [key, [documented[key], reported[key]]]);
+  return { ...row, features: Object.fromEntries(features) };
 }
 
 /** The saved log plus everything since its pointer, or rebuilt in full if it's lost its place */

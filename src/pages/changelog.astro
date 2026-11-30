@@ -51,7 +51,9 @@ const fieldNames = {
   ...Object.fromEntries(features.map(({ key, name }) => [`features.${key}`, name])),
 };
 const fieldName = (field, status) =>
-  field === 'status' ? `status (now ${status})` : (fieldNames[field] ?? field.replace(/_/g, ' '));
+  field === 'status' && status
+    ? `status (now ${status})`
+    : (fieldNames[field] ?? field.replace(/_/g, ' '));
 
 const who = ({ type, id, rom, name }) => {
   if (type !== 'support') {
