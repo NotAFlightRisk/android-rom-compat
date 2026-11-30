@@ -19,3 +19,4 @@ links:
   community: https://t.me/voltageos
 features:
   wallet: { status: broken, inferred: true, note: "Google says tap-to-pay doesn't run on custom ROMs or unlocked bootloaders", source: https://support.google.com/wallet/answer/12200245 }
+  push: { status: partial, inferred: true, note: 'Install Google Play yourself, and it runs sandboxed like on GrapheneOS', source: https://github.com/VoltageOS/build/blob/b2266b87764e201a07309e31ed48b2792e943b4f/target/product/handheld_system.mk#L55 }
