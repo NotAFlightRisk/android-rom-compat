@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Xiaomi 12T
+codenames: [plato]
+aliases: [22071212AG]
+released: 2022
+soc: MediaTek Dimensity 8100 Ultra
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
