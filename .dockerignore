@@ -3,3 +3,4 @@ dist
 iains-notes
 .git
 .github
+!.github/changelog.json

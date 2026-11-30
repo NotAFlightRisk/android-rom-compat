@@ -1,0 +1,179 @@
+---
+import Base from '../components/layout/Base.astro';
+import PageHead from '../components/layout/PageHead.astro';
+import { readChangelog } from '../lib/data/changes.js';
+import { getModel } from '../lib/data/model.js';
+import { formatDate } from '../lib/dates.js';
+import { site } from '../lib/site.js';
+import { listOf, plural } from '../lib/text.js';
+
+// keeps the page light, the file has the rest
+const LIMIT = 500;
+
+const { brands, devices, features, roms } = getModel();
+const { entries } = readChangelog();
+const shown = entries.slice(0, LIMIT);
+
+const lookup = (items, key) => new Map(items.map((item) => [item[key], item]));
+const found = {
+  brand: lookup(brands, 'key'),
+  device: lookup(devices, 'id'),
+  rom: lookup(
+    [
+      ...roms.flatMap((rom) => [
+        rom,
+        ...(rom.variants ?? []).map((variant) => ({
+          ...variant,
+          key: `${rom.key}-${variant.key}`,
+        })),
+      ]),
+      { key: 'stock', name: 'Stock Android' },
+    ],
+    'key',
+  ),
+};
+
+const fieldNames = {
+  aliases: 'model numbers',
+  android: 'Android version',
+  app_store: 'app store',
+  bootloader: 'unlocking',
+  channel: 'release channel',
+  google: 'Google apps',
+  install: 'how to install',
+  org: 'who makes it',
+  relock: 'relocking',
+  released: 'release year',
+  security_until: 'security update dates',
+  slug: 'link',
+  soc: 'chip',
+  updates_until: 'update dates',
+  ...Object.fromEntries(features.map(({ key, name }) => [`features.${key}`, name])),
+};
+const fieldName = (field, status) =>
+  field === 'status' ? `status (now ${status})` : (fieldNames[field] ?? field.replace(/_/g, ' '));
+
+const who = ({ type, id, rom, name }) => {
+  if (type !== 'support') {
+    const current = found[type].get(id);
+    return { text: current?.title ?? current?.name ?? name ?? id, href: current?.url };
+  }
+  const device = found.device.get(id);
+  return {
+    text: `${found.rom.get(rom)?.name ?? rom} on ${device?.title ?? id}`,
+    href: device?.url,
+  };
+};
+
+const kinds = { added: 'Added', removed: 'Removed' };
+const what = ({ kind, fields = [], status }) =>
+  kinds[kind] ?? `Updated ${listOf(fields.map((field) => fieldName(field, status)), 'and')}`;
+
+const days = Map.groupBy(
+  shown.map((entry) => ({
+    ...entry,
+    who: who(entry),
+    what: what(entry),
+    source: entry.pr
+      ? { href: `${site.repo}/pull/${entry.pr}`, label: `#${entry.pr}`, name: 'Pull request' }
+      : { href: `${site.repo}/commit/${entry.commit}`, label: entry.commit, name: 'Commit' },
+  })),
+  ({ date }) => date,
+);
+---
+
+<Base
+  narrow
+  title="Changelog"
+  description="Every change to the phones, ROMs and what works on them, newest first."
+  crumbs={[{ label: 'Changelog', url: '/changelog/' }]}
+>
+  <PageHead
+    title="Changelog"
+    meta={[
+      plural(entries.length, 'change'),
+      shown[0] && `latest ${formatDate(shown[0].date)}`,
+    ]}
+  />
+  <section>
+    <p>
+      Every change to the phones, ROMs and what works on them, newest first. Each one links to the
+      pull request behind it, which has the sources.
+    </p>
+    {shown.length === 0 && <p class="muted">Nothing's changed yet.</p>}
+    {[...days].map(([day, changes]) => (
+      <section aria-labelledby={`day-${day}`}>
+        <h2 id={`day-${day}`}>
+          <time datetime={day}>{formatDate(day)}</time>
+        </h2>
+        <ol class="changes">
+          {changes.map((change) => (
+            <li>
+              <span class="who">
+                {change.who.href ? (
+                  <a href={change.who.href}>{change.who.text}</a>
+                ) : (
+                  change.who.text
+                )}
+              </span>
+              <span class="what">{change.what}</span>
+              <a
+                class="source"
+                href={change.source.href}
+                aria-label={`${change.source.name} ${change.source.label}`}
+              >
+                {change.source.label}
+              </a>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+    {entries.length > shown.length && (
+      <p class="muted">
+        That's the latest {shown.length}. All {entries.length} are in{' '}
+        <a href={`${site.repo}/blob/main/.github/changelog.json`}>the changelog file</a>.
+      </p>
+    )}
+  </section>
+</Base>
+
+<style>
+  .muted {
+    color: var(--text-muted);
+    font-size: var(--text-sm);
+  }
+
+  .changes {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-block-start: 1px solid var(--border);
+    font-size: var(--text-sm);
+  }
+
+  li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    grid-template-areas: 'who source' 'what .';
+    column-gap: var(--space-md);
+    padding-block: var(--space-xs);
+    border-block-end: 1px solid var(--border);
+  }
+
+  .who {
+    grid-area: who;
+    font-weight: 500;
+  }
+
+  .what {
+    grid-area: what;
+    color: var(--text-muted);
+  }
+
+  .source {
+    grid-area: source;
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+  }
+</style>

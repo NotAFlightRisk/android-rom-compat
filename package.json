@@ -14,6 +14,7 @@
     "validate": "node scripts/validate.js",
     "import": "node scripts/import/run.js",
     "dataset": "node scripts/dataset.js",
+    "changelog": "node scripts/changelog.js",
     "build": "npm run validate && astro build && pagefind --site dist --glob \"{devices/*/*,roms/*}/index.html\"",
     "preview": "astro preview",
     "test": "node --test"
