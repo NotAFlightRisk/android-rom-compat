@@ -2,3 +2,4 @@
 features:
   volte: { status: working, note: If your carrier supports it, android: 12, checked: 2025-10-07, source: https://web.archive.org/web/20251007121920/https://murena.com/america/shop/smartphones/premium-refurbished/pixel-5/ }
   vowifi: { status: working, note: If your carrier supports it, android: 12, checked: 2025-10-07, source: https://web.archive.org/web/20251007121920/https://murena.com/america/shop/smartphones/premium-refurbished/pixel-5/ }
+  nfc: { status: working, inferred: true, note: "Some NFC cards stopped reading after the upgrade to Android 16, until /e/OS 4.5.1 fixed it", android: 16, build: '4.5.1', checked: 2026-11-19, source: https://gitlab.e.foundation/e/os/releases/-/releases/v4.5.1-a16 }
