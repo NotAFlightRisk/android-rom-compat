@@ -1,13 +1,12 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  volte: { status: working, android: 16, build: "20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
-  vowifi: { status: working, android: 16, build: "20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
-  wallet: { status: broken, note: "Doesn't work without a leaked keybox. Use something like Curve Pay instead, that works with `BASIC`.", android: 16, build: "20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
-  push: { status: working, android: 16, build: "20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
-  integrity: { status: basic, android: 16, build: "20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
-  camera: { status: working, android: 16, build: "20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
-  fingerprint: { status: working, android: 16, build: "20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
-  nfc: { status: working, android: 16, build: "20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
-  esim: { status: working, android: 16, build: "20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
-  bluetooth_audio: { status: working, android: 16, build: "20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
-  widevine: { status: L1, android: 16, build: "20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
+  volte: { status: working, android: 16, build: "23.2-20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
+  vowifi: { status: working, android: 16, build: "23.2-20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
+  wallet: { status: broken, note: "Tap-to-pay won't pass Google's checks, but Curve Pay works", android: 16, build: "23.2-20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
+  push: { status: working, android: 16, build: "23.2-20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
+  integrity: { status: basic, android: 16, build: "23.2-20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
+  camera: { status: working, android: 16, build: "23.2-20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
+  fingerprint: { status: working, android: 16, build: "23.2-20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
+  nfc: { status: working, android: 16, build: "23.2-20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
+  bluetooth_audio: { status: working, android: 16, build: "23.2-20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
+  widevine: { status: L1, android: 16, build: "23.2-20261004", checked: 2026-12-01, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/205 }
