@@ -1,3 +1,5 @@
+import { isName } from './text.js';
+
 /** Lower case, no accents, "+" spelt out and split at every gap and digit: "S23+" is s 23 plus */
 export const wordsOf = (text) =>
   text
@@ -66,9 +68,7 @@ export function buildIndex({ devices, roms, brands, features }) {
 export function prepare(index) {
   const vocabulary = new Set();
   const devices = index.devices.map((device) => {
-    // An alias with a space is another name, like "Redmi Note 9S", and the rest are model numbers
     const aliases = device.aliases ?? [];
-    const isName = (alias) => /\s/.test(alias);
     const words = wordsOf(device.name);
     const otherWords = wordsOf(aliases.filter(isName).join(' '));
     const codes = [...device.codenames, ...aliases.filter((alias) => !isName(alias))].map(compact);

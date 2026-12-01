@@ -28,7 +28,7 @@ import {
   unlockFact,
 } from '../../../lib/facts.js';
 import { formatDate } from '../../../lib/dates.js';
-import { listOf } from '../../../lib/text.js';
+import { isName, listOf } from '../../../lib/text.js';
 
 export const getStaticPaths = () =>
   getModel().devices.map((device) => ({
@@ -93,6 +93,8 @@ const columns = usedColumns(
 const romNames = current.map((row) => row.rom.name);
 const codename = device.codenames[0];
 const answer = deviceAnswer(device);
+const names = device.aliases?.filter(isName) ?? [];
+const models = device.aliases?.filter((alias) => !isName(alias)) ?? [];
 ---
 
 <Base
@@ -113,7 +115,7 @@ const answer = deviceAnswer(device);
       name: device.title,
       brand: { '@type': 'Brand', name: device.brand.name },
       model: codename,
-      ...(device.aliases?.length && { mpn: device.aliases[0] }),
+      ...(models.length && { mpn: models[0] }),
       ...(device.released && { releaseDate: String(device.released) }),
     },
   ]}
@@ -138,9 +140,10 @@ const answer = deviceAnswer(device);
       views={current.length > 0}
     >
       <p>{answer}</p>
-      {device.aliases?.length > 0 && (
+      {names.length > 0 && <p class="models">Also sold as {listOf(names, 'and')}</p>}
+      {models.length > 0 && (
         <p class="models">
-          Model numbers <code>{device.aliases.join(', ')}</code>
+          Model numbers <code>{models.join(', ')}</code>
         </p>
       )}
     </PageHead>

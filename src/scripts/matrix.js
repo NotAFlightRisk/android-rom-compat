@@ -21,11 +21,25 @@ function showScrollCue(scroller) {
   new ResizeObserver(update).observe(scroller);
 }
 
+/** Shuts the column picker on Escape, back onto its button, or on a click anywhere else */
+function makeDismissible(picker) {
+  const summary = picker.querySelector('summary');
+  picker.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || !picker.open) return;
+    picker.open = false;
+    summary.focus();
+  });
+  document.addEventListener('click', (event) => {
+    if (!picker.contains(event.target)) picker.open = false;
+  });
+}
+
 /** Adds sorting and column toggles to a matrix, mirrored into the URL when asked */
 export function enhanceMatrix(root) {
   showScrollCue(root.querySelector('.scroller'));
   const picker = root.querySelector('.picker');
   if (!picker) return;
+  makeDismissible(picker);
 
   const table = root.querySelector('table');
   const body = table.tBodies[0];

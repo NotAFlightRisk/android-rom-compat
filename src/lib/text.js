@@ -1,6 +1,9 @@
 export const strings = (value) =>
   Array.isArray(value) ? value.filter((item) => typeof item === 'string') : [];
 
+/** An alias with a space is another name, like "Redmi Note 9S", and the rest are model numbers */
+export const isName = (alias) => /\s/.test(alias);
+
 export const isLink = (value) => /^https?:\/\//.test(value ?? '');
 
 export const slugify = (text) =>
