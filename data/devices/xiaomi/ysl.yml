@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Redmi Y2/S2
 codenames: [ysl]
-aliases: [M1803E6G, M1803E6H, M1803E6I, M1803E6E, M1803E6T, M1803E6C]
+aliases: [Redmi S2, Redmi Y2, M1803E6G, M1803E6H, M1803E6I, M1803E6E, M1803E6T, M1803E6C]
 bootloader:
   unlock: unknown
