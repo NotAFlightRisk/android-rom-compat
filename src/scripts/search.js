@@ -1,7 +1,9 @@
+import { prepare, search, searchPath } from '../lib/search.js';
+import { plural } from '../lib/text.js';
 import { trackSearch } from './plausible.js';
 
 const LIMIT = 8;
-let pagefind;
+let pagefind, loaded;
 
 const loadPagefind = async (url) => {
   pagefind ??= import(/* @vite-ignore */ url).then(async (module) => {
@@ -10,6 +12,32 @@ const loadPagefind = async (url) => {
   });
   return pagefind;
 };
+
+const loadCatalogue = () => {
+  loaded ??= fetch('/search.json')
+    .then(async (response) => prepare(await response.json()))
+    .catch((error) => {
+      loaded = undefined;
+      throw error;
+    });
+  return loaded;
+};
+
+/** The ROMs a query names, then the devices that fit it, best first like on /search/ */
+function matches(catalogue, query) {
+  const { named, devices: found } = search(catalogue, query);
+  const nameOf = (items, key) => items.find((item) => item.key === key).name;
+  const roms = named.roms.map((key) => {
+    const count = catalogue.devices.filter((device) => key in device.roms).length;
+    const hint = `ROM · ${plural(count, 'device')}`;
+    return { url: `/roms/${key}/`, meta: { title: nameOf(catalogue.roms, key), hint } };
+  });
+  const devices = found.map((device) => {
+    const hint = `${nameOf(catalogue.brands, device.brand)} · ${device.codenames.join(', ')}`;
+    return { url: device.url, meta: { title: device.name, hint } };
+  });
+  return [...roms, ...devices];
+}
 
 export const resultItem = ({ url, meta }) => {
   const item = document.createElement('li');
@@ -38,7 +66,7 @@ export async function closestPages(url, words, limit) {
   return [];
 }
 
-/** Upgrades a plain search form into live results, and leaves it alone if Pagefind isn't there */
+/** Upgrades a plain search form into live results, and leaves it alone if search won't load */
 export function enhanceSearch(form) {
   const input = form.querySelector('input');
   const panel = form.querySelector('.results');
@@ -56,14 +84,12 @@ export function enhanceSearch(form) {
     const run = ++latest;
     if (!query) return show(false);
     try {
-      const search = await (await loadPagefind(form.dataset.siteSearch)).debouncedSearch(query);
-      if (!search || run !== latest) return;
-      const results = await Promise.all(
-        search.results.slice(0, LIMIT).map((result) => result.data()),
-      );
+      const results = matches(await loadCatalogue(), query);
       if (run !== latest) return;
-      list.replaceChildren(...results.map(resultItem));
-      status.textContent = results.length ? `${search.results.length} found` : 'Nothing found';
+      const all = { url: searchPath(query), meta: { title: `See all ${results.length}` } };
+      const shown = results.length > LIMIT ? [...results.slice(0, LIMIT), all] : results;
+      list.replaceChildren(...shown.map(resultItem));
+      status.textContent = results.length ? `${results.length} found` : 'Nothing found';
       show(true);
       trackSearch(query, results.length > 0);
     } catch {

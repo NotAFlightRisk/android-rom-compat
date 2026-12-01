@@ -1,4 +1,4 @@
-import { fittingRoms, prepare, search } from '../lib/search.js';
+import { fittingRoms, prepare, search, searchPath } from '../lib/search.js';
 import { lockTone, unlockWords } from '../lib/facts.js';
 import { labelOf } from '../lib/labels.js';
 import { listOf, plural } from '../lib/text.js';
@@ -112,7 +112,7 @@ export async function enhanceFinder(form) {
   }
 
   function save(query, filters) {
-    const path = query ? `/search/${encodeURIComponent(query.replaceAll('/', ' '))}/` : '/search/';
+    const path = query ? searchPath(query) : '/search/';
     const url = new URL(path, location.origin);
     for (const [name, value] of Object.entries(filters)) {
       if (value) url.searchParams.set(name, value === true ? '1' : value);

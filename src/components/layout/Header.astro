@@ -39,6 +39,12 @@ const current = (url) => Astro.url.pathname.startsWith(url);
       inline-size: 100%;
     }
 
+    @media (width >= 44rem) {
+      :global(.results) {
+        inset-inline-start: auto;
+      }
+    }
+
     @media (width < 44rem) {
       display: flex;
       flex-wrap: wrap;

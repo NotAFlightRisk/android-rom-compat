@@ -67,7 +67,13 @@ const website = {
       document.documentElement.dataset.searching = '';
     }
   </script>
-  <form class="finder" role="search" action="/search/" method="get" data-finder>
+  <noscript>
+    <p>
+      Search needs JavaScript. Without it, you can still browse every{' '}
+      <a href="/devices/">device</a> and <a href="/roms/">ROM</a>.
+    </p>
+  </noscript>
+  <form class="finder" role="search" action="/search/" method="get" data-finder data-controls>
     <label class="query">
       <span class="visually-hidden">Phone, model number, codename, ROM or feature</span>
       <Icon name="search" />
