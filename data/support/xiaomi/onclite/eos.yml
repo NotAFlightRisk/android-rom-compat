@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 14, build: '4.5.1', checked: 2026-11-19, source: https://github.com/LineageOS/android_device_xiaomi_onclite/blob/96d92ab3652fb31827938d362f3a115aa06cb3b0/proprietary-files.txt#L1314 }
