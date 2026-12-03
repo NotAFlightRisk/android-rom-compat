@@ -8,3 +8,7 @@ hardware: [5g, cellular, esim, fingerprint, nfc]
 bootloader:
   unlock: yes
   source: https://wiki.lineageos.org/devices/otter/install/variant1/
+relock:
+  custom_key: unknown
+  notes: CalyxOS locks it again without adding a key of its own, so a ROM relocking it doesn't show it'll take yours.
+  source: https://gitlab.com/CalyxOS/vendor_calyx/-/blob/8bd9234cfe39e6d44a1bee3b49c7e46cb90eb33c/scripts/release.sh#L97-100
