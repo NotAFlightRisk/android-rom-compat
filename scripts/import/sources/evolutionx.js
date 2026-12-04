@@ -2,14 +2,24 @@ import { fetchJson, fetchText, mapLimit } from '../fetch.js';
 import { brandKey, rowsFor, upsertDevice, withoutBrand } from '../store.js';
 import { isoDate } from '../../../src/lib/dates.js';
 
-const INDEX = 'https://raw.githubusercontent.com/Evolution-X/www_gitres/HEAD/devices/devices.json';
+const API = 'https://api.github.com/repos/Evolution-X/OTA';
 const OTA = 'https://raw.githubusercontent.com/Evolution-X/OTA';
 
 /** Branches are Android codenames, newest first */
 export const androidOf = { cnb: 17, bka: 16, vic: 15, udc: 14 };
 
-export const newestBranch = (branches) =>
-  Object.keys(androidOf).find((branch) => branches.includes(branch));
+/** Each phone from the newest branch with a feed for it, the way the site lists its builds */
+export function newestBranches(listings) {
+  const newest = new Map();
+  for (const branch of Object.keys(androidOf)) {
+    for (const { name } of listings[branch] ?? []) {
+      const codename = name.replace(/\.json$/, '');
+      const lower = codename.toLowerCase();
+      if (codename !== name && !newest.has(lower)) newest.set(lower, { codename, branch });
+    }
+  }
+  return [...newest.values()];
+}
 
 /** Splits "Redmi Note 12 5G/Poco X5 5G" into a name and aliases, minus bare suffixes like "8T" */
 export function namesOf(model, brand) {
@@ -65,10 +75,12 @@ export function parse(json, { codename, branch }) {
 }
 
 export default async function evolutionx({ previous }) {
-  const index = await fetchJson(INDEX);
-  const entries = index
-    .map(({ codename, branches }) => ({ codename, branch: newestBranch(branches) }))
-    .filter((entry) => entry.branch);
+  const branches = (await fetchJson(`${API}/branches?per_page=100`)).map(({ name }) => name);
+  const listings = {};
+  for (const branch of Object.keys(androidOf).filter((name) => branches.includes(name))) {
+    listings[branch] = await fetchJson(`${API}/contents/builds?ref=${branch}`);
+  }
+  const entries = newestBranches(listings);
 
   const devices = {};
   const failed = [];

@@ -1,19 +1,24 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { namesOf, newestBranch, parse, patchOf } from '../../scripts/import/sources/evolutionx.js';
+import { namesOf, newestBranches, parse, patchOf } from '../../scripts/import/sources/evolutionx.js';
 
 const fixture = (name) =>
   JSON.parse(readFileSync(new URL(`../fixtures/feeds/${name}`, import.meta.url), 'utf8'));
-const branches = Object.fromEntries(
-  fixture('evolutionx-devices.json').map(({ codename, branches }) => [codename, branches]),
-);
+const feeds = (...names) => names.map((name) => ({ name }));
 
-test('the newest Android branch wins and vanilla builds are ignored', () => {
-  assert.equal(newestBranch(branches.marble), 'cnb');
-  assert.equal(newestBranch(branches.Pong), 'bka');
-  assert.equal(newestBranch(branches.PL2), 'udc');
-  assert.equal(newestBranch(['bka-vanilla']), undefined);
+test('each phone comes from the newest branch with a feed for it, vanilla builds aside', () => {
+  const picked = newestBranches({
+    cnb: feeds('marble.json', 'README.md'),
+    bka: feeds('marble.json', 'Pong.json'),
+    'bka-vanilla': feeds('vanilla.json'),
+    udc: feeds('PL2.json', 'pong.json'),
+  });
+  assert.deepEqual(picked, [
+    { codename: 'marble', branch: 'cnb' },
+    { codename: 'Pong', branch: 'bka' },
+    { codename: 'PL2', branch: 'udc' },
+  ]);
 });
 
 test('a maintained device gets android from its branch, latest and the forum link', () => {
