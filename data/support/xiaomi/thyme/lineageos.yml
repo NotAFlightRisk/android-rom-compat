@@ -1,3 +1,3 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 16, build: '23.2-20261029', checked: 2026-10-29, source: https://github.com/LineageOS/android_device_xiaomi_sm8250-common/blob/da4ba935256abcc07973fb17d6b7729058fc9f9b/proprietary-files.txt#L361 }
+  volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261129', checked: 2026-11-29, source: https://github.com/LineageOS/android_device_xiaomi_sm8250-common/blob/ae56501ed9cedbd1a66047e0d3aea9f41a830aec/proprietary-files.txt#L361 }
