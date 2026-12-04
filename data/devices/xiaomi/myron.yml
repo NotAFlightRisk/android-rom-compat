@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi K90 Pro Max
+codenames: [myron]
+aliases: [POCO F8 Ultra, 25102RKBEC, 25102RK69C, 25102PCBEG]
+released: 2025
+soc: Qualcomm SM8850 Snapdragon 8 Elite Gen 5
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

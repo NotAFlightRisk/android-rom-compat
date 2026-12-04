@@ -1,3 +1,5 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  camera: { status: partial, note: "Comes with LG's camera app, but its 64MP mode and slow motion don't work", android: 16, build: '11.10', checked: 2026-08-30, source: https://github.com/Evolution-X/OTA/blob/3b395ce7f556e139c362e7a3482c4ef829bac4ca/changelogs/timelm.txt }
+  camera: { status: partial, note: "Comes with LG's camera app, but its 64MP mode doesn't work", android: 17, build: '12.4', checked: 2026-11-22, source: https://github.com/Evolution-X/OTA/blob/950fa7b9516150c1f4f2aea5a24a6d05288e8d12/changelogs/timelm.txt#L10 }
+  volte: { status: partial, note: Evolution X lists VoLTE as not working with dual SIM, android: 17, build: '12.4', checked: 2026-11-22, source: https://github.com/Evolution-X/OTA/blob/950fa7b9516150c1f4f2aea5a24a6d05288e8d12/changelogs/timelm.txt#L11 }
+  vowifi: { status: working, android: 17, build: '12.4', checked: 2026-11-22, source: https://github.com/Evolution-X/OTA/blob/950fa7b9516150c1f4f2aea5a24a6d05288e8d12/changelogs/timelm.txt#L21 }

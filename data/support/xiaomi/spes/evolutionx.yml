@@ -1,3 +1,3 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  nfc: { status: working, inferred: true, note: Evolution X took NFC off its known bugs in this build, android: 16, build: '11.12', checked: 2026-11-23, source: https://github.com/Evolution-X/OTA/blob/9165cf456358099b2cca03de525b69ffc33db312/changelogs/spes.txt }
+  nfc: { status: working, inferred: true, note: Evolution X lists no known bugs for this build, android: 17, build: '12.4', checked: 2026-11-30, source: https://github.com/Evolution-X/OTA/blob/9afaa2712ae30b8309531edb81360db062cea0c8/changelogs/spes.txt#L8 }
