@@ -2,6 +2,7 @@
 name: Z60 Ultra
 codenames: [cerro]
 aliases: [NX721J]
+released: 2023
 soc: Qualcomm SM8650 Snapdragon 8 Gen 3
 hardware: [5g, cellular, fingerprint, nfc]
 bootloader:
