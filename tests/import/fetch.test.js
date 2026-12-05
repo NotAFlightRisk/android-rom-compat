@@ -57,6 +57,13 @@ test('a source that stays down gives up rather than retrying forever', async (t)
   assert.equal(calls.length, 5);
 });
 
+test('a 429 that wants us back in an hour fails now rather than waiting', async (t) => {
+  const limited = new Response('', { status: 429, headers: { 'retry-after': '3264' } });
+  const calls = stub(t, [limited]);
+  await assert.rejects(fetchText(SOURCE), /429 from/);
+  assert.equal(calls.length, 1);
+});
+
 test('fetchHead asks for a range, and hangs up early on a server that sends the lot', async (t) => {
   let pulled = 0;
   const endless = new ReadableStream({

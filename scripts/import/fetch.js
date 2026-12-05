@@ -9,6 +9,7 @@ export const BROWSER_UA =
 const token = process.env.GITHUB_TOKEN;
 const githubHosts = ['https://api.github.com/', 'https://raw.githubusercontent.com/'];
 const BACKOFF = 500;
+const MAX_WAIT = 60_000;
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 async function request(url, { headers = {}, body, signal, tries = 5 } = {}) {
@@ -28,8 +29,8 @@ async function request(url, { headers = {}, body, signal, tries = 5 } = {}) {
     return again(BACKOFF);
   }
   if (tries > 1) {
-    if (response.status === 429)
-      return again((Number(response.headers.get('retry-after')) || 10) * 1000);
+    const wait = (Number(response.headers.get('retry-after')) || 10) * 1000;
+    if (response.status === 429 && wait <= MAX_WAIT) return again(wait);
     if (response.status >= 500) return again(BACKOFF);
   }
   if (!response.ok) {
