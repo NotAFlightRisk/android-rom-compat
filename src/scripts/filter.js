@@ -32,12 +32,7 @@ function filterTray(form) {
   };
 }
 
-/**
- * Filters the [data-search] items in every list a FilterBar controls (cards and table rows),
- * mirrored into the URL. Each select matches the item's space-separated data attribute of the
- * same name, and ended items are hidden by CSS until "Include ended support" is ticked. The
- * order select sorts the cards; the table sorts by its headers
- */
+/** Filters every list a FilterBar controls on its data attributes, mirrored into the URL */
 export function enhanceFilter(form) {
   const [first, ...others] = form
     .getAttribute('aria-controls')

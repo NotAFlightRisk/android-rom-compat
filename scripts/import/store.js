@@ -154,10 +154,7 @@ function ownBrand(vendor, device) {
   return [owner.name, { ...device, name: rest.join(' ') }];
 }
 
-/**
- * Finds or creates a device, only ever filling fields that are missing or unknown.
- * Returns its brand/codename, or null when it's out of scope
- */
+/** Finds or makes a device, filling only the gaps, or null when it's out of scope */
 export function upsertDevice(vendor, imported) {
   const [brandName, device] = ownBrand(vendor, imported);
   const brand = brandKey(brandName);
@@ -196,10 +193,7 @@ const ownerOf = (id) => {
   return owner ? `${owner.brand}/${owner.key}` : id;
 };
 
-/**
- * Writes upstream/<name>.yml, keeping rows that vanished as discontinued. Throws, leaving the
- * file alone, when a source suddenly returns far fewer active devices than last time
- */
+/** Writes upstream/<name>.yml, but throws if a source suddenly loses most of its devices */
 export function writeUpstream(name, devices, { schema = 'upstream', force = false } = {}) {
   const previous = readUpstream(name);
   const before = previous.devices ?? {};

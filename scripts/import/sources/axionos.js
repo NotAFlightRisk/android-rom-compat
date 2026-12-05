@@ -5,7 +5,7 @@ import { dateOf, namesOf, typeOfName } from './evolutionx.js';
 const REPO = 'https://raw.githubusercontent.com/AxionAOSP/official_devices/HEAD';
 const MANIFEST = 'https://api.github.com/repos/AxionAOSP/android';
 
-/** Xiaomi for POCO and Redmi, else the name's first word when it spells Axion's brand key or that's "other" */
+/** POCO and Redmi are Xiaomi, else the brand as the name spells it (first word for "other") */
 export function vendorOf({ brand, name }) {
   if (brandKey(brand) === 'xiaomi') return 'Xiaomi';
   const [first] = name.trim().split(/\s+/);

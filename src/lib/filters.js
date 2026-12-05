@@ -21,10 +21,7 @@ export const filterData = (device, ended = device.ended) => ({
 const types = { phone: 'Phones', tablet: 'Tablets', handheld: 'Handhelds' };
 const hardware = { '5g': 'With 5G', esim: 'With eSIM', nfc: 'With NFC' };
 
-/**
- * FilterBar's dropdowns for a list of devices, with logos for brands and ROMs. Each keeps only
- * the choices that narrow the list, so a page of Pixels that all unlock gets no bootloader dropdown
- */
+/** FilterBar's dropdowns, each only offering the choices that actually narrow the list */
 export function deviceFilters(devices, roms = []) {
   const items = devices.map((device) => filterData(device));
   const narrows = (name, value) => {

@@ -21,10 +21,7 @@ export function toneOf(feature, value) {
 const lacks = (feature, device) =>
   Boolean(feature.requires && device.hardware && !device.hardware.includes(feature.requires));
 
-/**
- * Picks a cell from a report, the ROM's own docs for the device, missing hardware, then
- * ROM-wide facts. Anything stated outright beats anything inferred
- */
+/** Report, ROM docs, missing hardware, then ROM-wide facts, and stated beats guessed */
 export function resolveCell(feature, { report, upstream, device, rom, android, staleBefore }) {
   const { key } = feature;
   const layers = [

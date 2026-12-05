@@ -70,10 +70,7 @@ const termFrom = (path) => {
   }
 };
 
-/**
- * Searches everything in /search.json as you type, mirrored into the URL, so /search/pixel%207a/
- * opens on that search. Until it loads, the page lists the ROMs, brands and features to browse
- */
+/** Searches /search.json as you type, mirrored into the URL so /search/pixel%207a/ works too */
 export async function enhanceFinder(form) {
   const input = form.elements.q;
   const fields = [...form.querySelectorAll('select, [type="checkbox"]')];

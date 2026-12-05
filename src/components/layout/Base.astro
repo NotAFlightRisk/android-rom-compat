@@ -94,8 +94,7 @@ const sentry = import.meta.env.PUBLIC_SENTRY_DSN;
     )}
     {sentry && (
       <script>
-        // The SDK only downloads once something's actually broken, so pages that work never pay
-        // for it, and if it can't load the report's dropped rather than thrown again
+        // The SDK only downloads once something breaks, and a failed load drops the report
         let sentry;
         const report = (error) => {
           sentry ??= import('../../scripts/sentry.js').catch(() => ({ captureException() {} }));

@@ -178,12 +178,7 @@ const cutoff = ({ row }) => {
 };
 const earliest = (a, b) => (cutoff(b) < cutoff(a) ? b : a);
 
-/**
- * Joins stock rows onto our devices by brand and name, exact names before yearless ones, and a
- * device's own name before its aliases. Aliases that hit several phones give the earliest cut-off,
- * since the page covers all of them. When two releases squash to the same key the plainer label
- * wins, so "Galaxy S6" beats "Galaxy S6 (USA)"
- */
+/** Exact names, then yearless ones, then aliases, and "Galaxy S6" beats "Galaxy S6 (USA)" */
 export function join(devices, releases) {
   const index = {};
   for (const release of releases) {

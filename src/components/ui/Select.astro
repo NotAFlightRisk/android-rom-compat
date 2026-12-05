@@ -1,6 +1,5 @@
 ---
-// A dropdown whose options can show a brand or ROM logo. Browsers that can style a select's
-// picker draw the logos, and the rest keep their own plain one
+// A dropdown with logos, where the browser can style the picker (the rest get a plain one)
 import Logo from './Logo.astro';
 
 const { name, label, options, logos, ...attrs } = Astro.props;

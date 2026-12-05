@@ -62,6 +62,8 @@ Or run the pre-built image from [DockerHub](https://hub.docker.com/r/notaflightr
 docker run -p 8080:8080 notaflightrisk/android-rom-compat
 ```
 
+Or skip the build: every [release](https://github.com/NotAFlightRisk/android-rom-compat/releases/latest) has the finished site as `site.zip`, so just unzip it onto any static host.
+
 ---
 
 ## Licence

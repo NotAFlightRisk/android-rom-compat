@@ -92,11 +92,7 @@ const spliceOut = (words, phrase) => {
   return true;
 };
 
-/**
- * Splits a query into the words a device's name has to match, and the ROMs and features it names,
- * e.g. "pixel 7 lineage volte". A name that's also part of a device's name only counts on its
- * own, so "5G" is the feature but "Galaxy S20 5G" is a phone
- */
+/** "pixel 7 lineage volte" to name words, ROMs and features, but "Galaxy S20 5G" is a phone */
 export function readQuery(query, { roms, features, vocabulary }) {
   const words = wordsOf(query);
   const whole = words.join(' ');
@@ -247,10 +243,7 @@ function reading(catalogue, query, filters) {
   };
 }
 
-/**
- * Everything that fits a query and the dropdowns: ROMs, brands and features by name, and the
- * devices that fit, best first. A ROM or feature picked from a dropdown counts as if typed
- */
+/** Everything fitting the query and dropdowns, best first, and a picked ROM counts as typed */
 export function search(catalogue, query, filters = {}) {
   const strict = reading(catalogue, query, filters);
   // Filler only goes when nothing fits with it in, since "a" and "i" turn up in phone names too
