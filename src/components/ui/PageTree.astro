@@ -61,6 +61,8 @@ const { pages, depth = 1 } = Astro.props;
     }
 
     &[data-depth='3'] {
+      display: grid;
+      gap: var(--space-2xs);
       margin-block: var(--space-2xs) var(--space-md);
       padding-inline-start: var(--space-sm);
       border-inline-start: 1px solid var(--border);

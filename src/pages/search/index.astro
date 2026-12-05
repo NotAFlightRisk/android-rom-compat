@@ -175,6 +175,12 @@ const website = {
         inline-size: 100%;
       }
     }
+
+    @media (width < 24rem) {
+      > :global(label) {
+        flex-basis: 100%;
+      }
+    }
   }
 
   .check {

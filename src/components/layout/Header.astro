@@ -4,7 +4,11 @@ import { nav, site } from '../../lib/site.js';
 
 const { search } = Astro.props;
 
-const current = (url) => Astro.url.pathname.startsWith(url);
+const { pathname } = Astro.url;
+const current = (url) => {
+  if (pathname === url) return 'page';
+  if (pathname.startsWith(url)) return 'true';
+};
 ---
 
 <header>
@@ -16,7 +20,7 @@ const current = (url) => Astro.url.pathname.startsWith(url);
     <ul>
       {nav.map((link) => (
         <li>
-          <a href={link.url} aria-current={current(link.url) ? 'page' : undefined}>
+          <a href={link.url} aria-current={current(link.url)}>
             {link.label}
           </a>
         </li>
@@ -92,13 +96,13 @@ const current = (url) => Astro.url.pathname.startsWith(url);
       color: var(--text);
     }
 
-    &[aria-current='page'] {
+    &[aria-current] {
       background: var(--accent-soft);
       color: var(--accent-text);
     }
 
     @media (forced-colors: active) {
-      &[aria-current='page'] {
+      &[aria-current] {
         forced-color-adjust: none;
         background: SelectedItem;
         color: SelectedItemText;

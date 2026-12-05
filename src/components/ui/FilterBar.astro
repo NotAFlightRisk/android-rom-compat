@@ -192,4 +192,10 @@ const orders = [
       inline-size: 100%;
     }
   }
+
+  @media (width < 24rem) {
+    .tray :global(label:has(select)) {
+      flex-basis: 100%;
+    }
+  }
 </style>
