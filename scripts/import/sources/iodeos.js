@@ -114,14 +114,21 @@ export function latestBuild(text) {
   const file = build?.files?.[0] ?? build;
   const [, version, year, month, day] = file?.filename?.match(buildFile) ?? [];
   if (!version) return undefined;
-  const patch = file.os_patch_level;
+  const { os_patch_level: patch, os_sdk_level: sdk } = file;
   return {
     version,
     date: `${year}-${month}-${day}`,
     ...(patch && { patch }),
+    ...(sdk && { sdk }),
     ...(file.url && { zip: file.url }),
   };
 }
+
+/** A build's patch and SDK level, off the feed when it gives both and the zip otherwise */
+export const metadataOf = async ({ zip, patch, sdk }) =>
+  patch && sdk
+    ? { 'post-security-patch-level': patch, 'post-sdk-level': sdk }
+    : zip && fetchMetadata(zip);
 
 /** Release channel URLs, with the codename as the table spells it and then in lowercase */
 export const feedUrls = ({ codename, major }) =>
@@ -165,8 +172,8 @@ export default async function iodeos({ previous }) {
     let { latest, android } = previous[key] ?? {};
     try {
       const newest = feed && (await fetchLatest(feed));
-      const { zip, ...build } = newest || {};
-      const metadata = zip && (await fetchMetadata(zip));
+      const { zip, sdk, ...build } = newest || {};
+      const metadata = newest && (await metadataOf(newest));
       const patch = patchOf(metadata);
       latest = newest && { ...build, ...(patch && { patch }) };
       android = androidOf(metadata) ?? androidOfMajor[majorOf(latest)];

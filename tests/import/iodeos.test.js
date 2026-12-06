@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { feedUrls, latestBuild, parseTable } from '../../scripts/import/sources/iodeos.js';
+import { feedUrls, latestBuild, metadataOf, parseTable } from '../../scripts/import/sources/iodeos.js';
 
 const html = readFileSync('tests/fixtures/feeds/iodeos.html', 'utf8');
 const feed = (name) => readFileSync(`tests/fixtures/feeds/iodeos-ota-${name}.json`, 'utf8');
@@ -74,7 +74,15 @@ test('latest build reads the newer feeds, missing comma and all', () => {
     version: '7.9',
     date: '2026-10-05',
     patch: '2026-09-01',
+    sdk: 36,
     zip: 'https://gitlab.iode.tech/ota/release/-/raw/master/FP5/iode-7.9-20261005-FP5-ota.zip',
+  });
+});
+
+test('a feed that gives the patch and SDK level saves reading the zip', async () => {
+  assert.deepEqual(await metadataOf(latestBuild(feed('fp5'))), {
+    'post-security-patch-level': '2026-09-01',
+    'post-sdk-level': 36,
   });
 });
 
