@@ -78,7 +78,7 @@ const count = plural(current.length, 'device');
   ]}
   edit={[rom.file]}
 >
-  <article data-pagefind-body data-pagefind-meta={`hint:ROM · ${count}`}>
+  <article>
     <PageHead
       title={rom.name}
       logo={{ kind: 'roms', item: rom }}
@@ -136,7 +136,7 @@ const count = plural(current.length, 'device');
       </section>
     )}
 
-    <section aria-labelledby="devices" data-pagefind-ignore>
+    <section aria-labelledby="devices">
       <h2 id="devices">
         Devices <span class="count">{current.length}</span>
       </h2>

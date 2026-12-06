@@ -3,15 +3,7 @@ import { plural } from '../lib/text.js';
 import { trackSearch } from './plausible.js';
 
 const LIMIT = 8;
-let pagefind, loaded;
-
-const loadPagefind = async (url) => {
-  pagefind ??= import(/* @vite-ignore */ url).then(async (module) => {
-    await module.init();
-    return module;
-  });
-  return pagefind;
-};
+let loaded;
 
 const loadCatalogue = () => {
   loaded ??= fetch('/search.json')
@@ -49,19 +41,17 @@ export const resultItem = ({ url, meta }) => {
 };
 
 /** Pages for a URL's words, dropping any that stop a match: "pixel 99 pro" finds "pixel pro" */
-export async function closestPages(url, words, limit) {
-  const pagefind = await loadPagefind(url);
-  const counted = await Promise.all(
-    words.map(async (word) => ({ word, hits: (await pagefind.search(word)).results.length })),
-  );
+export async function closestPages(words, limit) {
+  const catalogue = await loadCatalogue();
+  const counted = words.map((word) => ({ word, hits: matches(catalogue, word).length }));
   // The rarer a word, the likelier it's the typo, so rare ones go first, while half are left
   const query = counted
     .filter(({ hits }) => hits)
     .sort((a, b) => b.hits - a.hits)
     .map(({ word }) => word);
   for (const enough = Math.max(1, words.length / 2); query.length >= enough; query.pop()) {
-    const { results } = await pagefind.search(query.join(' '));
-    if (results.length) return Promise.all(results.slice(0, limit).map((result) => result.data()));
+    const found = matches(catalogue, query.join(' '));
+    if (found.length) return found.slice(0, limit);
   }
   return [];
 }

@@ -15,7 +15,7 @@
     "import": "node scripts/import/run.js",
     "dataset": "node scripts/dataset.js",
     "changelog": "node scripts/changelog.js",
-    "build": "npm run validate && astro build && pagefind --site dist --glob \"{devices/*/*,roms/*}/index.html\"",
+    "build": "npm run validate && astro build",
     "preview": "astro preview",
     "test": "node --test"
   },
@@ -31,7 +31,6 @@
     "@sentry/vite-plugin": "^11.20.0",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
-    "pagefind": "^1.6.0",
     "yaml": "^2.9.1"
   }
 }

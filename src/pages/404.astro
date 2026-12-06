@@ -56,12 +56,11 @@ import { issueUrl } from '../lib/site.js';
   const [, section, ...rest] = pathname.split('/');
   if (section === 'devices' || section === 'roms') {
     const matches = document.querySelector('.matches');
-    const search = document.querySelector('[data-site-search]').dataset.siteSearch;
     const words = rest
       .join(' ')
       .split(/[^a-z0-9]+/i)
       .filter(Boolean);
-    closestPages(search, words, 4)
+    closestPages(words, 4)
       .then((pages) => {
         matches.querySelector('ul').append(...pages.map(resultItem));
         matches.hidden = !pages.length;

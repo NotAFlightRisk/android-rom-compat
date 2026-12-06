@@ -124,10 +124,7 @@ const models = device.aliases?.filter((alias) => !isName(alias)) ?? [];
     .filter((row) => row.generated)
     .map((row) => ({ label: row.rom.name, href: row.source }))}
 >
-  <article
-    data-pagefind-body
-    data-pagefind-meta={`hint:${device.brand.name} · ${device.codenames.join(', ')}`}
-  >
+  <article>
     <PageHead
       title={device.title}
       logo={{ kind: 'brands', item: device.brand }}
@@ -163,7 +160,7 @@ const models = device.aliases?.filter((alias) => !isName(alias)) ?? [];
               ))}
             </ul>
           </div>
-          <div data-view="table" data-pagefind-ignore>
+          <div data-view="table">
             <Matrix
               id="support"
               caption={`ROMs for the ${device.title}`}
@@ -210,7 +207,7 @@ const models = device.aliases?.filter((alias) => !isName(alias)) ?? [];
             })}
           </ul>
         </div>
-        <div data-view="table" data-pagefind-ignore>
+        <div data-view="table">
           <Matrix
             id="support-ended"
             caption={`Ended support for the ${device.title}`}
