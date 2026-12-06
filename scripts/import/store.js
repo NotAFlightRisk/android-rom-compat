@@ -193,6 +193,14 @@ const ownerOf = (id) => {
   return owner ? `${owner.brand}/${owner.key}` : id;
 };
 
+const sameBuild = (a, b) => a?.version === b?.version && a?.date === b?.date;
+
+/** A build keeps last import's patch level when this one didn't read it */
+const withPatch = (row, { latest } = {}) =>
+  row.latest && !row.latest.patch && latest?.patch && sameBuild(row.latest, latest)
+    ? { ...row, latest: { ...row.latest, patch: latest.patch } }
+    : row;
+
 /** Writes upstream/<name>.yml, but throws if a source suddenly loses most of its devices */
 export function writeUpstream(name, devices, { schema = 'upstream', force = false } = {}) {
   const previous = readUpstream(name);
@@ -207,11 +215,13 @@ export function writeUpstream(name, devices, { schema = 'upstream', force = fals
   const kept = Object.entries(before)
     .filter(([id]) => !outOfScope.has(id))
     .map(([id, row]) => [ownerOf(id), row]);
+  const last = Object.fromEntries(kept);
   const ended = kept.filter(([id, row]) => !devices[id] && row.status === 'active');
+  const fresh = Object.entries(devices).map(([id, row]) => [id, withPatch(row, last[id])]);
   const merged = sortedByKey({
-    ...Object.fromEntries(kept),
+    ...last,
     ...Object.fromEntries(ended.map(([id, row]) => [id, { ...row, status: 'discontinued' }])),
-    ...devices,
+    ...Object.fromEntries(fresh),
   });
   const problem = schemaProblem(schema, { imported: today, devices: merged });
   if (problem) throw new Error(`bad row, ${problem}`);
