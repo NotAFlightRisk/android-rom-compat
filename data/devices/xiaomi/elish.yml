@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Xiaomi Pad 5 Pro
+codenames: [elish]
+aliases: [M2105K81AC]
+released: 2021
+soc: Qualcomm SM8250-AC Snapdragon 870
+type: tablet
+hardware: [fingerprint]
+bootloader:
+  unlock: unknown

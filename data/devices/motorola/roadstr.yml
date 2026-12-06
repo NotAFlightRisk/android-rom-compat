@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: edge 70
+codenames: [roadstr]
+aliases: [moto x70 air, XT2601-2, XT2601-3, XT2601-1]
+released: 2025
+soc: Qualcomm SM7750-AB Snapdragon 7 Gen 4
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown
