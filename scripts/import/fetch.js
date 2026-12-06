@@ -68,6 +68,12 @@ export async function fetchMetadata(zip) {
 export const patchOf = (metadata) =>
   metadata?.['post-security-patch-level']?.match(/^\d{4}-\d\d-\d\d$/)?.[0];
 
+/** Android version from a build's SDK level, as in post-sdk-level=37 */
+export const androidOf = (metadata) => {
+  const sdk = Number(metadata?.['post-sdk-level']);
+  return sdk >= 33 ? sdk - 20 : undefined;
+};
+
 export const fetchPatchLevel = async (zip) => patchOf(await fetchMetadata(zip));
 
 /** Runs an async function over items, a few at a time, so nobody's server gets hammered */

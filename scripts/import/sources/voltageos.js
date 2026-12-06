@@ -1,8 +1,7 @@
-import { fetchJson, fetchMetadata, fetchText, mapLimit, patchOf } from '../fetch.js';
+import { androidOf, fetchJson, fetchMetadata, fetchText, mapLimit, patchOf } from '../fetch.js';
 import { brandKey, brandsOf, known, rowsFor, upsertDevice } from '../store.js';
 import { freshest } from './crdroid.js';
 import { dateOf, namesOf, typeOfName } from './evolutionx.js';
-import { androidOf } from './risingos.js';
 
 const OTA = 'VoltageOS/android_vendor_voltageota';
 const API = `https://api.github.com/repos/${OTA}`;

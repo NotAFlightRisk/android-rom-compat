@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { androidOf, byCodename, parse } from '../../scripts/import/sources/risingos.js';
+import { byCodename, parse } from '../../scripts/import/sources/risingos.js';
 
 const build = {
   status: 'active',
@@ -14,15 +14,6 @@ const build = {
   timestamp: 1794757625,
 };
 const now = Date.parse('2026-11-17');
-
-test('Android comes from the SDK level the zip was built for', () => {
-  assert.equal(androidOf({ 'post-sdk-level': '37' }), 17);
-  assert.equal(androidOf({ 'post-sdk-level': '35' }), 15);
-  assert.equal(androidOf({ 'post-sdk-level': '33' }), 13);
-  assert.equal(androidOf({ 'post-sdk-level': '32' }), undefined);
-  assert.equal(androidOf({}), undefined);
-  assert.equal(androidOf(undefined), undefined);
-});
 
 test("variants group by codename, newest first, skipping ones that can't be downloaded", () => {
   const older = { ...build, variant: 'VANILLA', timestamp: 1749000000 };

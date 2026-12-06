@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
+  androidOf,
   fetchHead,
   fetchMetadata,
   fetchPatchLevel,
@@ -88,4 +89,13 @@ test('fetchPatchLevel reads the metadata a build zip opens with', async (t) => {
   assert.equal(await fetchPatchLevel(SOURCE), undefined);
   const { 'post-build': fingerprint } = await fetchMetadata(SOURCE);
   assert.match(fingerprint, /^realme\/RMX2020\/RMX2020:11\//);
+});
+
+test('Android comes from the SDK level the zip was built for', () => {
+  assert.equal(androidOf({ 'post-sdk-level': '37' }), 17);
+  assert.equal(androidOf({ 'post-sdk-level': '35' }), 15);
+  assert.equal(androidOf({ 'post-sdk-level': '33' }), 13);
+  assert.equal(androidOf({ 'post-sdk-level': '32' }), undefined);
+  assert.equal(androidOf({}), undefined);
+  assert.equal(androidOf(undefined), undefined);
 });

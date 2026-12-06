@@ -1,4 +1,4 @@
-import { fetchJson, fetchMetadata, mapLimit, patchOf } from '../fetch.js';
+import { androidOf, fetchJson, fetchMetadata, mapLimit, patchOf } from '../fetch.js';
 import { brandKey, known, upsertDevice } from '../store.js';
 import { freshest } from './crdroid.js';
 import { dateOf, namesOf, typeOfName } from './evolutionx.js';
@@ -8,12 +8,6 @@ const INDEX =
   'https://raw.githubusercontent.com/RisingOS-Revived-devices/RisingOS_Web/refs/heads/main/devices.json';
 const SITE = 'https://risingos-revived-devices.github.io';
 const DAY = 24 * 60 * 60 * 1000;
-
-/** Android version from a build's SDK level, as in post-sdk-level=37 */
-export const androidOf = (metadata) => {
-  const sdk = Number(metadata?.['post-sdk-level']);
-  return sdk >= 33 ? sdk - 20 : undefined;
-};
 
 /** A codename's variants (GAPPS, CORE, VANILLA, MICROG), newest build first */
 export function byCodename(index) {

@@ -1,4 +1,4 @@
-import { BROWSER_UA, fetchPatchLevel, fetchText, mapLimit } from '../fetch.js';
+import { BROWSER_UA, androidOf, fetchMetadata, fetchText, mapLimit, patchOf } from '../fetch.js';
 import { upsertDevice, withoutBrand } from '../store.js';
 
 const SOURCE = 'https://iode.tech/iodeos-official-supported-devices/';
@@ -151,7 +151,9 @@ async function fetchLatest(feed) {
 export default async function iodeos({ previous }) {
   const html = await fetchText(SOURCE, { headers: { 'user-agent': BROWSER_UA } });
   const entries = parseTable(html);
-  const androidOf = Object.fromEntries(entries.map(({ row, feed }) => [feed?.major, row.android]));
+  const androidOfMajor = Object.fromEntries(
+    entries.map(({ row, feed }) => [feed?.major, row.android]),
+  );
   const found = entries.flatMap(({ brand, device, row, feed }) => {
     const key = upsertDevice(brand, device);
     return key ? [{ key, row, feed }] : [];
@@ -160,17 +162,18 @@ export default async function iodeos({ previous }) {
   const failures = [];
   const devices = {};
   await mapLimit(found, 6, async ({ key, row, feed }) => {
-    let latest = previous[key]?.latest;
+    let { latest, android } = previous[key] ?? {};
     try {
       const newest = feed && (await fetchLatest(feed));
       const { zip, ...build } = newest || {};
-      const patch = zip && (await fetchPatchLevel(zip).catch(() => undefined));
+      const metadata = zip && (await fetchMetadata(zip));
+      const patch = patchOf(metadata);
       latest = newest && { ...build, ...(patch && { patch }) };
+      android = androidOf(metadata) ?? androidOfMajor[majorOf(latest)];
     } catch (error) {
       failures.push(error.message);
     }
     const { source, install, features, ...head } = row;
-    const android = androidOf[majorOf(latest)];
     devices[key] = {
       ...head,
       ...(android && { android }),
