@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  volte: { status: partial, note: "Calls echo on speakerphone and can't be recorded", android: 16, build: '11.10', checked: 2026-08-11, source: https://github.com/Evolution-X/OTA/blob/1179f4115f4e0dae7e68d34528c94f4c65147868/changelogs/dm3q.txt }
-  vowifi: { status: partial, note: "Calls echo on speakerphone and can't be recorded", android: 16, build: '11.10', checked: 2026-08-11, source: https://github.com/Evolution-X/OTA/blob/1179f4115f4e0dae7e68d34528c94f4c65147868/changelogs/dm3q.txt }
+  volte: { status: working, inferred: true, note: "The speakerphone echo is fixed in this build, and Evolution X lists no known bugs for it", android: 17, build: '12.4', checked: 2026-12-04, source: https://github.com/Evolution-X/OTA/blob/1069471fc0dcc0bb2d8ea1540c8f3a497f507112/changelogs/dm3q.txt#L12-L19 }
+  vowifi: { status: working, inferred: true, note: "The speakerphone echo is fixed in this build, and Evolution X lists no known bugs for it", android: 17, build: '12.4', checked: 2026-12-04, source: https://github.com/Evolution-X/OTA/blob/1069471fc0dcc0bb2d8ea1540c8f3a497f507112/changelogs/dm3q.txt#L12-L19 }
   esim: { status: working, android: 16, build: '11.10', checked: 2026-08-11, source: https://github.com/Evolution-X/OTA/blob/1179f4115f4e0dae7e68d34528c94f4c65147868/changelogs/dm3q.txt }
