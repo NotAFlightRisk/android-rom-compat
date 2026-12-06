@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: POCO F7 Pro
+codenames: [zorn]
+aliases: [REDMI K80, 24117RK2CG, 24117RK2CC]
+released: 2025
+soc: Qualcomm SM8650 Snapdragon 8 Gen 3
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi 13C 5G
+codenames: [air]
+aliases: [POCO M6 5G, Redmi 13R 5G, 23124RN87G, 23124RN87I, 23124RN87C, 23128PC33I]
+released: 2023
+soc: MediaTek Dimensity 6100+
+hardware: [5g, cellular, fingerprint]
+bootloader:
+  unlock: unknown
