@@ -103,19 +103,22 @@ test('an import with nothing new keeps the old imported date', () => {
   assert.equal(readUpstream('same').imported, today);
 });
 
-test("a build keeps its patch level when the next import doesn't read it", () => {
-  const build = (date, patch) => ({
-    ...row(),
-    latest: { version: '1', date, ...(patch && { patch }) },
+test("a build keeps its Android and patch level when the next import doesn't read them", () => {
+  const build = (date, read) => ({
+    status: 'active',
+    channel: 'stable',
+    ...(read && { android: 16 }),
+    latest: { version: '1', date, ...(read && { patch: '2026-05-01' }) },
+    source: 'https://example.com',
   });
   writeUpstream('patch', {
-    'acme/same': build('2026-06-06', '2026-05-01'),
-    'acme/new': build('2026-06-06', '2026-05-01'),
+    'acme/same': build('2026-06-06', true),
+    'acme/new': build('2026-06-06', true),
   });
   writeUpstream('patch', { 'acme/same': build('2026-06-06'), 'acme/new': build('2026-07-06') });
   const { devices } = readUpstream('patch');
-  assert.equal(devices['acme/same'].latest.patch, '2026-05-01');
-  assert.equal(devices['acme/new'].latest.patch, undefined);
+  assert.deepEqual(Object.entries(devices['acme/same']), Object.entries(build('2026-06-06', true)));
+  assert.deepEqual(devices['acme/new'], build('2026-07-06'));
 });
 
 test('a row that breaks the schema fails the source instead of the whole import', () => {

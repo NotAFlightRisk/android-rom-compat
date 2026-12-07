@@ -195,11 +195,16 @@ const ownerOf = (id) => {
 
 const sameBuild = (a, b) => a?.version === b?.version && a?.date === b?.date;
 
-/** A build keeps last import's patch level when this one didn't read it */
-const withPatch = (row, { latest } = {}) =>
-  row.latest && !row.latest.patch && latest?.patch && sameBuild(row.latest, latest)
-    ? { ...row, latest: { ...row.latest, patch: latest.patch } }
-    : row;
+/** A build keeps last import's Android and patch level when this one didn't read them */
+function withLastRead(row, last = {}) {
+  if (!row.latest || !sameBuild(row.latest, last.latest)) return row;
+  const patch = row.latest.patch ?? last.latest.patch;
+  const latest = { ...row.latest, ...(patch && { patch }) };
+  if (row.android || !last.android) return { ...row, latest };
+  const entries = Object.entries({ ...row, latest });
+  entries.splice(Object.keys(last).indexOf('android'), 0, ['android', last.android]);
+  return Object.fromEntries(entries);
+}
 
 /** Writes upstream/<name>.yml, but throws if a source suddenly loses most of its devices */
 export function writeUpstream(name, devices, { schema = 'upstream', force = false } = {}) {
@@ -217,7 +222,7 @@ export function writeUpstream(name, devices, { schema = 'upstream', force = fals
     .map(([id, row]) => [ownerOf(id), row]);
   const last = Object.fromEntries(kept);
   const ended = kept.filter(([id, row]) => !devices[id] && row.status === 'active');
-  const fresh = Object.entries(devices).map(([id, row]) => [id, withPatch(row, last[id])]);
+  const fresh = Object.entries(devices).map(([id, row]) => [id, withLastRead(row, last[id])]);
   const merged = sortedByKey({
     ...last,
     ...Object.fromEntries(ended.map(([id, row]) => [id, { ...row, status: 'discontinued' }])),
