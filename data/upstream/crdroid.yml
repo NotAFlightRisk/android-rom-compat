@@ -1659,7 +1659,7 @@ devices:
     channel: stable
     android: 17
     maintainer: romeo_13card
-    latest: { version: "13.1", date: 2026-11-30, patch: 2026-11-01 }
+    latest: { version: "13.2", date: 2026-12-07, patch: 2026-11-01 }
     source: https://github.com/crdroidandroid/android_vendor_crDroidOTA/blob/17.0/fog.json
     install: https://xdaforums.com/t/rom-official-android-17-fog-crdroid-13-x.4810945/
   xiaomi/fuxi:

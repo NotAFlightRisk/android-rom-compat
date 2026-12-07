@@ -436,7 +436,7 @@ devices:
     status: active
     android: 15
     relock: no
-    latest: { version: "6.20", date: 2026-11-05, patch: 2026-10-01 }
+    latest: { version: "6.21", date: 2026-12-04, patch: 2026-11-01 }
     source: https://iode.tech/iodeos-official-supported-devices/
     install: https://iode.tech/installation/
     features: { volte: working, vowifi: working }
@@ -468,7 +468,7 @@ devices:
     status: active
     android: 15
     relock: no
-    latest: { version: "6.20", date: 2026-11-05, patch: 2026-10-01 }
+    latest: { version: "6.21", date: 2026-12-04, patch: 2026-11-01 }
     source: https://iode.tech/iodeos-official-supported-devices/
     install: https://iode.tech/installation/
     features: { volte: working, vowifi: working }

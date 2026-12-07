@@ -2796,7 +2796,7 @@ devices:
     maintainer: Vivekachooz
     relock: no
     firmware: "14"
-    latest: { version: "24.0", date: 2026-11-30, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-07, patch: 2026-11-01 }
     source: https://wiki.lineageos.org/devices/oscar/
     install: https://wiki.lineageos.org/devices/oscar/install/
   realme/oscarc:
@@ -4495,7 +4495,7 @@ devices:
     android: 17
     maintainer: lolipuru
     relock: no
-    latest: { version: "24.0", date: 2026-11-30, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-07, patch: 2026-11-01 }
     source: https://wiki.lineageos.org/devices/fuxi/
     install: https://wiki.lineageos.org/devices/fuxi/install/
   xiaomi/gale:

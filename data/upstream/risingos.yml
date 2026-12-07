@@ -80,6 +80,7 @@ devices:
     source: https://risingos-revived-devices.github.io/downloads/?codename=panther
   google/rango:
     status: active
+    android: 17
     maintainer: EliteDarkKaiser
     latest: { version: "9", date: 2026-11-12, patch: 2026-11-01 }
     source: https://risingos-revived-devices.github.io/downloads/?codename=rango
