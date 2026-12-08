@@ -98,3 +98,7 @@ test('a codename can never be a brand name, wherever it is in the list', () => {
 test('builds from the future are caught', () => {
   expectProblem(/devices\.acme\/comet\.latest\.date: can't be in the future/);
 });
+
+test('reports dataset files with the wrong YAML extension', () => {
+  expectProblem(/devices\/acme\/ignored\.yaml data files must end in \.yml/);
+});

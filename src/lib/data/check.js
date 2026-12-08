@@ -211,5 +211,7 @@ export function check(data) {
   return problems;
 }
 
-export const fileCount = (data) =>
-  2 + data.roms.length + data.devices.length + data.upstream.length + data.support.length;
+export const dataFiles = (data) =>
+  [data.brands, data.features, ...data.roms, ...data.devices, ...data.upstream, ...data.support].map(
+    (record) => record.file,
+  );

@@ -2,7 +2,7 @@ import { parseArgs } from 'node:util';
 import { relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadData } from '../src/lib/data/load.js';
-import { check, fileCount } from '../src/lib/data/check.js';
+import { check, dataFiles } from '../src/lib/data/check.js';
 
 const { values: args } = parseArgs({
   options: { file: { type: 'string' }, data: { type: 'string' } },
@@ -11,6 +11,11 @@ const data = loadData(args.data ?? fileURLToPath(new URL('../data', import.meta.
 const problems = check(data).filter(
   (problem) => !args.file || resolve(problem.file) === resolve(args.file),
 );
+
+const files = dataFiles(data);
+if (args.file && !problems.length && !files.some((file) => resolve(file) === resolve(args.file))) {
+  problems.push({ file: args.file, path: '', message: 'this path is not a dataset file' });
+}
 
 const byFile = Map.groupBy(problems, (problem) => relative(process.cwd(), problem.file));
 for (const [file, list] of byFile) {
@@ -28,6 +33,6 @@ if (problems.length) {
   process.exitCode = 1;
 } else {
   console.log(
-    `✓ ${args.file ?? `All ${plural(fileCount(data), 'file')}`} look${args.file ? 's' : ''} good`,
+    `✓ ${args.file ?? `All ${plural(files.length, 'file')}`} look${args.file ? 's' : ''} good`,
   );
 }

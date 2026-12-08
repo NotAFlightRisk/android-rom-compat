@@ -5,7 +5,7 @@ import { parse } from 'yaml';
 const yamlFiles = (dir) =>
   existsSync(dir)
     ? readdirSync(dir, { recursive: true })
-        .filter((file) => file.endsWith('.yml'))
+        .filter((file) => /\.ya?ml$/.test(file))
         .map((file) => join(dir, file))
         .sort()
     : [];
@@ -20,7 +20,10 @@ export const getData = () => (cached ??= loadData());
 
 /** Reads every data file, keeping YAML that won't parse as an error rather than a crash */
 export function loadData(root = 'data') {
-  const errors = [];
+  const files = yamlFiles(root);
+  const errors = files
+    .filter((file) => file.endsWith('.yaml'))
+    .map((file) => ({ file, path: '', message: 'data files must end in .yml; rename this file' }));
   const read = (file) => {
     try {
       const value = parse(readFileSync(file, 'utf8'));
@@ -37,7 +40,8 @@ export function loadData(root = 'data') {
     }
   };
   const records = (dir, toKeys) =>
-    yamlFiles(join(root, dir))
+    files
+      .filter((file) => file.startsWith(join(root, dir) + sep) && file.endsWith('.yml'))
       .map((file) => ({ file, ...toKeys(segments(join(root, dir), file)), data: read(file) }))
       .filter((record) => record.data !== undefined);
 
