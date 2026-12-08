@@ -180,7 +180,7 @@ Working locally? Run `npm i` once, then `npm run validate`. It lists every probl
 3 problems in 2 files
 ```
 
-Add `--file data/devices/google/tegu.yml` to check just one file.
+To check just one file, run `npm run validate -- --file data/devices/google/tegu.yml`.
 
 ---
 
