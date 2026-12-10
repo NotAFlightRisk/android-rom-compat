@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Odin3 Portal
+codenames: [odin3portal]
+released: 2026
+soc: Qualcomm Dragonwing™ Q-8750 (CQ8725S)
+type: handheld
+hardware: []
+bootloader:
+  unlock: unknown
