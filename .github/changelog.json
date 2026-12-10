@@ -1,6 +1,7 @@
 {
-  "commit": "6afc28993d0e3168854c72da26309210f49788bd",
+  "commit": "1cbb7a762d36a67e9f284094dfd01544a76e114f",
   "entries": [
+    {"date":"2026-12-10","commit":"1cbb7a7","pr":243,"type":"rom","id":"calyxos","name":"CalyxOS","kind":"updated","fields":["features.android_auto"]},
     {"date":"2026-12-10","commit":"6afc289","pr":242,"type":"device","id":"ayn/odin3portal","name":"Odin3 Portal","kind":"added"},
     {"date":"2026-12-07","commit":"8d0e156","pr":233,"type":"support","id":"google/rango","rom":"risingos","kind":"updated","fields":["android"]},
     {"date":"2026-12-07","commit":"689e279","pr":231,"type":"support","id":"google/rango","rom":"risingos","kind":"updated","fields":["android"]},
