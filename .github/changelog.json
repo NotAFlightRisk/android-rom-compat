@@ -1,6 +1,11 @@
 {
-  "commit": "1d1e07758aad38f29f373c19357d98f8744b88eb",
+  "commit": "5439a7dfa6d340131838f83f57cabe61f5efdb64",
   "entries": [
+    {"date":"2026-12-10","commit":"5439a7d","pr":247,"type":"device","id":"motorola/roadstr","name":"edge 70","kind":"updated","fields":["aliases"]},
+    {"date":"2026-12-10","commit":"5439a7d","pr":247,"type":"support","id":"amazon/raspite","rom":"lineageos-microg","kind":"added"},
+    {"date":"2026-12-10","commit":"5439a7d","pr":247,"type":"support","id":"amazon/sunstone","rom":"lineageos-microg","kind":"added"},
+    {"date":"2026-12-10","commit":"5439a7d","pr":247,"type":"support","id":"nothing/frogger","rom":"crdroid","kind":"added"},
+    {"date":"2026-12-10","commit":"5439a7d","pr":247,"type":"support","id":"xiaomi/mojito","rom":"alphadroid","kind":"updated","fields":["status"],"status":"discontinued"},
     {"date":"2026-12-10","commit":"1d1e077","pr":245,"type":"support","id":"fairphone/fp6","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-10","commit":"4bd81f1","pr":244,"type":"device","id":"fairphone/fp6","name":"The Fairphone (Gen. 6)","kind":"updated","fields":["aliases"]},
     {"date":"2026-12-10","commit":"4bd81f1","pr":244,"type":"device","id":"motorola/mumba","name":"moto G57 Power","kind":"updated","fields":["aliases"]},
