@@ -156,7 +156,7 @@ devices:
     android: 15
     maintainer: rtx4d
     relock: no
-    latest: { version: "22.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "22.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/odin_m2/
     install: https://wiki.lineageos.org/devices/odin_m2/install/
   ayn/odin2:
@@ -165,7 +165,7 @@ devices:
     maintainer: AnandSuresh02, AnierinBliss, djchittoor, onelots
     relock: no
     firmware: "13"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/odin2/
     install: https://wiki.lineageos.org/devices/odin2/install/
   ayn/odin2mini:
@@ -496,7 +496,7 @@ devices:
     maintainer: mikeioannina
     relock: no
     firmware: "17"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/felix/
     install: https://wiki.lineageos.org/devices/felix/install/
   google/flame:
@@ -505,7 +505,7 @@ devices:
     maintainer: mikeioannina, npjohnson
     relock: no
     firmware: "13"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/flame/
     install: https://wiki.lineageos.org/devices/flame/install/
   google/flounder:
@@ -706,7 +706,7 @@ devices:
     maintainer: mikeioannina
     relock: no
     firmware: "13"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/sunfish/
     install: https://wiki.lineageos.org/devices/sunfish/install/
   google/taimen:
@@ -1133,7 +1133,7 @@ devices:
     maintainer: npjohnson, Simex, basamaryan, Androbots, AShiningRay, ROMSG, Geel
     relock: no
     firmware: "7.0"
-    latest: { version: "22.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "22.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/h830/
     install: https://wiki.lineageos.org/devices/h830/install/
     features:
@@ -1169,7 +1169,7 @@ devices:
     maintainer: npjohnson, Simex, basamaryan, Androbots, AShiningRay, ROMSG, Geel
     relock: no
     firmware: "8.0"
-    latest: { version: "22.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "22.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/h870d/
     install: https://wiki.lineageos.org/devices/h870d/install/
     features:
@@ -1192,7 +1192,7 @@ devices:
     maintainer: npjohnson, Simex, basamaryan, Androbots, AShiningRay, ROMSG, Geel
     relock: no
     firmware: "8.0"
-    latest: { version: "22.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "22.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/h873/
     install: https://wiki.lineageos.org/devices/h873/install/
     features:
@@ -1279,7 +1279,7 @@ devices:
     maintainer: Juleast
     relock: no
     firmware: "10"
-    latest: { version: "22.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "22.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/judyp/
     install: https://wiki.lineageos.org/devices/judyp/install/
     features:
@@ -1291,7 +1291,7 @@ devices:
     maintainer: Tuan Anh
     relock: no
     firmware: "10"
-    latest: { version: "22.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "22.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/judypn/
     install: https://wiki.lineageos.org/devices/judypn/install/
     features:
@@ -1534,7 +1534,7 @@ devices:
     maintainer: elginsk8r
     relock: no
     firmware: 14/15/16
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/avatrn/
     install: https://wiki.lineageos.org/devices/avatrn/install/
   motorola/bangkk:
@@ -1608,7 +1608,7 @@ devices:
     maintainer: Deivid Ignacio Parra (Deivid21), Sultanahamer
     relock: no
     firmware: "11"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/capri/
     install: https://wiki.lineageos.org/devices/capri/install/variant1/
   motorola/caprip:
@@ -1668,7 +1668,7 @@ devices:
     maintainer: Vivekachooz, Deivid Ignacio Parra (Deivid21)
     relock: no
     firmware: "12"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/denver/
     install: https://wiki.lineageos.org/devices/denver/install/
   motorola/devon:
@@ -1703,7 +1703,7 @@ devices:
     maintainer: demon000, Tomoms
     relock: no
     firmware: "15"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/eqs/
     install: https://wiki.lineageos.org/devices/eqs/install/
   motorola/evert:
@@ -1727,7 +1727,7 @@ devices:
     maintainer: mikeioannina, Deivid Ignacio Parra (Deivid21)
     relock: no
     firmware: 14/15
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/fogo/
     install: https://wiki.lineageos.org/devices/fogo/install/
   motorola/fogos:
@@ -1766,7 +1766,7 @@ devices:
     maintainer: Rajin Gangadharan (GRajin), Deivid Ignacio Parra (Deivid21)
     relock: no
     firmware: "10"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/guam/
     install: https://wiki.lineageos.org/devices/guam/install/variant1/
   motorola/guamna:
@@ -1839,7 +1839,7 @@ devices:
     android: 15
     maintainer: jro1979, npjohnson
     relock: no
-    latest: { version: "22.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "22.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/lake/
     install: https://wiki.lineageos.org/devices/lake/install/
   motorola/lamu:
@@ -1921,7 +1921,7 @@ devices:
     maintainer: AnierinBliss, Deivid Ignacio Parra (Deivid21)
     relock: no
     firmware: "13"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/milanf/
     install: https://wiki.lineageos.org/devices/milanf/install/
   motorola/montana:
@@ -2017,7 +2017,7 @@ devices:
     maintainer: ItsVixano
     relock: no
     firmware: "11"
-    latest: { version: "23.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "23.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/racer/
     install: https://wiki.lineageos.org/devices/racer/install/
   motorola/rhannah:
@@ -2267,7 +2267,7 @@ devices:
     android: 15
     maintainer: Cyborg2017, rtx4d
     relock: no
-    latest: { version: "22.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "22.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/nx619j/
     install: https://wiki.lineageos.org/devices/nx619j/install/
   nubia/nx651j:
@@ -2283,7 +2283,7 @@ devices:
     maintainer: zlewchan
     relock: no
     firmware: "10"
-    latest: { version: "23.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "23.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/nx659j/
     install: https://wiki.lineageos.org/devices/nx659j/install/variant1/
   nubia/tp1803:
@@ -2453,7 +2453,7 @@ devices:
     maintainer: LuK1337, bgcngm
     relock: no
     firmware: "16"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/erhai/
     install: https://wiki.lineageos.org/devices/erhai/install/variant1/
   oneplus/fairlady:
@@ -2462,7 +2462,7 @@ devices:
     maintainer: LuK1337
     relock: no
     firmware: "17"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/fairlady/
     install: https://wiki.lineageos.org/devices/fairlady/install/
   oneplus/fajita:
@@ -2699,7 +2699,7 @@ devices:
     maintainer: chandu078
     relock: no
     firmware: "16"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/waffle/
     install: https://wiki.lineageos.org/devices/waffle/install/
   oneplus/xueying:
@@ -2823,7 +2823,7 @@ devices:
     maintainer: Vivekachooz
     relock: no
     firmware: "14"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/oscarru/
     install: https://wiki.lineageos.org/devices/oscarru/install/
   realme/piloti:
@@ -2985,7 +2985,7 @@ devices:
     maintainer: Simon1511
     relock: no
     firmware: 13/14/15
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/a73xq/
     install: https://wiki.lineageos.org/devices/a73xq/install/
     features:
@@ -3122,7 +3122,7 @@ devices:
     maintainer: Linux4
     relock: no
     firmware: "12"
-    latest: { version: "23.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "23.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/d1/
     install: https://wiki.lineageos.org/devices/d1/install/
     features:
@@ -3134,7 +3134,7 @@ devices:
     maintainer: Rocky7842, Linux4
     relock: no
     firmware: "12"
-    latest: { version: "23.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "23.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/d1x/
     install: https://wiki.lineageos.org/devices/d1x/install/
     features:
@@ -3203,7 +3203,7 @@ devices:
     maintainer: DaemonMCR, josip-k, krazey
     relock: no
     firmware: "15"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/dm1q/
     install: https://wiki.lineageos.org/devices/dm1q/install/
     features:
@@ -3417,7 +3417,7 @@ devices:
     maintainer: bgcngm
     relock: no
     firmware: "13"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/gts7xlwifi/
     install: https://wiki.lineageos.org/devices/gts7xlwifi/install/
   samsung/ha3g:
@@ -3725,7 +3725,7 @@ devices:
     maintainer: umutcagand
     relock: no
     firmware: "10"
-    latest: { version: "22.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "22.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/m20lte/
     install: https://wiki.lineageos.org/devices/m20lte/install/
     features:
@@ -4047,7 +4047,7 @@ devices:
     maintainer: LuK1337
     relock: no
     firmware: "9"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/discovery/
     install: https://wiki.lineageos.org/devices/discovery/install/
   sony/dogo:
@@ -4169,7 +4169,7 @@ devices:
     maintainer: Tuan Anh
     relock: no
     firmware: "14"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/pdx223/
     install: https://wiki.lineageos.org/devices/pdx223/install/
   sony/pdx224:
@@ -4187,7 +4187,7 @@ devices:
     maintainer: LuK1337, jmpfbmx
     relock: no
     firmware: "14"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/pdx225/
     install: https://wiki.lineageos.org/devices/pdx225/install/
   sony/pdx234:
@@ -4439,7 +4439,7 @@ devices:
     maintainer: Aelin, ArianK16a
     relock: no
     firmware: "15"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/cupid/
     install: https://wiki.lineageos.org/devices/cupid/install/
   xiaomi/davinci:
@@ -4797,7 +4797,7 @@ devices:
     maintainer: bengris32, R0rt1z2, archcloudy
     relock: no
     firmware: "15"
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/plato/
     install: https://wiki.lineageos.org/devices/plato/install/
   xiaomi/polaris:
@@ -4805,7 +4805,7 @@ devices:
     android: 15
     maintainer: bgcngm
     relock: no
-    latest: { version: "22.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "22.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/polaris/
     install: https://wiki.lineageos.org/devices/polaris/install/
   xiaomi/pyxis:
@@ -4880,7 +4880,7 @@ devices:
     android: 16
     maintainer: basamaryan, danielml3
     relock: no
-    latest: { version: "23.2", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "23.2", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/sweet/
     install: https://wiki.lineageos.org/devices/sweet/install/variant1/
   xiaomi/thor:
@@ -4897,7 +4897,7 @@ devices:
     android: 17
     maintainer: Alcatraz323, Flicker372
     relock: no
-    latest: { version: "24.0", date: 2026-12-03, patch: 2026-11-01 }
+    latest: { version: "24.0", date: 2026-12-10, patch: 2026-12-01 }
     source: https://wiki.lineageos.org/devices/thyme/
     install: https://wiki.lineageos.org/devices/thyme/install/
   xiaomi/tissot:

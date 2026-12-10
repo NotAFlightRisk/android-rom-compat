@@ -635,6 +635,14 @@ devices:
     latest: { version: "7.11", date: 2021-10-12 }
     source: https://github.com/crdroidandroid/android_vendor_crDroidOTA/blob/11.0/PNX_sprout.json
     install: https://forum.xda-developers.com/t/rom-11-0-official-crdroid-v7-10-phoenix.4320963/
+  nothing/frogger:
+    status: active
+    channel: stable
+    android: 17
+    maintainer: bun1a
+    latest: { version: "13.2", date: 2026-12-10, patch: 2026-11-01 }
+    source: https://github.com/crdroidandroid/android_vendor_crDroidOTA/blob/17.0/frogger.json
+    install: https://xdaforums.com/t/rom-17-unofficial-crdroid-13-2-for-nothing-phone-4a-frogger.4811968/
   nothing/pong:
     status: discontinued
     channel: stable
