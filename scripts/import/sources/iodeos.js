@@ -59,7 +59,7 @@ function fiveGFeatures(answer, name) {
 
 /** One entry per device row in iodéOS's TablePress table, GSIs left out */
 export function parseTable(html) {
-  const table = html.match(/<table id="tablepress-1"[\s\S]*?<\/table>/)[0];
+  const table = html.match(/<table[^>]*\bid="tablepress-1"[\s\S]*?<\/table>/)[0];
   const at = headerOf(table);
   const body = table.match(/<tbody[\s\S]*?<\/tbody>/)[0];
 
