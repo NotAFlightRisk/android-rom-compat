@@ -592,7 +592,7 @@ devices:
     status: active
     android: 17
     maintainer: { name: K4LCHAKRA & romgharti, link: https://t.me/Rom_project }
-    latest: { version: "4.2", date: 2026-11-07, patch: 2026-11-01 }
+    latest: { version: "4.3", date: 2026-12-10, patch: 2026-12-01 }
     source: https://projectinfinity-x.com/downloads/mojito
     install: https://github.com/ProjectInfinity-X/official_devices/blob/17/flashguide/mojito.txt
   xiaomi/mondrian:
@@ -662,7 +662,7 @@ devices:
     status: active
     android: 17
     maintainer: { name: Liekoo, link: https://t.me/Liieko }
-    latest: { version: "4.2", date: 2026-11-13, patch: 2026-11-01 }
+    latest: { version: "4.3", date: 2026-12-10, patch: 2026-12-01 }
     source: https://projectinfinity-x.com/downloads/sapphire
     install: https://github.com/ProjectInfinity-X/official_devices/blob/17/flashguide/sapphire.txt
   xiaomi/sky:

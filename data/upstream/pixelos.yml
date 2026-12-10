@@ -140,7 +140,7 @@ devices:
     status: active
     android: 17
     maintainer: Aryan
-    latest: { version: "17.0", date: 2026-11-11, patch: 2026-11-01 }
+    latest: { version: "17.0", date: 2026-12-08, patch: 2026-12-01 }
     source: https://pixelos.net/download/martini
     install: https://xdaforums.com/t/rom-14-official-pixelos-aosp-stable-09-12-2023.4644971/
   oneplus/oscaro:
@@ -177,7 +177,7 @@ devices:
     status: active
     android: 17
     maintainer: Karan Parashar
-    latest: { version: "17.0", date: 2026-11-10, patch: 2026-11-01 }
+    latest: { version: "17.0", date: 2026-12-09, patch: 2026-12-01 }
     source: https://pixelos.net/download/porsche
     install: https://xdaforums.com/t/rom-14-official-pixelos-aosp-stable.4650893/
   realme/r5x:
@@ -489,7 +489,7 @@ devices:
     status: active
     android: 17
     maintainer: Raghav Tandon
-    latest: { version: "17.0", date: 2026-11-11, patch: 2026-11-01 }
+    latest: { version: "17.0", date: 2026-12-08, patch: 2026-12-01 }
     source: https://pixelos.net/download/violet
   xiaomi/whyred:
     status: discontinued
