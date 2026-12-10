@@ -1,3 +1,3 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 16, build: '23.2-20261026', checked: 2026-10-26, source: https://github.com/LineageOS/android_device_fairphone_FP6/blob/bbd5af1ac5dde805500073055e965f400d598732/proprietary-files.txt#L979 }
+  volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261208', checked: 2026-12-08, source: https://github.com/LineageOS/android_device_fairphone_FP6/blob/8fc3790deda1fe3c2dacd132baede9a45f8c544b/proprietary-files.txt#L977 }
