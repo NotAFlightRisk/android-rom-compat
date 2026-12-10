@@ -1,6 +1,7 @@
 {
-  "commit": "8d0e156e3e1422fd474883b3e31553a27275da38",
+  "commit": "6afc28993d0e3168854c72da26309210f49788bd",
   "entries": [
+    {"date":"2026-12-10","commit":"6afc289","pr":242,"type":"device","id":"ayn/odin3portal","name":"Odin3 Portal","kind":"added"},
     {"date":"2026-12-07","commit":"8d0e156","pr":233,"type":"support","id":"google/rango","rom":"risingos","kind":"updated","fields":["android"]},
     {"date":"2026-12-07","commit":"689e279","pr":231,"type":"support","id":"google/rango","rom":"risingos","kind":"updated","fields":["android"]},
     {"date":"2026-12-07","commit":"689e279","pr":231,"type":"support","id":"motorola/pstar","rom":"derpfest","kind":"updated","fields":["status"],"status":"discontinued"},
