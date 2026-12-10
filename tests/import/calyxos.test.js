@@ -71,6 +71,14 @@ test('an empty list, like upcoming between launches, is skipped', () => {
   assert.deepEqual(codenames, Object.keys(byCodename).filter((name) => name !== 'stallion'));
 });
 
+test('only current Pixels hand over a zip to read the patch level from', () => {
+  const zip = 'https://release.calyxos.org/ota/tegu/16/tegu-ota_update-260720520.zip';
+  assert.equal(byCodename.tegu.zip, zip);
+  for (const codename of ['fp6', 'fogos', 'otter', 'fp4', 'barbet', 'stallion']) {
+    assert.equal(byCodename[codename].zip, undefined, codename);
+  }
+});
+
 test('supportEnds keeps real months only', () => {
   const ends = supportEnds(devicesYml);
   assert.equal(ends.tegu, '2032-04-01');
