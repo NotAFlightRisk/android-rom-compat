@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: GT Neo6 SE
+codenames: [balese]
+aliases: [RMX3850]
+released: 2024
+soc: Qualcomm SM7675-AB Snapdragon 7+ Gen 3
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: conditional
+  notes: Unlocks with realme's Deep Testing app.
+  source: https://github.com/PixelOS-AOSP/official_devices/blob/827e1d1b7875eb7b7bfd03285d0e855cc651c2ed/API/instructions/balese.md
