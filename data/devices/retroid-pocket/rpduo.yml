@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Retroid Pocket Duo
+codenames: [rpduo]
+released: 2026
+soc: Qualcomm Dragonwing™ Q-7790 (CQ7790S)
+type: handheld
+hardware: []
+bootloader:
+  unlock: unknown

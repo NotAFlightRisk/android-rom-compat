@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: 17 Ultra
+codenames: [nezha]
+aliases: [2512BPNDAG, 2512BPNDAI, 2512BPNDAC, 25128PNA1C]
+released: 2025
+soc: Qualcomm SM8850 Snapdragon 8 Elite Gen 5
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown
