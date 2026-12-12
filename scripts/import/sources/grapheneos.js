@@ -16,6 +16,10 @@ export const parseSupported = (installer) =>
 export const parseAndroid = (releases) =>
   Number(releases.match(/initial release of GrapheneOS based on Android (\d+)/)[1]);
 
+/** Codenames the release list marks as experimental */
+export const parseExperimental = (releases) =>
+  [...releases.matchAll(/href=#(\w+)>[^<]*\(experimental\)/g)].map(([, codename]) => codename);
+
 const level = /<li>(?:full (\d{4}-\d\d-\d\d)|(?:raise|set)[^<]*?patch level to (\d{4}-\d\d-\d\d))/g;
 /** Releases only mention a patch level when it changes, and the page runs newest first */
 export const parsePatch = (releases, version) => {
@@ -27,7 +31,7 @@ export const parsePatch = (releases, version) => {
   }
 };
 
-const named = /((?:Pixel|Nexus|Samsung Galaxy)[\w ]*?(?: \(5G\))?) \((?:<code>)?([a-z0-9]+)(?:<\/code>)?\)/g;
+const named = /((?:Pixel|Nexus|Samsung Galaxy)[\w ]*?(?: \(5G\))?) \((?:<code>)?(?!experimental\b)([a-z0-9]+)(?:<\/code>)?\)/g;
 /** Codename -> name for every device the FAQ has ever mentioned */
 export const parseNamed = (faq) =>
   new Map([...faq.matchAll(named)].map(([, name, codename]) => [codename, name]));
@@ -42,6 +46,7 @@ export function parseBuild(text) {
 export function parse({ installer, faq, releases, latest = {} }) {
   const supported = parseSupported(installer);
   const android = parseAndroid(releases);
+  const experimental = parseExperimental(releases);
   return [...parseNamed(faq)].map(([codename, fullName]) => {
     const active = supported.includes(codename);
     const build = latest[codename];
@@ -53,7 +58,7 @@ export function parse({ installer, faq, releases, latest = {} }) {
     const device = { name, codenames: [codename], bootloader };
     const row = {
       status: active ? 'active' : 'discontinued',
-      channel: 'stable',
+      channel: experimental.includes(codename) ? 'beta' : 'stable',
       ...(active && { android }),
       maintainer: 'GrapheneOS',
       ...(brand === 'Google' && { relock: 'yes' }),
