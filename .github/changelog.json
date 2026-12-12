@@ -1,6 +1,14 @@
 {
-  "commit": "5439a7dfa6d340131838f83f57cabe61f5efdb64",
+  "commit": "01993a5e09d63849adbe972c83bb563573333f68",
   "entries": [
+    {"date":"2026-12-12","commit":"01993a5","pr":248,"type":"device","id":"google/cubs","name":"Pixel 11","kind":"updated","fields":["bootloader"]},
+    {"date":"2026-12-12","commit":"01993a5","pr":248,"type":"device","id":"google/grizzly","name":"Pixel 11 Pro","kind":"updated","fields":["bootloader"]},
+    {"date":"2026-12-12","commit":"01993a5","pr":248,"type":"device","id":"google/kodiak","name":"Pixel 11 Pro XL","kind":"updated","fields":["bootloader"]},
+    {"date":"2026-12-12","commit":"01993a5","pr":248,"type":"device","id":"google/yogi","name":"Pixel 11 Pro Fold","kind":"updated","fields":["bootloader"]},
+    {"date":"2026-12-12","commit":"01993a5","pr":248,"type":"support","id":"google/cubs","rom":"grapheneos","kind":"added"},
+    {"date":"2026-12-12","commit":"01993a5","pr":248,"type":"support","id":"google/grizzly","rom":"grapheneos","kind":"added"},
+    {"date":"2026-12-12","commit":"01993a5","pr":248,"type":"support","id":"google/kodiak","rom":"grapheneos","kind":"added"},
+    {"date":"2026-12-12","commit":"01993a5","pr":248,"type":"support","id":"google/yogi","rom":"grapheneos","kind":"added"},
     {"date":"2026-12-10","commit":"5439a7d","pr":247,"type":"device","id":"motorola/roadstr","name":"edge 70","kind":"updated","fields":["aliases"]},
     {"date":"2026-12-10","commit":"5439a7d","pr":247,"type":"support","id":"amazon/raspite","rom":"lineageos-microg","kind":"added"},
     {"date":"2026-12-10","commit":"5439a7d","pr":247,"type":"support","id":"amazon/sunstone","rom":"lineageos-microg","kind":"added"},
