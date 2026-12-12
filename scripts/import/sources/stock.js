@@ -264,7 +264,7 @@ export default async function stock({ previous = {} } = {}) {
     const found = await fetchText(page.replace(/(\/web\/\d+)\//, '$1id_/'))
       .then((html) => motorolaReleases(html, page))
       .catch(() => []);
-    if (!found.length) lost(page.includes('archive.org') ? `${page} (archived)` : page, page);
+    if (!found.length) lost(page === MOTOROLA_LIVE ? page : `${page} (archived)`, page);
     releases.push(...found);
   }
 
