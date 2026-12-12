@@ -1,6 +1,8 @@
 {
-  "commit": "30c4ea28bb300de8599b54f7ed44c1a76f5807ef",
+  "commit": "0936f4d044e366975834ec980a86b716da405b41",
   "entries": [
+    {"date":"2026-12-12","commit":"0936f4d","pr":253,"type":"device","id":"ayn/odin3","name":"Odin 3","kind":"updated","fields":["soc"]},
+    {"date":"2026-12-12","commit":"0936f4d","pr":253,"type":"device","id":"fairphone/fp6","name":"The Fairphone (Gen. 6)","kind":"updated","fields":["soc"]},
     {"date":"2026-12-12","commit":"30c4ea2","pr":252,"type":"device","id":"sony/pdx257","name":"Xperia 10 VII","kind":"updated","fields":["aliases"]},
     {"date":"2026-12-12","commit":"30c4ea2","pr":252,"type":"device","id":"sony/pdx268","name":"Xperia 10 VIII","kind":"updated","fields":["aliases"]},
     {"date":"2026-12-12","commit":"30c4ea2","pr":252,"type":"device","id":"xiaomi/raphael","name":"Mi 9T Pro","kind":"updated","fields":["aliases"]},
