@@ -1,6 +1,8 @@
 {
-  "commit": "fdf4b42becb2241aaa4893e1ceaf87f2bf0525c0",
+  "commit": "a4d7b404bd2f3f3113b6b0a0a6631aaa6cee7191",
   "entries": [
+    {"date":"2026-12-12","commit":"a4d7b40","pr":256,"type":"device","id":"fairphone/fp6","name":"Fairphone (Gen. 6)","kind":"updated","fields":["name","aliases","slug"]},
+    {"date":"2026-12-12","commit":"a4d7b40","pr":256,"type":"device","id":"motorola/bronco","name":"ThinkPhone","kind":"updated","fields":["name","aliases","slug"]},
     {"date":"2026-12-12","commit":"fdf4b42","pr":254,"type":"device","id":"nothing/frogger","name":"Phone (4a)","kind":"updated","fields":["bootloader"]},
     {"date":"2026-12-12","commit":"0936f4d","pr":253,"type":"device","id":"ayn/odin3","name":"Odin 3","kind":"updated","fields":["soc"]},
     {"date":"2026-12-12","commit":"0936f4d","pr":253,"type":"device","id":"fairphone/fp6","name":"The Fairphone (Gen. 6)","kind":"updated","fields":["soc"]},
