@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  volte: { status: broken, note: "Calls over 4G and 5G don't work on the first build, with a fix due in the next one", android: 17, build: '2026121000', checked: 2026-12-12, source: https://github.com/GrapheneOS/grapheneos.org/blob/4f41b62d85c3286237552b37e76f76c6ef5c8751/static/releases.html#L721 }

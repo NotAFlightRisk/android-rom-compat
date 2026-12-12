@@ -55,6 +55,15 @@ test('a partial patch level is skipped, and two in one release take the newer', 
   assert.equal(parsePatch(feed.releases, '2025061600'), '2024-02-05');
 });
 
+test('experimental devices are beta builds, and the label is not a codename', () => {
+  const faq = `${feed.faq}<li>Pixel 9a (experimental)</li>`;
+  const releases = `<a href=#tegu>Pixel 9a (experimental)</a>${feed.releases}`;
+  const devices = byCodename(parse({ ...feed, faq, releases }));
+  assert.equal(devices.tegu.row.channel, 'beta');
+  assert.equal(devices.stallion.row.channel, 'stable');
+  assert.equal(devices.experimental, undefined);
+});
+
 test('legacy devices are discontinued, with no Android or install link', () => {
   const devices = byCodename(parse(feed));
   assert.deepEqual(devices.bramble.row, {
