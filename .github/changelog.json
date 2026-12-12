@@ -1,6 +1,9 @@
 {
-  "commit": "01993a5e09d63849adbe972c83bb563573333f68",
+  "commit": "ba5f775c7c171cad5a604dde8d1ed2ee1cfddae4",
   "entries": [
+    {"date":"2026-12-12","commit":"573b811","pr":249,"type":"device","id":"realme/balese","name":"GT Neo6 SE","kind":"added"},
+    {"date":"2026-12-12","commit":"573b811","pr":249,"type":"device","id":"retroid-pocket/rpduo","name":"Retroid Pocket Duo","kind":"added"},
+    {"date":"2026-12-12","commit":"573b811","pr":249,"type":"device","id":"xiaomi/nezha","name":"17 Ultra","kind":"added"},
     {"date":"2026-12-12","commit":"01993a5","pr":248,"type":"device","id":"google/cubs","name":"Pixel 11","kind":"updated","fields":["bootloader"]},
     {"date":"2026-12-12","commit":"01993a5","pr":248,"type":"device","id":"google/grizzly","name":"Pixel 11 Pro","kind":"updated","fields":["bootloader"]},
     {"date":"2026-12-12","commit":"01993a5","pr":248,"type":"device","id":"google/kodiak","name":"Pixel 11 Pro XL","kind":"updated","fields":["bootloader"]},
