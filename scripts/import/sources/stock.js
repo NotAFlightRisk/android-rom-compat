@@ -203,6 +203,15 @@ export function join(devices, releases) {
   return rows;
 }
 
+/** A row from a page this run couldn't read beats whatever stood in for it */
+export const keepUnread = (rows, previous, unread) =>
+  Object.fromEntries(
+    Object.entries(rows).map(([id, row]) => [
+      id,
+      unread.has(previous[id]?.source) ? previous[id] : row,
+    ]),
+  );
+
 /** Pixels endoflife.date doesn't list get CalyxOS's manufacturer support date instead */
 export function fromCalyxos(devices, rows, ends) {
   const source = 'https://calyxos.org/docs/guide/device-support/';
@@ -215,15 +224,20 @@ export function fromCalyxos(devices, rows, ends) {
   return extra;
 }
 
-export default async function stock() {
+export default async function stock({ previous = {} } = {}) {
   const brands = new Set([...Object.values(products), 'xiaomi', 'lg', 'asus']);
   const devices = loadData(DATA).devices.filter(({ brand }) => brands.has(brand));
 
   const releases = [];
   const failed = [];
+  const unread = new Set();
+  const lost = (name, source) => {
+    failed.push(name);
+    unread.add(source);
+  };
   for (const [product, brand] of Object.entries(products)) {
     const json = await fetchJson(`https://endoflife.date/api/v1/products/${product}`).catch(
-      () => void failed.push(product),
+      () => void lost(product, `https://endoflife.date/${product}`),
     );
     for (const release of json?.result.releases ?? []) {
       const row = stockRow(release, json.result.links.html);
@@ -232,25 +246,25 @@ export default async function stock() {
   }
   if (failed.length === Object.keys(products).length) throw new Error('endoflife.date is down');
   const xiaomi = await xiaomiReleases().catch(() => {
-    failed.push('xiaomi');
+    lost('xiaomi', XIAOMI_PAGE);
     return [];
   });
   releases.push(...xiaomi);
   const onePlus = await fetchText(ONEPLUS)
     .then(onePlusReleases)
     .catch(() => []);
-  if (!onePlus.length) failed.push('oneplus.com');
+  if (!onePlus.length) lost('oneplus.com', ONEPLUS);
   releases.push(...onePlus);
   const asus = await fetchText(ASUS)
     .then(asusReleases)
     .catch(() => []);
-  if (!asus.length) failed.push('asus.com');
+  if (!asus.length) lost('asus.com', ASUS);
   releases.push(...asus);
   for (const page of motorolaPages) {
     const found = await fetchText(page.replace(/(\/web\/\d+)\//, '$1id_/'))
       .then((html) => motorolaReleases(html, page))
       .catch(() => []);
-    if (!found.length) failed.push(page.includes('archive.org') ? `${page} (archived)` : page);
+    if (!found.length) lost(page === MOTOROLA_LIVE ? page : `${page} (archived)`, page);
     releases.push(...found);
   }
 
@@ -262,5 +276,5 @@ export default async function stock() {
     ...(Object.keys(extra).length ? [`${Object.keys(extra).length} more from CalyxOS`] : []),
     ...(failed.length ? [`couldn't read ${failed.join(', ')}`] : []),
   ];
-  return { devices: { ...rows, ...extra }, note: notes.join(', ') };
+  return { devices: keepUnread({ ...rows, ...extra }, previous, unread), note: notes.join(', ') };
 }
