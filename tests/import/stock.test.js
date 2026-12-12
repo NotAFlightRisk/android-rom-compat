@@ -5,6 +5,7 @@ import {
   asusReleases,
   fromCalyxos,
   join,
+  keepUnread,
   lgRows,
   motorolaReleases,
   nameKeys,
@@ -232,4 +233,21 @@ test("ASUS's list runs support to the end of the year it gives", () => {
     { brand: 'asus', label: 'ROG Phone 3', row: { security_until: '2022-12-31', source } },
     { brand: 'asus', label: 'Zenfone 8 FLIP', row: { security_until: '2023-12-31', source } },
   ]);
+});
+
+test("a row from a page it couldn't read stays, rather than whatever stood in for it", () => {
+  const page = 'https://en-us.support.motorola.com/app/software-security-update';
+  const eol = 'https://endoflife.date/motorola-mobility';
+  const previous = {
+    'motorola/bangkk': { security_until: '2027-08-01', source: page },
+    'motorola/avatrn': { security_until: '2027-05-31', source: eol },
+  };
+  const rows = {
+    'motorola/bangkk': { security_until: '2027-08-31', source: eol },
+    'motorola/avatrn': { security_until: '2027-06-30', source: eol },
+  };
+  assert.deepEqual(keepUnread(rows, previous, new Set([page])), {
+    'motorola/bangkk': previous['motorola/bangkk'],
+    'motorola/avatrn': rows['motorola/avatrn'],
+  });
 });
