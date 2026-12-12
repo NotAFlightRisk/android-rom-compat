@@ -1,6 +1,7 @@
 {
-  "commit": "ba5f775c7c171cad5a604dde8d1ed2ee1cfddae4",
+  "commit": "f090ed27e10468023f9e064b5ba85b1154c9ba5b",
   "entries": [
+    {"date":"2026-12-12","commit":"f090ed2","pr":251,"type":"support","id":"nothing/frogger","rom":"crdroid","kind":"updated","fields":["features.volte","features.vowifi","features.nfc"]},
     {"date":"2026-12-12","commit":"573b811","pr":249,"type":"device","id":"realme/balese","name":"GT Neo6 SE","kind":"added"},
     {"date":"2026-12-12","commit":"573b811","pr":249,"type":"device","id":"retroid-pocket/rpduo","name":"Retroid Pocket Duo","kind":"added"},
     {"date":"2026-12-12","commit":"573b811","pr":249,"type":"device","id":"xiaomi/nezha","name":"17 Ultra","kind":"added"},
