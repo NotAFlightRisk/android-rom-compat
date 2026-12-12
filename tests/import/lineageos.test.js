@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { latestBuild, parseWiki } from '../../scripts/import/sources/lineageos.js';
+import { latestBuild, parseWiki, withBuild } from '../../scripts/import/sources/lineageos.js';
 
 const dir = 'tests/fixtures/feeds/lineageos-wiki';
 const entries = parseWiki(readdirSync(dir).map((file) => readFileSync(`${dir}/${file}`, 'utf8')));
@@ -98,4 +98,11 @@ test('latest build comes from the newest build and its first file', () => {
   assert.deepEqual(latestBuild(builds), expected);
   assert.deepEqual(latestBuild(builds.toReversed()), expected);
   assert.equal(latestBuild([]), undefined);
+});
+
+test("a build's own Android beats the branch the wiki has moved to", () => {
+  const row = { status: 'active', android: 17, relock: 'no', source: 'wiki', install: 'guide' };
+  const latest = { version: '23.2', date: '2026-12-06' };
+  assert.deepEqual(withBuild(row, latest), { ...row, android: 16, latest });
+  assert.deepEqual(withBuild(row), row);
 });

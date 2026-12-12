@@ -37,6 +37,8 @@ const locked =
 /** On Samsung the flag means One UI 8, which its brand policy covers */
 const notUnlockable = (file) => file.is_unlockable === false && file.vendor !== 'Samsung';
 
+const androidOf = (version) => Math.floor(Number.parseFloat(version)) - 7;
+
 /** One entry per codename from the wiki's device files, variants folded into the first */
 export function parseWiki(texts) {
   const files = texts
@@ -57,7 +59,7 @@ function parseDevice(codename, [first, ...variants], codenames) {
   );
   const source = `${WIKI}/${codename}/`;
   const maintainers = first.maintainers ?? [];
-  const branch = Number.parseFloat(first.current_branch);
+  const android = androidOf(first.current_branch);
   const firmware = first.before_install?.version;
   const features = Object.fromEntries(
     (first.quirks ?? []).flatMap((quirk) =>
@@ -79,7 +81,7 @@ function parseDevice(codename, [first, ...variants], codenames) {
     },
     row: {
       status: maintainers.length ? 'active' : 'discontinued',
-      ...(branch && { android: Math.floor(branch) - 7 }),
+      ...(android && { android }),
       ...(maintainers.length && { maintainer: maintainers.join(', ') }),
       relock: 'no',
       ...(firmware && { firmware: String(firmware) }),
@@ -100,6 +102,15 @@ export function latestBuild(builds) {
   const patch = build.files?.[0]?.os_patch_level;
   return { version: build.version, date: build.date, ...(patch && { patch }) };
 }
+
+/** A wiki row with its newest build, whose Android wins as the wiki can be a version ahead */
+export const withBuild = ({ source, install, features, ...head }, latest) => ({
+  ...head,
+  ...(latest && { android: androidOf(latest.version), latest }),
+  source,
+  install,
+  ...(features && { features }),
+});
 
 export default async function lineageos({ previous }) {
   const wiki = clone('https://github.com/LineageOS/lineage_wiki', ['_data/devices']);
@@ -124,14 +135,7 @@ export default async function lineageos({ previous }) {
         failures.push(error.message);
       }
     }
-    const { source, install, features, ...head } = row;
-    devices[key] = {
-      ...head,
-      ...(latest && { latest }),
-      source,
-      install,
-      ...(features && { features }),
-    };
+    devices[key] = withBuild(row, latest);
   });
 
   const note = failures.length && `builds feed failed ${failures.length} times (${failures[0]})`;
