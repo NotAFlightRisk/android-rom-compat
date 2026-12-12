@@ -2,7 +2,7 @@
 name: Odin 3
 codenames: [odin3]
 released: 2025
-soc: Qualcomm Dragonwing™ CQ8725S (CQ8725S)
+soc: Qualcomm Dragonwing™ Q-8750 (CQ8725S)
 type: handheld
 hardware: []
 bootloader:
