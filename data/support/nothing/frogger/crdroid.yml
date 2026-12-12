@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  volte: { status: working, android: 17, build: '13.2', checked: 2026-12-08, source: https://github.com/crdroidandroid/android_vendor_crDroidOTA/blob/6fd0deb475cf7b394f8a087f8ad7ae20bbde896c/frogger_changelog.txt#L18-L21 }
+  vowifi: { status: working, android: 17, build: '13.2', checked: 2026-12-08, source: https://github.com/crdroidandroid/android_vendor_crDroidOTA/blob/6fd0deb475cf7b394f8a087f8ad7ae20bbde896c/frogger_changelog.txt#L18-L21 }
+  nfc: { status: working, android: 17, build: '13.2', checked: 2026-12-08, source: https://github.com/crdroidandroid/android_vendor_crDroidOTA/blob/6fd0deb475cf7b394f8a087f8ad7ae20bbde896c/frogger_changelog.txt#L18-L21 }
