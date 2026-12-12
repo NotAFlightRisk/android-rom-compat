@@ -1,6 +1,7 @@
 {
-  "commit": "0936f4d044e366975834ec980a86b716da405b41",
+  "commit": "fdf4b42becb2241aaa4893e1ceaf87f2bf0525c0",
   "entries": [
+    {"date":"2026-12-12","commit":"fdf4b42","pr":254,"type":"device","id":"nothing/frogger","name":"Phone (4a)","kind":"updated","fields":["bootloader"]},
     {"date":"2026-12-12","commit":"0936f4d","pr":253,"type":"device","id":"ayn/odin3","name":"Odin 3","kind":"updated","fields":["soc"]},
     {"date":"2026-12-12","commit":"0936f4d","pr":253,"type":"device","id":"fairphone/fp6","name":"The Fairphone (Gen. 6)","kind":"updated","fields":["soc"]},
     {"date":"2026-12-12","commit":"30c4ea2","pr":252,"type":"device","id":"sony/pdx257","name":"Xperia 10 VII","kind":"updated","fields":["aliases"]},
