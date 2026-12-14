@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261213', checked: 2026-12-13, source: https://github.com/LineageOS/android_device_xiaomi_sm8150-common/blob/1e6a5b7c217eb448517663fb51350231d0b75231/proprietary-files.txt#L348 }
