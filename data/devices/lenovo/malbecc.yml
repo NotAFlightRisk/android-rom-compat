@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Xiaoxin Pad Pro 13
+codenames: [malbecc]
+aliases: [TB376FC]
+released: 2026
+soc: Qualcomm SM8735P Snapdragon 8s Gen 4
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown
