@@ -56,6 +56,22 @@ test('model names lose "The" and "(beta)", and "and" splits off aliases', () => 
   assert.equal(byCodename.jasmine_sprout.device.name, 'Mi A2');
 });
 
+test('an "and" inside brackets stays part of the name', () => {
+  const devices = `
+modern_codenames: [FP6, bramble]
+FP6:
+  brand: fairphone
+  model: The Fairphone (Gen. 6 and Gen. 6+)
+bramble:
+  brand: pixel
+  model: Pixel 4a (5G) and Pixel 5
+`;
+  const [fp6, bramble] = parse(devices, 'stable: []').map(({ device }) => device);
+  assert.equal(fp6.name, 'Fairphone (Gen. 6 and Gen. 6+)');
+  assert.deepEqual(fp6.aliases, []);
+  assert.deepEqual([bramble.name, bramble.aliases], ['Pixel 4a (5G)', ['Pixel 5']]);
+});
+
 test('upcoming and previous devices have no build, so no latest or install', () => {
   const { status, channel, latest } = byCodename.stallion.row;
   assert.deepEqual([status, channel, latest], ['active', 'beta', undefined]);

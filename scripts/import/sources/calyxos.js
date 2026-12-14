@@ -42,7 +42,7 @@ export function parse(devicesYml, downloadsYml) {
       const build = builds.get(codename);
       const [name, ...aliases] = model
         .replace(/^The\s+|\s+\(beta\)$/gi, '')
-        .split(/\s+and\s+/)
+        .split(/\s+and\s+(?![^(]*\))/)
         .map((part) => withoutBrand(part, brandName(brand)));
       const row = {
         status,
