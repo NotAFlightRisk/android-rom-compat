@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Pixel C
-codenames: [dragon]
+codenames: [dragon, sphynx]
 released: 2015
 soc: NVIDIA Tegra X1 (T210)
 type: tablet
