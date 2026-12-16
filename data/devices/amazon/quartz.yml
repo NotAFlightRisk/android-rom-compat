@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Fire 7 (2022)
+codenames: [quartz]
+aliases: [KFQUWI]
+released: 2022
+soc: MediaTek MT8168
+type: tablet
+hardware: []
+bootloader:
+  unlock: no
+  notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.
+  source: https://wiki.lineageos.org/devices/quartz/install/

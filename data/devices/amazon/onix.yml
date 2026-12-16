@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Fire HD 8 (2020)
+codenames: [onix]
+aliases: [Fire HD 8 Plus (2020), KFONWI]
+released: 2020
+soc: MediaTek MT8168
+type: tablet
+hardware: []
+bootloader:
+  unlock: no
+  notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.
+  source: https://wiki.lineageos.org/devices/onix/install/variant1/
