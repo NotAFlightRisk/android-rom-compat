@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: moto g73 5G
 codenames: [devonf]
+aliases: [XT2237-1, XT2237-2]
 released: 2023
 soc: MediaTek Dimensity 930
 hardware: [5g, cellular, fingerprint, nfc]
