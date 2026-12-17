@@ -175,3 +175,20 @@ test('a device has ended once its ROMs stop, but not before any start', () => {
   for (const rom of data.roms) rom.data.status = 'discontinued';
   assert.deepEqual(endedOf(), { rocket: true, comet: false });
 });
+
+test('device names sort numbers naturally', () => {
+  const data = loadData('tests/fixtures/good');
+  const [original] = data.devices;
+  for (const name of ['Pixel 10', 'Pixel 2']) {
+    data.devices.push({
+      ...original,
+      key: name.toLowerCase().replaceAll(' ', '-'),
+      id: `acme/${name.toLowerCase().replaceAll(' ', '-')}`,
+      data: { ...original.data, name },
+    });
+  }
+  const names = buildModel(data).devices
+    .filter((device) => device.name.startsWith('Pixel '))
+    .map((device) => device.name);
+  assert.deepEqual(names, ['Pixel 2', 'Pixel 10']);
+});
