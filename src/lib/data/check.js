@@ -34,8 +34,33 @@ export function check(data) {
   const validate = (schema, { file, data: value }) => {
     if (schemas[schema](value)) return true;
     const seen = new Set();
-    for (const error of schemas[schema].errors) {
-      if (error.keyword === 'if' || error.schemaPath.includes('/anyOf/')) continue;
+    const errors = schemas[schema].errors;
+    const under = (path, parent) => path.startsWith(`${parent}/`);
+    const within = (path, parent) => path === parent || under(path, parent);
+    // A value that fails an anyOf is checked against every branch. An object was meant for the
+    // object branch, so report that branch's errors. Anything else gets the anyOf's summary,
+    // unless it sits inside an object branch, like a feature's source, where its branches say more
+    const anyOfs = errors.filter((error) => error.keyword === 'anyOf');
+    const branchOf = ({ schema: branches, data }) =>
+      isObject(data) ? branches.findIndex((branch) => branch.type === 'object') : -1;
+    const objects = anyOfs.filter((error) => branchOf(error) >= 0);
+    const summaries = anyOfs
+      .filter((error) => branchOf(error) < 0)
+      .map((error) => error.instancePath)
+      .filter((path) => !objects.some((parent) => under(path, parent.instancePath)));
+    const otherBranch = ({ instancePath, schemaPath }) =>
+      objects.some(
+        (parent) =>
+          parent.instancePath === instancePath &&
+          under(schemaPath, parent.schemaPath) &&
+          !under(schemaPath, `${parent.schemaPath}/${branchOf(parent)}`),
+      );
+    const hidden = (error) =>
+      error.keyword === 'anyOf'
+        ? !summaries.includes(error.instancePath)
+        : summaries.some((path) => within(error.instancePath, path)) || otherBranch(error);
+    for (const error of errors) {
+      if (error.keyword === 'if' || hidden(error)) continue;
       const path = pathOf(error.instancePath, error.params.missingProperty);
       const message = explain(error);
       if (!seen.has(path + message)) report(file, path, message);

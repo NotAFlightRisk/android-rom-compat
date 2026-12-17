@@ -102,3 +102,34 @@ test('builds from the future are caught', () => {
 test('reports dataset files with the wrong YAML extension', () => {
   expectProblem(/devices\/acme\/ignored\.yaml data files must end in \.yml/);
 });
+
+test('a feature answer with a mistake in it names the mistake', () => {
+  const data = loadData('tests/fixtures/good');
+  const support = data.support.find((entry) => entry.file.endsWith('/handmadeos.yml'));
+  support.data.features = {
+    volte: { status: 'working', notes: 'Needs carrier config' },
+    nfc: { status: 'working', checked: '2026-13-01' },
+    push: { status: 'working', source: 'tested myself' },
+    widevine: 5,
+  };
+  support.data.relock = { status: 'yes' };
+  assert.deepEqual(
+    check(data).map(({ path, message }) => `${path}: ${message}`),
+    [
+      'relock.note: is missing',
+      `features.volte: "notes" isn't a field we know, check the spelling`,
+      `features.nfc.checked: "2026-13-01" isn't a real date. Use YYYY-MM-DD, like 2026-08-01`,
+      `features.push.source: "tested myself" isn't a full link, like https://example.com`,
+      `features.push.source: "tested myself" should be "tested"`,
+      'features.widevine: should be a status, or { status, note }',
+    ],
+  );
+});
+
+test('a source that is not a link says so', () => {
+  expectProblem(/rocket\/tidyos\.yml source: "example\.com" isn't a full link/);
+  assert.ok(
+    !bad.some((line) => line.includes('undefined')),
+    bad.filter((line) => line.includes('undefined')).join('\n'),
+  );
+});
