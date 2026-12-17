@@ -21,7 +21,8 @@ writeFileSync(
     relock,
   }),
 );
-const { writeUpstream, readUpstream, upsertDevice } = await import('../../scripts/import/store.js');
+const { discardFiles, holdFiles, writeUpstream, readUpstream, upsertDevice } =
+  await import('../../scripts/import/store.js');
 const { today } = await import('../../src/lib/dates.js');
 
 const row = (status = 'active') => ({ status, source: 'https://example.com' });
@@ -42,7 +43,13 @@ test('devices that vanish are kept as discontinued', () => {
   const gone = { ...row(), latest: { date: '2026-01-01' } };
   writeUpstream('ended', { 'acme/keep': row(), 'acme/gone': gone });
   const result = writeUpstream('ended', { 'acme/keep': row() });
-  assert.deepEqual(result, { rows: 2, added: 0, ended: 1 });
+  assert.deepEqual(result, {
+    rows: 2,
+    added: 0,
+    ended: 1,
+    skipped: [],
+    accepted: { 'acme/keep': row() },
+  });
   assert.deepEqual(readUpstream('ended').devices['acme/gone'], {
     status: 'discontinued',
     source: 'https://example.com',
@@ -121,11 +128,43 @@ test("a build keeps its Android and patch level when the next import doesn't rea
   assert.deepEqual(devices['acme/new'], build('2026-07-06'));
 });
 
-test('a row that breaks the schema fails the source instead of the whole import', () => {
-  writeUpstream('broken', { 'acme/a': row() });
-  const bad = { 'acme/a': { ...row(), latest: { date: '+057647-02-01' } } };
-  assert.throws(() => writeUpstream('broken', bad), /bad row, devices\.acme\/a\.latest\.date/);
-  assert.equal(readUpstream('broken').devices['acme/a'].latest, undefined);
+test('a row that breaks the schema is skipped, and last import keeps its row', () => {
+  writeUpstream('broken', { 'acme/a': row(), 'acme/b': row() });
+  const bad = { 'acme/a': { ...row(), latest: { date: '+057647-02-01' } }, 'acme/b': row() };
+  const result = writeUpstream('broken', bad);
+  assert.deepEqual(result.skipped, ['acme/a: bad date']);
+  assert.deepEqual(readUpstream('broken').devices, { 'acme/a': row(), 'acme/b': row() });
+});
+
+test('a build dated after today is skipped too', () => {
+  writeUpstream('future', { 'acme/a': row() });
+  const next = { 'acme/a': { ...row(), latest: { date: '2999-01-01' } } };
+  assert.deepEqual(writeUpstream('future', next).skipped, ['acme/a: date in the future']);
+  assert.equal(readUpstream('future').devices['acme/a'].latest, undefined);
+});
+
+test("a new phone whose only row is skipped doesn't leave a device file", () => {
+  holdFiles();
+  upsertDevice('Acme', { name: 'Ghost', codenames: ['ghost'] });
+  upsertDevice('Acme', { name: 'Solid', codenames: ['solid'] });
+  const rows = {
+    'acme/ghost': { ...row(), latest: { date: '+057647-02-01' } },
+    'acme/solid': row(),
+  };
+  writeUpstream('ghosts', rows);
+  const device = (codename) => join(process.env.DATA_DIR, `devices/acme/${codename}.yml`);
+  assert.ok(!existsSync(device('ghost')));
+  assert.ok(existsSync(device('solid')));
+});
+
+test('a source that fails leaves no new device files behind', () => {
+  writeUpstream('lost', rows(10));
+  holdFiles();
+  upsertDevice('Acme', { name: 'Orphan', codenames: ['orphan'] });
+  assert.throws(() => writeUpstream('lost', rows(7)), /only 7 active/);
+  discardFiles();
+  assert.ok(!existsSync(join(process.env.DATA_DIR, 'devices/acme/orphan.yml')));
+  assert.equal(upsertDevice('Acme', { name: 'Orphan', codenames: ['orphan'] }), 'acme/orphan');
 });
 
 test('a bootloader answer gains our notes and source only if its own words match', () => {

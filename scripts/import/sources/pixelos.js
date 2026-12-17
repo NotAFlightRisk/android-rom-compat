@@ -71,14 +71,24 @@ export default async function pixelos({ previous }) {
 
   const devices = {};
   const failed = [];
+  const unreadable = [];
   await mapLimit(parsed, 5, async ({ codename, brand, device, row, zip }) => {
     const key = upsertDevice(brand, device);
     if (!key) return;
     if (row.status !== 'active' || !zip) return void (devices[key] = row);
+    // A link without the build's date can't make a row, so last import's stays
+    if (!row.latest) {
+      unreadable.push(codename);
+      return void (previous[key] && (devices[key] = previous[key]));
+    }
     const { latest } = previous[key] ?? {};
     const known = latest?.date === row.latest.date ? latest.patch : undefined;
     const patch = known ?? (await fetchPatchLevel(zip).catch(() => void failed.push(codename)));
     devices[key] = withPatch(row, patch);
   });
-  return { devices, ...(failed.length && { note: `couldn't read ${failed.join(', ')}` }) };
+  const notes = [
+    failed.length && `couldn't read ${failed.join(', ')}`,
+    unreadable.length && `no build date in the link for ${unreadable.join(', ')}`,
+  ].filter(Boolean);
+  return { devices, ...(notes.length && { note: notes.join('; ') }) };
 }
