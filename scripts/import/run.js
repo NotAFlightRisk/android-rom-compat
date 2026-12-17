@@ -1,5 +1,5 @@
 import { readdirSync, writeFileSync } from 'node:fs';
-import { readUpstream, stats, writeUpstream } from './store.js';
+import { discardFiles, holdFiles, readUpstream, stats, writeUpstream } from './store.js';
 
 const first = ['lineageos', 'eos'];
 const sources = readdirSync(new URL('./sources/', import.meta.url))
@@ -10,23 +10,24 @@ const force = process.argv.includes('--force');
 const picked = process.argv.slice(2).filter((arg) => arg !== '--force');
 const names = picked.length ? available.filter((name) => picked.includes(name)) : available;
 
-const upstream = {};
 const lines = [];
 for (const name of names) {
   try {
     const { default: run } = await import(`./sources/${name}.js`);
-    const rowsOf = (source) => upstream[source] ?? readUpstream(source).devices ?? {};
+    const rowsOf = (source) => readUpstream(source).devices ?? {};
     const ctx = { previous: rowsOf(name), rowsOf };
+    holdFiles();
     const { devices, note } = await run(ctx);
-    const { rows, added, ended } = writeUpstream(name, devices, {
+    const { rows, added, ended, skipped } = writeUpstream(name, devices, {
       schema: name === 'stock' ? 'stock' : 'upstream',
       force,
     });
-    upstream[name] = devices;
+    const notes = [note, skipped.length && `skipped ${skipped.join(', ')}`].filter(Boolean);
     lines.push(
-      `${name}: ok, ${rows} rows (${added} new, ${ended} ended)${note ? `, ${note}` : ''}`,
+      `${name}: ok, ${rows} rows (${added} new, ${ended} ended)${notes.length ? `, ${notes.join('; ')}` : ''}`,
     );
   } catch (error) {
+    discardFiles();
     lines.push(`${name}: FAILED, ${error.message}`);
   }
   console.log(lines.at(-1));
