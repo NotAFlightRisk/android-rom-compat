@@ -37,9 +37,7 @@ export function check(data) {
     const errors = schemas[schema].errors;
     const under = (path, parent) => path.startsWith(`${parent}/`);
     const within = (path, parent) => path === parent || under(path, parent);
-    // A value that fails an anyOf is checked against every branch. An object was meant for the
-    // object branch, so report that branch's errors. Anything else gets the anyOf's summary,
-    // unless it sits inside an object branch, like a feature's source, where its branches say more
+    // Broken objects get their object branch's errors, anything else gets the anyOf's summary
     const anyOfs = errors.filter((error) => error.keyword === 'anyOf');
     const branchOf = ({ schema: branches, data }) =>
       isObject(data) ? branches.findIndex((branch) => branch.type === 'object') : -1;
