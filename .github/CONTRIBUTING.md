@@ -168,7 +168,7 @@ They run the same checks as everyone else's, and get squash merged once they pas
 
 On GitHub, just open the pull request - the checks run automatically, and any problem shows up on the file it's in.
 
-Working locally? Run `npm i` once, then `npm run validate`. It lists every problem it finds, like this:
+Working locally? Use Node.js 22.23.4 or newer. Run `npm i` once, then `npm run validate`. It lists every problem it finds, like this:
 
 ```
 ✗ data/support/google/tegu/lineageos.yml

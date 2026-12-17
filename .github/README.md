@@ -45,7 +45,7 @@ Get the data as CSVs from [Hugging Face](https://huggingface.co/datasets/NotAFli
 
 ## Running it
 
-It's a static [Astro](https://astro.build) site, so the build in `dist/` runs on any static host. You'll need Node 22 or newer.
+It's a static [Astro](https://astro.build) site, so the build in `dist/` runs on any static host. You'll need Node.js 22.23.4 or newer.
 
 ```bash
 git clone git@github.com:NotAFlightRisk/android-rom-compat.git
