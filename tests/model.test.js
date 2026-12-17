@@ -175,3 +175,19 @@ test('a device has ended once its ROMs stop, but not before any start', () => {
   for (const rom of data.roms) rom.data.status = 'discontinued';
   assert.deepEqual(endedOf(), { rocket: true, comet: false });
 });
+
+test('device lists sort model numbers naturally across brands and ROM support', () => {
+  const data = loadData('tests/fixtures/good');
+  const [rocket] = data.devices;
+  const [report] = data.support;
+  const id = 'acme/rocket10';
+  data.devices.unshift({ ...rocket, id, key: 'rocket10', data: { ...rocket.data, name: 'Rocket 10' } });
+  data.support.unshift({ ...report, device: id, codename: 'rocket10' });
+
+  const { devices, brands, roms } = buildModel(data);
+  const expected = ['Rocket 2', 'Rocket 10'];
+  assert.deepEqual(devices.map((device) => device.name), expected);
+  assert.deepEqual(brands[0].devices.map((device) => device.name), expected);
+  const rom = roms.find(({ key }) => key === report.rom);
+  assert.deepEqual(rom.support.map(({ device }) => device.name), expected);
+});

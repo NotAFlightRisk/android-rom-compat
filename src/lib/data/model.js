@@ -5,7 +5,8 @@ import { slugify } from '../text.js';
 const STALE_AFTER_DAYS = 365;
 const cantRelock = { status: 'no', origin: 'rom' };
 const relocks = ({ active, relock }) => active && (relock?.status ?? relock) === 'yes';
-const byName = (key) => (a, b) => a[key].localeCompare(b[key], 'en', { sensitivity: 'base' });
+const collator = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });
+const byName = (key) => (a, b) => collator.compare(a[key], b[key]);
 
 /** Joins the raw files into brands, ROMs and devices that point at each other */
 export function buildModel(data = getData(), now = new Date()) {
@@ -126,7 +127,7 @@ export function buildModel(data = getData(), now = new Date()) {
     }
   }
   for (const rom of roms.values()) {
-    rom.support.sort((a, b) => a.device.title.localeCompare(b.device.title));
+    rom.support.sort((a, b) => collator.compare(a.device.title, b.device.title));
     rom.activeCount = rom.support.filter((row) => row.active).length;
   }
   for (const brand of brands.values()) brand.devices.sort(byName('title'));
