@@ -43,13 +43,7 @@ test('devices that vanish are kept as discontinued', () => {
   const gone = { ...row(), latest: { date: '2026-01-01' } };
   writeUpstream('ended', { 'acme/keep': row(), 'acme/gone': gone });
   const result = writeUpstream('ended', { 'acme/keep': row() });
-  assert.deepEqual(result, {
-    rows: 2,
-    added: 0,
-    ended: 1,
-    skipped: [],
-    accepted: { 'acme/keep': row() },
-  });
+  assert.deepEqual(result, { rows: 2, added: 0, ended: 1, skipped: [] });
   assert.deepEqual(readUpstream('ended').devices['acme/gone'], {
     status: 'discontinued',
     source: 'https://example.com',
@@ -145,7 +139,7 @@ test('a build dated after today is skipped too', () => {
 
 test("a new phone whose only row is skipped doesn't leave a device file", () => {
   holdFiles();
-  upsertDevice('Acme', { name: 'Ghost', codenames: ['ghost'] });
+  upsertDevice('Acme', { name: 'Ghost', codenames: ['ghost', 'ghost2'] });
   upsertDevice('Acme', { name: 'Solid', codenames: ['solid'] });
   const rows = {
     'acme/ghost': { ...row(), latest: { date: '+057647-02-01' } },
@@ -155,6 +149,11 @@ test("a new phone whose only row is skipped doesn't leave a device file", () => 
   const device = (codename) => join(process.env.DATA_DIR, `devices/acme/${codename}.yml`);
   assert.ok(!existsSync(device('ghost')));
   assert.ok(existsSync(device('solid')));
+
+  upsertDevice('Acme', { name: 'Ghost', codenames: ['ghost', 'ghost2'] });
+  const { slug, codenames } = parse(readFileSync(device('ghost'), 'utf8'));
+  assert.equal(slug, undefined);
+  assert.deepEqual(codenames, ['ghost', 'ghost2']);
 });
 
 test('a source that fails leaves no new device files behind', () => {

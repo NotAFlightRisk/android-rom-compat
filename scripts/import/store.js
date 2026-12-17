@@ -108,15 +108,15 @@ export function discardFiles() {
 function commitFiles(keep) {
   const pending = held;
   held = undefined;
+  let dropped = 0;
   for (const [file, { value, schema, options, created }] of pending ?? []) {
     // A new phone whose only row was dropped would be a file no ROM points at
-    if (created && !keep.has(created)) {
-      const [brand, key] = created.split('/');
-      for (const [id, entry] of existing)
-        if (entry.brand === brand && entry.key === key) existing.delete(id);
-      stats.devices--;
-    } else write(file, value, schema, options);
+    if (created && !keep.has(created)) dropped++;
+    else write(file, value, schema, options);
   }
+  if (!dropped) return;
+  stats.devices -= dropped;
+  loadDevices();
 }
 
 /** Whether a brand/codename already has a device file */
@@ -256,26 +256,22 @@ function rowProblem(schema, id, row) {
   return row.latest?.date > today ? 'date in the future' : undefined;
 }
 
-/**
- * Writes upstream/<name>.yml, but throws if a source suddenly loses most of its devices.
- * A row that doesn't check out is left out, so the last import's row stays, and is listed in
- * `skipped`. The device files held back since holdFiles() are only written once this succeeds.
- */
-export function writeUpstream(name, imported_, { schema = 'upstream', force = false } = {}) {
+/** Writes upstream/<name>.yml without bad rows, but throws if a source loses most devices */
+export function writeUpstream(name, found, { schema = 'upstream', force = false } = {}) {
   const previous = readUpstream(name);
   const before = previous.devices ?? {};
   const skipped = [];
   const devices = Object.fromEntries(
-    Object.entries(imported_).filter(([id, row]) => {
+    Object.entries(found).filter(([id, row]) => {
       const problem = rowProblem(schema, id, row);
       if (problem) skipped.push(`${id}: ${problem}`);
       return !problem;
     }),
   );
   const floor = Math.floor(activeCount(before) * 0.8);
-  if (!force && activeCount(imported_) < floor) {
+  if (!force && activeCount(found) < floor) {
     throw new Error(
-      `only ${activeCount(imported_)} active devices, last import had ${activeCount(before)}`,
+      `only ${activeCount(found)} active devices, last import had ${activeCount(before)}`,
     );
   }
 
@@ -283,7 +279,7 @@ export function writeUpstream(name, imported_, { schema = 'upstream', force = fa
     .filter(([id]) => !outOfScope.has(id))
     .map(([id, row]) => [ownerOf(id), row]);
   const last = Object.fromEntries(kept);
-  const ended = kept.filter(([id, row]) => !imported_[id] && row.status === 'active');
+  const ended = kept.filter(([id, row]) => !found[id] && row.status === 'active');
   const fresh = Object.entries(devices).map(([id, row]) => [id, withLastRead(row, last[id])]);
   const merged = sortedByKey({
     ...last,
@@ -306,6 +302,5 @@ export function writeUpstream(name, imported_, { schema = 'upstream', force = fa
     added,
     ended: ended.length,
     skipped,
-    accepted: devices,
   };
 }

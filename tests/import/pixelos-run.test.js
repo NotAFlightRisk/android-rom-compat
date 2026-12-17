@@ -15,7 +15,7 @@ test('a download link without its build time keeps last import’s row', async (
   const files = fixture('pixelos-devices.json');
   const target = files.find((file) => file.active && file.download_link);
   const broken = { ...target, download_link: target.download_link.replace(/-\d{4}\.zip$/, '.zip') };
-  const feeds = { ...Object.fromEntries(files.map((file) => [file.codename, file])) };
+  const feeds = Object.fromEntries(files.map((file) => [file.codename, file]));
   feeds[target.codename] = broken;
   const realFetch = globalThis.fetch;
   globalThis.fetch = async (url) => {
