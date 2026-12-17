@@ -27,7 +27,7 @@ export function explain({ keyword, params, data, parentSchema }) {
         ? `${shown} isn't a real date. Use YYYY-MM-DD, like 2026-08-01`
         : `${shown} isn't a full link, like https://example.com`;
     case 'pattern':
-      return parentSchema.format === 'uri'
+      return ['uri', 'link'].includes(parentSchema.format)
         ? `${shown} isn't a full link, like https://example.com`
         : `${shown} can only use ${parentSchema.description}`;
     case 'maxLength':
@@ -36,6 +36,8 @@ export function explain({ keyword, params, data, parentSchema }) {
       return `needs at least ${params.limit}`;
     case 'uniqueItems':
       return `has ${JSON.stringify(data[params.j])} twice`;
+    case 'const':
+      return `${shown} should be ${JSON.stringify(params.allowedValue)}`;
     case 'anyOf':
       return 'should be a status, or { status, note }';
     default:
