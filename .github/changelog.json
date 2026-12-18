@@ -1,6 +1,7 @@
 {
-  "commit": "b2a60fd8faaef994f005547678b2f77d9e83ee0c",
+  "commit": "17b30c9be057920bc536200288392e49d39b1e95",
   "entries": [
+    {"date":"2026-12-18","commit":"17b30c9","pr":298,"type":"support","id":"xiaomi/haydn","rom":"lineageos","kind":"updated","fields":["features.camera"]},
     {"date":"2026-12-18","commit":"b2a60fd","pr":297,"type":"device","id":"bq/vegetalte","name":"Aquaris E5 4G","kind":"updated","fields":["bootloader"]},
     {"date":"2026-12-18","commit":"b2a60fd","pr":297,"type":"device","id":"leeco/zl1","name":"Le Pro3","kind":"updated","fields":["bootloader"]},
     {"date":"2026-12-18","commit":"b2a60fd","pr":297,"type":"device","id":"oppo/find7","name":"Find 7a","kind":"updated","fields":["bootloader"]},
