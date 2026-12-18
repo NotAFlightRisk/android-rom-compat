@@ -3,6 +3,7 @@ name: Tab A6 (SM-T580)
 codenames: [gtaxlwifi]
 aliases: [Galaxy Tab A 10.1 (2016), SM-T580]
 released: 2016
+soc: Samsung Exynos 7870
 type: tablet
 hardware: []
 bootloader:

@@ -2,6 +2,8 @@
 name: POCO M3
 slug: poco-m3-citrus
 codenames: [citrus]
+released: 2020
+soc: Qualcomm SM6115 Snapdragon 662
 hardware: [cellular, fingerprint]
 bootloader:
   unlock: unknown

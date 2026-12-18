@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Moto G60/G40F
 codenames: [hanoip]
+released: 2021
+soc: Qualcomm SM7150-AC Snapdragon 732G
 hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

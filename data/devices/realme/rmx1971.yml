@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: 5 Pro
 codenames: [rmx1971]
+released: 2019
+soc: Qualcomm SDM712 Snapdragon 712
 hardware: [cellular, fingerprint]
 bootloader:
   unlock: unknown

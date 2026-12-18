@@ -2,6 +2,8 @@
 name: X8
 codenames: [m1852]
 aliases: [M852H, M852Q]
+released: 2018
+soc: Qualcomm SDM710 Snapdragon 710
 hardware: [cellular, fingerprint]
 bootloader:
   unlock: unknown

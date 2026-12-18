@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: One
 codenames: [deen]
+released: 2018
+soc: Qualcomm MSM8953 Snapdragon 625
 hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

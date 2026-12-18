@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Redmi 8
 codenames: [olive]
+released: 2019
+soc: Qualcomm SDM439 Snapdragon 439
 hardware: [cellular, fingerprint]
 bootloader:
   unlock: unknown

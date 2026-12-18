@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Galaxy F41
 codenames: [f41]
+released: 2020
+soc: Samsung Exynos 9611
 hardware: [cellular, fingerprint]
 bootloader:
   unlock: unknown

@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Redmi 8A Series
 codenames: [olives]
+released: 2019
+soc: Qualcomm SDM439 Snapdragon 439
 hardware: [cellular]
 bootloader:
   unlock: unknown

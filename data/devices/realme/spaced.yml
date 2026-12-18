@@ -2,6 +2,8 @@
 name: 8i
 codenames: [spaced]
 aliases: [Narzo 50]
+released: 2021
+soc: MediaTek Helio G96
 hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

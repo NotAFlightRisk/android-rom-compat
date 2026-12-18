@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: ZenFone 5
 codenames: [x00qd]
+released: 2018
+soc: Qualcomm SDM636 Snapdragon 636
 hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

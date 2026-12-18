@@ -2,6 +2,8 @@
 name: Redmi 5
 codenames: [rosy]
 aliases: [MDG1, MDI1, MDE1, MDT1]
+released: 2017
+soc: Qualcomm SDM450 Snapdragon 450
 hardware: [cellular, fingerprint]
 bootloader:
   unlock: unknown

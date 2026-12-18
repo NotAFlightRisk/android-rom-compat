@@ -2,6 +2,8 @@
 name: Poco X2
 codenames: [phoenix]
 aliases: [Redmi K30]
+released: 2020
+soc: Qualcomm SM7150-AB Snapdragon 730G
 hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: X7 Max/GT Neo
 codenames: [rmx3031]
+released: 2021
+soc: MediaTek Dimensity 1200
 hardware: [5g, cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

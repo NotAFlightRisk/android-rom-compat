@@ -2,6 +2,8 @@
 name: IN Note 1
 codenames: [yogurt]
 aliases: [IN1]
+released: 2020
+soc: MediaTek Helio G85
 hardware: [cellular, fingerprint]
 bootloader:
   unlock: unknown
