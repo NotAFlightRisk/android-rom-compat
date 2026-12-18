@@ -1,6 +1,9 @@
 {
-  "commit": "ea056cead299f7e1520566025990fc7b7d3043c3",
+  "commit": "f2afef2e0f5b565a6487a07719bb613a13083836",
   "entries": [
+    {"date":"2026-12-18","commit":"f2afef2","pr":300,"type":"device","id":"xiaomi/lancelot","name":"Redmi 9","kind":"updated","fields":["codenames"]},
+    {"date":"2026-12-18","commit":"f2afef2","pr":300,"type":"device","id":"xiaomi/lava","name":"Redmi G80 Series","kind":"removed"},
+    {"date":"2026-12-18","commit":"f2afef2","pr":300,"type":"support","id":"xiaomi/lava","rom":"crdroid","kind":"removed"},
     {"date":"2026-12-18","commit":"ea056ce","pr":299,"type":"device","id":"xiaomi/chime","name":"POCO M3/Redmi 9T","kind":"updated","fields":["name","codenames","slug"]},
     {"date":"2026-12-18","commit":"ea056ce","pr":299,"type":"device","id":"xiaomi/juice","name":"POCO M3","kind":"removed"},
     {"date":"2026-12-18","commit":"ea056ce","pr":299,"type":"support","id":"xiaomi/juice","rom":"crdroid","kind":"removed"},
