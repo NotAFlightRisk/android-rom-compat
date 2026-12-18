@@ -1758,13 +1758,6 @@ devices:
     latest: { version: "11.1", date: 2025-01-21 }
     source: https://github.com/crdroidandroid/android_vendor_crDroidOTA/blob/15.0/laurel_sprout.json
     install: https://xdaforums.com/t/rom-15-0-crdroid-11-0-official.4708883/
-  xiaomi/lava:
-    status: discontinued
-    channel: stable
-    android: 12
-    latest: { version: "8.11", date: 2022-11-26 }
-    source: https://github.com/crdroidandroid/android_vendor_crDroidOTA/blob/12.1/lava.json
-    install: https://forum.xda-developers.com/t/rom-official-crdroidandroid-for-redmi-9-poco-m2-lancelot-galahad-shiva.4333181/
   xiaomi/lavender:
     status: active
     channel: stable
