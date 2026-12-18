@@ -6,4 +6,6 @@ soc: Qualcomm APQ8064T Snapdragon 600
 type: tablet
 hardware: []
 bootloader:
-  unlock: unknown
+  unlock: no
+  notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.
+  source: https://wiki.lineageos.org/devices/v500/install/

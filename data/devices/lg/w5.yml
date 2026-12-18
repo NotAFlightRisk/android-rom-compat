@@ -5,4 +5,6 @@ released: 2014
 soc: Qualcomm MSM8210 Snapdragon 200
 hardware: [cellular]
 bootloader:
-  unlock: unknown
+  unlock: no
+  notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.
+  source: https://wiki.lineageos.org/devices/w5/install/
