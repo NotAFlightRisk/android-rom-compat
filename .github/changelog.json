@@ -1,6 +1,10 @@
 {
-  "commit": "9a1d24b8c0fcceb25c3db5988e34cd92350fc263",
+  "commit": "b2a60fd8faaef994f005547678b2f77d9e83ee0c",
   "entries": [
+    {"date":"2026-12-18","commit":"b2a60fd","pr":297,"type":"device","id":"bq/vegetalte","name":"Aquaris E5 4G","kind":"updated","fields":["bootloader"]},
+    {"date":"2026-12-18","commit":"b2a60fd","pr":297,"type":"device","id":"leeco/zl1","name":"Le Pro3","kind":"updated","fields":["bootloader"]},
+    {"date":"2026-12-18","commit":"b2a60fd","pr":297,"type":"device","id":"oppo/find7","name":"Find 7a","kind":"updated","fields":["bootloader"]},
+    {"date":"2026-12-18","commit":"b2a60fd","pr":297,"type":"device","id":"yu/tomato","name":"Yureka","kind":"updated","fields":["bootloader"]},
     {"date":"2026-12-18","commit":"9a1d24b","pr":296,"type":"brand","id":"htc","name":"HTC","kind":"updated","fields":["bootloader"]},
     {"date":"2026-12-18","commit":"239ae3a","pr":295,"type":"device","id":"lg/d800","name":"G2 (AT&T)","kind":"updated","fields":["bootloader"]},
     {"date":"2026-12-18","commit":"239ae3a","pr":295,"type":"device","id":"lg/d801","name":"G2 (T-Mobile)","kind":"updated","fields":["bootloader"]},
