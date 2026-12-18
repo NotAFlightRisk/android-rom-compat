@@ -2,6 +2,8 @@
 name: Mi 11 Lite 4G
 codenames: [courbet]
 aliases: [M2101K9AG, M2101K9AI]
+released: 2021
+soc: Qualcomm SM7150-AC Snapdragon 732G
 hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

@@ -2,6 +2,8 @@
 name: 12X
 codenames: [psyche]
 aliases: [2112123AG, 2112123AC]
+released: 2021
+soc: Qualcomm SM8250-AC Snapdragon 870
 hardware: [5g, cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

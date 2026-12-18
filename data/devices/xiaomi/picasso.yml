@@ -2,6 +2,8 @@
 name: Redmi K30 5G
 codenames: [picasso]
 aliases: [M2001G7AE, M2001G7AC]
+released: 2020
+soc: Qualcomm SM7250 Snapdragon 765G
 hardware: [5g, cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

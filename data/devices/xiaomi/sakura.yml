@@ -2,5 +2,7 @@
 name: Redmi 6 Pro
 codenames: [sakura]
 aliases: [M1805D1SI, M1805D1SE, M1805D1ST, M1805D1SC]
+released: 2018
+soc: Qualcomm MSM8953 Snapdragon 625
 bootloader:
   unlock: unknown

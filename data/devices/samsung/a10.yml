@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Galaxy A10
 codenames: [a10]
+released: 2019
+soc: Samsung Exynos 7884
 hardware: [cellular]
 bootloader:
   unlock: unknown

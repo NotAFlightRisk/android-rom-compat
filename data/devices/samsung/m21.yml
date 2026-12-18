@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Galaxy M21
 codenames: [m21]
+released: 2020
+soc: Samsung Exynos 9611
 hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

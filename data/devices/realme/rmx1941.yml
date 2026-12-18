@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: C2
 codenames: [rmx1941]
+released: 2019
+soc: MediaTek Helio P22
 hardware: [cellular]
 bootloader:
   unlock: unknown

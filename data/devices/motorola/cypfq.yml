@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Moto G51 5G
 codenames: [cypfq]
+released: 2021
+soc: Qualcomm SM4350-AC Snapdragon 480+
 hardware: [5g, cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

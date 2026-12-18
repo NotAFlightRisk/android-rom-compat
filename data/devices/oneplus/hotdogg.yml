@@ -2,6 +2,8 @@
 name: 7T Pro 5G Mclaren
 codenames: [hotdogg]
 aliases: [HD1925]
+released: 2019
+soc: Qualcomm SM8150-AC Snapdragon 855+
 hardware: [5g, cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

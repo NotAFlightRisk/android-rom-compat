@@ -2,6 +2,8 @@
 name: Redmi 7A
 slug: redmi-7a-pine
 codenames: [pine]
+released: 2019
+soc: Qualcomm SDM439 Snapdragon 439
 hardware: [cellular]
 bootloader:
   unlock: unknown

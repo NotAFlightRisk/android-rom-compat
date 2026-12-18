@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Galaxy J7 2016
 codenames: [j7xelte]
+released: 2016
+soc: Samsung Exynos 7870
 hardware: [cellular, nfc]
 bootloader:
   unlock: unknown

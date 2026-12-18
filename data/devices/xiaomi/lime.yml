@@ -2,6 +2,8 @@
 name: Redmi 9T
 codenames: [lime, pomelo, lemon]
 aliases: [Redmi 9 Power, Redmi Note 9 4G]
+released: 2021
+soc: Qualcomm SM6115 Snapdragon 662
 hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

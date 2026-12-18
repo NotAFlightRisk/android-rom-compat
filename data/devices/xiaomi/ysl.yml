@@ -2,5 +2,7 @@
 name: Redmi Y2/S2
 codenames: [ysl]
 aliases: [Redmi S2, Redmi Y2, M1803E6G, M1803E6H, M1803E6I, M1803E6E, M1803E6T, M1803E6C]
+released: 2018
+soc: Qualcomm MSM8953 Snapdragon 625
 bootloader:
   unlock: unknown

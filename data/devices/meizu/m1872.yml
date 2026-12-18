@@ -2,6 +2,8 @@
 name: 16X
 codenames: [m1872]
 aliases: [M872H, M872Q]
+released: 2018
+soc: Qualcomm SDM710 Snapdragon 710
 hardware: [cellular, fingerprint]
 bootloader:
   unlock: unknown

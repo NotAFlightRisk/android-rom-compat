@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Moto G6
 codenames: [ali]
+released: 2018
+soc: Qualcomm SDM450 Snapdragon 450
 hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown
