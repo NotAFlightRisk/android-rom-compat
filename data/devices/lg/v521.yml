@@ -6,4 +6,5 @@ soc: Qualcomm MSM8952 Snapdragon 617
 type: tablet
 hardware: [cellular]
 bootloader:
-  unlock: unknown
+  unlock: yes
+  source: https://wiki.lineageos.org/devices/v521/install/

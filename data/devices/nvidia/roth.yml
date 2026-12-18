@@ -6,4 +6,5 @@ soc: NVIDIA Tegra 4 (T114)
 type: handheld
 hardware: []
 bootloader:
-  unlock: unknown
+  unlock: yes
+  source: https://wiki.lineageos.org/devices/roth/install/

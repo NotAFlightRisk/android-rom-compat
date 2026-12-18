@@ -5,4 +5,5 @@ released: 2015
 soc: Qualcomm MSM8916T Snapdragon 412
 hardware: [cellular]
 bootloader:
-  unlock: unknown
+  unlock: yes
+  source: https://wiki.lineageos.org/devices/paella/install/

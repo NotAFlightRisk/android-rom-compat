@@ -5,4 +5,5 @@ released: 2015
 soc: Qualcomm MSM8992 Snapdragon 808
 hardware: [cellular]
 bootloader:
-  unlock: unknown
+  unlock: yes
+  source: https://wiki.lineageos.org/devices/h811/install/

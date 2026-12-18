@@ -6,4 +6,5 @@ released: 2016
 soc: Qualcomm MSM8976 Snapdragon 652
 hardware: [cellular, fingerprint]
 bootloader:
-  unlock: unknown
+  unlock: yes
+  source: https://wiki.lineageos.org/devices/s2/install/
