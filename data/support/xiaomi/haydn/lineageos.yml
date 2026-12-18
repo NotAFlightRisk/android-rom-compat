@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261213', checked: 2026-12-13, source: https://github.com/LineageOS/android_device_xiaomi_sm8350-common/blob/778db2d3f47287814165ef7518b7be05fd9b7cf7/proprietary-files.txt#L319 }
-  camera: { status: partial, note: "The main camera isn't detected on the Chinese Redmi K40 Pro", android: 16, build: '23.2-20260929', checked: 2026-09-30, source: https://github.com/LineageOS/issues/issues/693 }
+  camera: { status: partial, note: "The main camera isn't detected on the Chinese Redmi K40 Pro", android: 17, build: '24.0-20261213', checked: 2026-12-14, source: https://github.com/LineageOS/issues/issues/693#issuecomment-7704041997 }
