@@ -1,6 +1,9 @@
 {
-  "commit": "17b30c9be057920bc536200288392e49d39b1e95",
+  "commit": "ea056cead299f7e1520566025990fc7b7d3043c3",
   "entries": [
+    {"date":"2026-12-18","commit":"ea056ce","pr":299,"type":"device","id":"xiaomi/chime","name":"POCO M3/Redmi 9T","kind":"updated","fields":["name","codenames","slug"]},
+    {"date":"2026-12-18","commit":"ea056ce","pr":299,"type":"device","id":"xiaomi/juice","name":"POCO M3","kind":"removed"},
+    {"date":"2026-12-18","commit":"ea056ce","pr":299,"type":"support","id":"xiaomi/juice","rom":"crdroid","kind":"removed"},
     {"date":"2026-12-18","commit":"17b30c9","pr":298,"type":"support","id":"xiaomi/haydn","rom":"lineageos","kind":"updated","fields":["features.camera"]},
     {"date":"2026-12-18","commit":"b2a60fd","pr":297,"type":"device","id":"bq/vegetalte","name":"Aquaris E5 4G","kind":"updated","fields":["bootloader"]},
     {"date":"2026-12-18","commit":"b2a60fd","pr":297,"type":"device","id":"leeco/zl1","name":"Le Pro3","kind":"updated","fields":["bootloader"]},
