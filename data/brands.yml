@@ -39,6 +39,10 @@
     source: https://source.android.com/docs/setup/build/running
 - key: htc
   name: HTC
+  bootloader:
+    unlock: conditional
+    notes: HTC unlocks phones released up to June 2018 through its HTCdev site, though not every carrier's models. Newer ones can't be unlocked.
+    source: https://www.htcdev.com/bootloader/
 - key: huawei
   name: Huawei
 - key: infinix
