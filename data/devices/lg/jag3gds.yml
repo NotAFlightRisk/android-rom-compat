@@ -5,4 +5,6 @@ released: 2014
 soc: Qualcomm MSM8926 Snapdragon 400
 hardware: [cellular]
 bootloader:
-  unlock: unknown
+  unlock: no
+  notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.
+  source: https://wiki.lineageos.org/devices/jag3gds/install/

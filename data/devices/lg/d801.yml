@@ -5,4 +5,6 @@ released: 2013
 soc: Qualcomm MSM8974 Snapdragon 800
 hardware: [cellular, nfc]
 bootloader:
-  unlock: unknown
+  unlock: no
+  notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.
+  source: https://wiki.lineageos.org/devices/d801/install/
