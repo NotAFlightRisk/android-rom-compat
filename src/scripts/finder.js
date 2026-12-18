@@ -97,15 +97,16 @@ export async function enhanceFinder(form) {
     );
 
   function showMore() {
-    const next = found.slice(shown, shown + PAGE);
-    list.append(
-      ...next.map((device) =>
-        card(device, fittingRoms(device, named.roms, named.features), romNames),
-      ),
+    const cards = found.slice(shown, shown + PAGE).map((device) =>
+      card(device, fittingRoms(device, named.roms, named.features), romNames),
     );
-    shown += next.length;
-    more.hidden = shown >= found.length;
+    list.append(...cards);
+    shown += cards.length;
+    const finished = shown >= found.length;
+    const moveFocus = finished && document.activeElement === more;
+    more.hidden = finished;
     more.textContent = `Show ${Math.min(PAGE, found.length - shown)} more`;
+    if (moveFocus) cards[0]?.querySelector('a')?.focus();
   }
 
   function save(query, filters) {
