@@ -6,4 +6,5 @@ released: 2016
 soc: Qualcomm MSM8996 Snapdragon 820
 hardware: [cellular, fingerprint]
 bootloader:
-  unlock: unknown
+  unlock: yes
+  source: https://wiki.lineageos.org/devices/x2/install/

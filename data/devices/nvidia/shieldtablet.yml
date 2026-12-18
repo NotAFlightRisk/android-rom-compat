@@ -6,4 +6,5 @@ soc: NVIDIA Tegra K1 (T124)
 type: tablet
 hardware: [cellular]
 bootloader:
-  unlock: unknown
+  unlock: yes
+  source: https://wiki.lineageos.org/devices/shieldtablet/install/

@@ -5,4 +5,5 @@ released: 2016
 soc: Qualcomm MSM8937 Snapdragon 430
 hardware: [cellular]
 bootloader:
-  unlock: unknown
+  unlock: yes
+  source: https://wiki.lineageos.org/devices/tenshi/install/

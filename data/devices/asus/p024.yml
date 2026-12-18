@@ -6,4 +6,5 @@ soc: Qualcomm MSM8916 Snapdragon 410
 type: tablet
 hardware: [cellular]
 bootloader:
-  unlock: unknown
+  unlock: yes
+  source: https://wiki.lineageos.org/devices/P024/install/
