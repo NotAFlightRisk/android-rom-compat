@@ -32,6 +32,15 @@ function filterTray(form) {
   };
 }
 
+/** Keep substring matches for model numbers, and allow name prefixes in any order. */
+export function deviceTextFilter(query) {
+  const text = query.trim().toLowerCase();
+  const terms = text.split(/\s+/);
+  return (search) =>
+    search.includes(text) ||
+    terms.every((term) => search.startsWith(term) || search.includes(` ${term}`));
+}
+
 /** Filters every list a FilterBar controls on its data attributes, mirrored into the URL */
 export function enhanceFilter(form) {
   const [first, ...others] = form
@@ -58,16 +67,16 @@ export function enhanceFilter(form) {
   }
   if (ended) ended.checked = params.get('ended') === '1';
 
-  const matches = (item, text) =>
-    item.dataset.search.includes(text) &&
+  const matches = (item, matchesText) =>
+    matchesText(item.dataset.search) &&
     filters.every(
       ({ name, value }) => !value || (item.dataset[name] ?? '').split(' ').includes(value),
     );
 
   function apply() {
-    const text = query.value.trim().toLowerCase();
+    const matchesText = deviceTextFilter(query.value);
     for (const items of lists) {
-      for (const item of items) item.hidden = !matches(item, text);
+      for (const item of items) item.hidden = !matches(item, matchesText);
     }
     const [items] = lists;
     const showable = items.filter((item) => !item.hidden);
