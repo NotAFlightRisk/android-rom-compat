@@ -92,6 +92,22 @@ const spliceOut = (words, phrase) => {
   return true;
 };
 
+/** Words typed with gaps that run together to the target, like "lineage os" to lineageos */
+const spliceJoined = (words, target) => {
+  for (let from = 0; from < words.length; from++) {
+    let run = '';
+    for (let to = from; to < words.length; to++) {
+      run += words[to];
+      if (run === target && to > from) {
+        words.splice(from, to - from + 1);
+        return true;
+      }
+      if (!target.startsWith(run)) break;
+    }
+  }
+  return false;
+};
+
 /** "pixel 7 lineage volte" to name words, ROMs and features, but "Galaxy S20 5G" is a phone */
 export function readQuery(query, { roms, features, vocabulary }) {
   const words = wordsOf(query);
@@ -104,7 +120,7 @@ export function readQuery(query, { roms, features, vocabulary }) {
         phrases.some(
           (phrase) =>
             (phrase.join(' ') === whole || phrase.some((word) => !vocabulary.has(word))) &&
-            spliceOut(words, phrase),
+            (spliceOut(words, phrase) || spliceJoined(words, phrase.join(''))),
         ) ||
         words.some(
           (word, i) =>

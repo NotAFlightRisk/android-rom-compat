@@ -50,6 +50,7 @@ const catalogue = prepare({
     device('Samsung Galaxy A52 4G', { codenames: ['a52q'] }),
     device('Xiaomi POCO X3 Pro', { codenames: ['vayu'] }),
     device('Realme 5/5i/5s', { codenames: ['r5x'] }),
+    device('OSOM OV1', { codenames: ['ov1'], roms: { lineageos: [] } }),
   ],
 });
 
@@ -89,6 +90,12 @@ test('a word from a phone name stays a word, even when a ROM or feature starts w
     readQuery('lineage', catalogue).roms.map(({ key }) => key),
     ['lineageos'],
   );
+});
+
+test('a ROM typed as two words, like "lineage os", is still that ROM', () => {
+  assert.deepEqual(names('lineage os'), names('lineageos'));
+  assert.deepEqual(names('lineage os pixel 7'), ['Google Pixel 7', 'Google Pixel 7 Pro']);
+  assert.deepEqual(names('graphene os'), ['Google Pixel 7']);
 });
 
 test('a feature typed on its own is the feature, even if a phone is named after it', () => {
