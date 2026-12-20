@@ -54,9 +54,9 @@ export function nameKeys(name) {
 const until = (ended, date) =>
   /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : ended ? 'ended' : undefined;
 
-/** "14 > 15 > 16" and "11 - 15" both become "first - last" */
+/** "14 > 15 > 16", "14 → 15 → 16" and "11 - 15" all become "first - last" */
 const androidRange = (versions) => {
-  const parts = String(versions ?? '').split(/\s*[>-]\s*/).filter(Boolean);
+  const parts = String(versions ?? '').split(/\s*[>→-]\s*/).filter(Boolean);
   return parts.length > 1 ? `${parts[0]} - ${parts.at(-1)}` : parts[0];
 };
 

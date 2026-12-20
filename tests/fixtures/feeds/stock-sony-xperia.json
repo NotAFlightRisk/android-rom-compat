@@ -18,7 +18,7 @@
         "isMaintained": true,
         "latest": null,
         "custom": {
-          "androidVersions": "14 > 15 > 16"
+          "androidVersions": "14 → 15 → 16"
         }
       },
       {
