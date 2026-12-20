@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Find X
+codenames: [findx]
+aliases: [PAFM00, PAHM00]
+released: 2018
+soc: Qualcomm SDM845 Snapdragon 845
+hardware: [cellular]
+bootloader:
+  unlock: conditional
+  notes: Needs OPPO's approval through its Deep Testing app first, which takes about a month.
+  source: https://www.oppo.cn/shop/thread-402624020
