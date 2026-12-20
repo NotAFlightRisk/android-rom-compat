@@ -1,6 +1,7 @@
 {
-  "commit": "f5a76a3851ad33829e062842b7f16b46cd43f502",
+  "commit": "30e6a683f8181fc9ba101721ba975afbb5b4e081",
   "entries": [
+    {"date":"2026-12-20","commit":"30e6a68","pr":305,"type":"device","id":"oppo/findx","name":"Find X","kind":"added"},
     {"date":"2026-12-20","commit":"f5a76a3","pr":303,"type":"support","id":"google/cubs","rom":"grapheneos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-20","commit":"f5a76a3","pr":303,"type":"support","id":"google/grizzly","rom":"grapheneos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-20","commit":"f5a76a3","pr":303,"type":"support","id":"google/kodiak","rom":"grapheneos","kind":"updated","fields":["features.volte"]},
