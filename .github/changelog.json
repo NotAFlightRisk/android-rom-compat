@@ -1,6 +1,10 @@
 {
-  "commit": "fdddf4910db1f27a8a71618938783eb754629ba1",
+  "commit": "f5a76a3851ad33829e062842b7f16b46cd43f502",
   "entries": [
+    {"date":"2026-12-20","commit":"f5a76a3","pr":303,"type":"support","id":"google/cubs","rom":"grapheneos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-20","commit":"f5a76a3","pr":303,"type":"support","id":"google/grizzly","rom":"grapheneos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-20","commit":"f5a76a3","pr":303,"type":"support","id":"google/kodiak","rom":"grapheneos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-20","commit":"f5a76a3","pr":303,"type":"support","id":"google/yogi","rom":"grapheneos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-18","commit":"fdddf49","pr":301,"type":"device","id":"asus/x00qd","name":"ZenFone 5","kind":"updated","fields":["released","soc"]},
     {"date":"2026-12-18","commit":"fdddf49","pr":301,"type":"device","id":"htc/hima","name":"One M9","kind":"updated","fields":["released","soc"]},
     {"date":"2026-12-18","commit":"fdddf49","pr":301,"type":"device","id":"meizu/m1852","name":"X8","kind":"updated","fields":["released","soc"]},
