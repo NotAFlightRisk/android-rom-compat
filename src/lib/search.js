@@ -92,7 +92,7 @@ const spliceOut = (words, phrase) => {
   return true;
 };
 
-/** Two or more words next to each other that run together to the target, like "lineage os" to lineageos */
+/** Words typed with gaps that run together to the target, like "lineage os" to lineageos */
 const spliceJoined = (words, target) => {
   for (let from = 0; from < words.length; from++) {
     let run = '';
