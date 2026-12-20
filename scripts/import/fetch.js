@@ -20,23 +20,17 @@ function archiveGet(url, headers, signal, hops = 5) {
   return new Promise((resolve, reject) => {
     https
       .get(url, { headers, signal }, (res) => {
-        const { statusCode: status, headers: got } = res;
-        if (status >= 300 && status < 400 && got.location && hops > 0) {
-          res.resume();
-          resolve(archiveGet(new URL(got.location, url).href, headers, signal, hops - 1));
-          return;
-        }
         const chunks = [];
         res.on('data', (chunk) => chunks.push(chunk));
         res.on('error', reject);
-        res.on('end', () => {
-          const raw = Buffer.concat(chunks);
-          const body = unzip[got['content-encoding']]?.(raw) ?? raw;
-          const headers = { 'retry-after': got['retry-after'] ?? '' };
-          resolve(new Response(body, { status, headers }));
-        });
+        res.on('end', () => resolve([res, Buffer.concat(chunks)]));
       })
       .on('error', reject);
+  }).then(([{ statusCode: status, headers: got }, raw]) => {
+    if (status >= 300 && status < 400 && got.location && hops > 0)
+      return archiveGet(new URL(got.location, url).href, headers, signal, hops - 1);
+    const body = unzip[got['content-encoding']]?.(raw) ?? raw;
+    return new Response(body, { status, headers: { 'retry-after': got['retry-after'] ?? '' } });
   });
 }
 
