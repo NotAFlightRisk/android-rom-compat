@@ -1,6 +1,8 @@
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, rmSync } from 'node:fs';
+import https from 'node:https';
 import { tmpdir } from 'node:os';
+import { brotliDecompressSync, gunzipSync } from 'node:zlib';
 import { join } from 'node:path';
 
 export const BROWSER_UA =
@@ -11,6 +13,26 @@ const githubHosts = ['https://api.github.com/', 'https://raw.githubusercontent.c
 const BACKOFF = 500;
 const MAX_WAIT = 60_000;
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const unzip = { gzip: gunzipSync, br: brotliDecompressSync };
+
+/** A plain https GET that follows redirects, for web.archive.org */
+function archiveGet(url, headers, signal, hops = 5) {
+  return new Promise((resolve, reject) => {
+    https
+      .get(url, { headers, signal }, (res) => {
+        const chunks = [];
+        res.on('data', (chunk) => chunks.push(chunk));
+        res.on('error', reject);
+        res.on('end', () => resolve([res, Buffer.concat(chunks)]));
+      })
+      .on('error', reject);
+  }).then(([{ statusCode: status, headers: got }, raw]) => {
+    if (status >= 300 && status < 400 && got.location && hops > 0)
+      return archiveGet(new URL(got.location, url).href, headers, signal, hops - 1);
+    const body = unzip[got['content-encoding']]?.(raw) ?? raw;
+    return new Response(body, { status, headers: { 'retry-after': got['retry-after'] ?? '' } });
+  });
+}
 
 async function request(url, { headers = {}, body, signal, tries = 5 } = {}) {
   const sent = { 'user-agent': 'android-rom-compat importer', ...headers };
@@ -23,7 +45,9 @@ async function request(url, { headers = {}, body, signal, tries = 5 } = {}) {
 
   let response;
   try {
-    response = await fetch(url, { headers: sent, signal, ...(body && { method: 'POST', body }) });
+    response = url.startsWith('https://web.archive.org/')
+      ? await archiveGet(url, sent, signal)
+      : await fetch(url, { headers: sent, signal, ...(body && { method: 'POST', body }) });
   } catch (error) {
     if (tries <= 1) throw error;
     return again(BACKOFF);
