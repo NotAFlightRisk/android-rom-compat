@@ -135,6 +135,13 @@ test('words wrapped round a phone drop out when nothing fits with them in', () =
   }
 });
 
+test('the, work and 5G wrapped round a phone drop out too', () => {
+  assert.deepEqual(names('roms for the pixel 7'), names('pixel 7'));
+  assert.deepEqual(names('does the pixel 7 support grapheneos'), ['Google Pixel 7']);
+  assert.deepEqual(names('what roms work on pixel 7'), names('pixel 7'));
+  assert.deepEqual(names('Samsung Galaxy S21 5G'), ['Samsung Galaxy S21']);
+});
+
 test('a phone name that happens to hold one of those words still counts', () => {
   assert.deepEqual(names('samsung a52'), ['Samsung Galaxy A52 4G']);
   assert.deepEqual(names('poco x3 pro'), ['Xiaomi POCO X3 Pro']);

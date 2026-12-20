@@ -189,15 +189,21 @@ const ranking = (a, b) =>
   (b.device.released ?? 0) - (a.device.released ?? 0);
 
 const filler = new Set(
-  wordsOf(`a an any best can custom do does for i is it my need of on rom roms run runs software
-    support supports to what which will with`),
+  wordsOf(`a an any best can custom do does for get i install is it my need of on rom roms run
+    runs software support supports that the there to what which will with work works`),
 );
 
-/** The query without the words people wrap a phone in, like "roms for" or "does it support" */
+// Network generations split into "5 g" by wordsOf, so they are checked whole, as typed
+const generations = new Set(['4g', '5g']);
+
+/** The query without the words people wrap a phone in, like "roms for the" or "does it support" */
 const withoutFiller = (query) =>
   query
     .split(/\s+/)
-    .filter((typed) => !wordsOf(typed).every((word) => filler.has(word)))
+    .filter(
+      (typed) =>
+        !generations.has(compact(typed)) && !wordsOf(typed).every((word) => filler.has(word)),
+    )
     .join(' ');
 
 const startsAny = (words, name) => {
