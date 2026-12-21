@@ -4,7 +4,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { stringify } from 'yaml';
-import { buildChangelog, diff, gitIn } from '../src/lib/data/changes.js';
+import { buildChangelog, changedOn, diff, gitIn } from '../src/lib/data/changes.js';
 
 // a scratch repo that ignores whatever git config the machine has
 Object.assign(process.env, {
@@ -101,4 +101,18 @@ test('the log follows history, through the move to brand/codename ids', (t) => {
     ],
   );
   assert.equal(buildChangelog(git, next.log).fresh, 0);
+});
+
+test('each phone takes its newest change from the log, ignoring brand and ROM entries', () => {
+  const entries = [
+    { type: 'device', id: 'motorola/moto-g73-5g', date: '2026-12-14', kind: 'added' },
+    { type: 'support', id: 'motorola/moto-g73-5g', rom: 'lineageos', date: '2026-12-16' },
+    { type: 'support', id: 'motorola/moto-g73-5g', rom: 'grapheneos', date: '2026-12-10' },
+    { type: 'brand', id: 'motorola', date: '2026-12-20' },
+    { type: 'rom', id: 'lineageos', date: '2026-12-21' },
+  ];
+  const changed = changedOn(entries);
+  assert.equal(changed.get('motorola/moto-g73-5g'), '2026-12-16');
+  assert.equal(changed.has('motorola'), false);
+  assert.equal(changed.has('lineageos'), false);
 });

@@ -4,27 +4,17 @@ import sitemap from '@astrojs/sitemap';
 import { sentryVitePlugin } from '@sentry/vite-plugin';
 import { getModel } from './src/lib/data/model.js';
 import { getData } from './src/lib/data/load.js';
-import { romPairs } from './src/lib/compare.js';
+import { changedOn, readChangelog } from './src/lib/data/changes.js';
+import { lastChangedPages } from './src/lib/lastmod.js';
 import { site } from './src/lib/site.js';
 
 const uploadMaps = Boolean(process.env.SENTRY_AUTH_TOKEN && process.env.SENTRY_URL);
 const data = getData();
-const { devices, roms, brands } = getModel();
+const model = getModel();
+const { devices } = model;
 const imported = new Map(data.upstream.map((file) => [file.name, file.data.imported]));
-const newest = (dates) => dates.filter(Boolean).sort().at(-1);
-const lastmodOf = (rows) =>
-  newest(rows.map((row) => row.latest?.date)) ??
-  newest(rows.map((row) => imported.get(row.rom.key)));
-
-const lastChanged = new Map([
-  ...devices.map((device) => [device.url, lastmodOf(device.support)]),
-  ...roms.map((rom) => [rom.url, lastmodOf(rom.support)]),
-  ...romPairs(roms).map((pair) => [pair.url, lastmodOf(pair.roms.flatMap((rom) => rom.support))]),
-  ...brands.map((brand) => [
-    brand.url,
-    lastmodOf(brand.devices.flatMap((device) => device.support)),
-  ]),
-]);
+const changed = changedOn(readChangelog().entries);
+const lastChanged = lastChangedPages(model, changed, imported);
 
 const codenameRedirects = Object.fromEntries(
   devices.flatMap((device) =>
