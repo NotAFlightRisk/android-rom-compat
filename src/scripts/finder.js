@@ -70,7 +70,7 @@ const termFrom = (path) => {
   }
 };
 
-/** Searches /search.json as you type, mirrored into the URL so /search/pixel%207a/ works too */
+/** Searches /search.json as you type, updating the query string and still reading older path links */
 export async function enhanceFinder(form) {
   const input = form.elements.q;
   const fields = [...form.querySelectorAll('select, [type="checkbox"]')];

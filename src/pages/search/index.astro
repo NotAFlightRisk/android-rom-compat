@@ -47,7 +47,7 @@ const website = {
   url: site.url,
   potentialAction: {
     '@type': 'SearchAction',
-    target: { '@type': 'EntryPoint', urlTemplate: `${site.url}/search/{query}/` },
+    target: { '@type': 'EntryPoint', urlTemplate: `${site.url}/search/?q={query}` },
     'query-input': 'required name=query',
   },
 };

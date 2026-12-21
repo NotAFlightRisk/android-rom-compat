@@ -174,8 +174,8 @@ function score(words, device) {
   return whole.length > 3 && device.codes.some((code) => code.includes(whole)) ? 5 : 0;
 }
 
-/** Where /search/ opens on a query, with any "/" as a space so it stays one path segment */
-export const searchPath = (query) => `/search/${encodeURIComponent(query.replaceAll('/', ' '))}/`;
+/** A search link that works even when the host serves only the static files */
+export const searchPath = (query) => `/search/?q=${encodeURIComponent(query)}`;
 
 /** The ROMs a device runs that fit what a search names, e.g. the ones where VoLTE works */
 export const fittingRoms = (device, roms, features) =>
