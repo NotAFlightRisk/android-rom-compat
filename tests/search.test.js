@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { nearly, prepare, readQuery, search, searchPath } from '../src/lib/search.js';
+import { nearly, pathWords, prepare, readQuery, search, searchPath } from '../src/lib/search.js';
 
 const device = (name, extra) => ({
   name,
@@ -63,6 +63,10 @@ test('generated search links reuse the static search page and preserve the full 
   const link = new URL(searchPath(term), 'https://example.test');
   assert.equal(link.pathname, '/search/');
   assert.deepEqual([...link.searchParams], [['q', term]]);
+});
+
+test('a URL path splits on percent escapes, so an encoded space is not a digit', () => {
+  assert.deepEqual(pathWords(['google', 'pixel%208', '']), ['google', 'pixel', '8']);
 });
 
 test('the plainest name that fits comes first', () => {
