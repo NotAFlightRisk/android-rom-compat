@@ -17,7 +17,7 @@ export function readChangelog(file = changelogFile) {
   return text ? JSON.parse(text) : { commit: '', entries: [] };
 }
 
-/** The newest date each phone (brand/codename id) changed on, from the log's device and support entries */
+/** Each phone's newest change date, from the log's device and support entries */
 export function changedOn(entries) {
   const newest = new Map();
   for (const { type, id, date } of entries) {

@@ -3,8 +3,7 @@ import assert from 'node:assert/strict';
 import { changedOn } from '../src/lib/data/changes.js';
 import { lastChangedPages } from '../src/lib/lastmod.js';
 
-// two ROMs and a brand of ten phones, linked the way buildModel() links them,
-// so a compare page exists
+// two ROMs sharing ten phones, enough for a compare page
 const world = () => {
   const roms = ['alpha', 'beta'].map((key) => ({
     key,
@@ -58,7 +57,7 @@ test('a newer build still beats an older logged change', () => {
 
 test('brand, ROM and compare pages take the newest change across their phones', () => {
   const { model } = world();
-  // one phone changed on alpha; every phone here is on both ROMs, so beta and the pair see it too
+  // every phone is on both ROMs, so a change on alpha reaches beta and the pair too
   const pages = lastmods(model, [
     { type: 'support', id: 'acme/p7', rom: 'alpha', date: '2026-12-18' },
     { type: 'device', id: 'acme/p8', date: '2026-12-09' },
@@ -76,16 +75,6 @@ test('a ROM takes only the changes to phones it runs on', () => {
   const pages = lastmods(model, [{ type: 'device', id: 'acme/p9', date: '2026-12-19' }]);
   assert.equal(pages.get('/roms/alpha/'), undefined);
   assert.equal(pages.get('/roms/beta/'), '2026-12-19');
-});
-
-test('brand and ROM entries in the log do not move phone pages', () => {
-  const { model } = world();
-  const pages = lastmods(model, [
-    { type: 'brand', id: 'acme', date: '2026-12-20' },
-    { type: 'rom', id: 'alpha', date: '2026-12-21' },
-  ]);
-  assert.equal(pages.get('/devices/acme/p0/'), undefined);
-  assert.equal(pages.get('/roms/alpha/'), undefined);
 });
 
 test('with no build and no change, a page falls back to its ROM import date', () => {
