@@ -11,6 +11,13 @@ export const wordsOf = (text) =>
     .split(/[^a-z0-9]+/)
     .filter(Boolean);
 
+/** The words of a URL's segments after its section: "pixel%208" is pixel 8, not pixel 208 */
+export const pathWords = (segments) =>
+  segments
+    .join(' ')
+    .split(/(?:%[0-9a-f]{2}|[^a-z0-9])+/i)
+    .filter(Boolean);
+
 const compact = (text) => wordsOf(text).join('');
 
 /** One typo apart: a letter swapped, added, dropped or two of them flipped */

@@ -35,6 +35,7 @@ import { issueUrl } from '../lib/site.js';
 <script>
   import { track } from '../scripts/plausible.js';
   import { closestPages, resultItem } from '../scripts/search.js';
+  import { pathWords } from '../lib/search.js';
 
   const { origin, pathname } = location;
   track('404', { path: pathname });
@@ -52,14 +53,11 @@ import { issueUrl } from '../lib/site.js';
     report.hidden = false;
   }
 
-  // Device and ROM URLs name what they're for, e.g. /devices/google/pixel-9-pro-xl/
+  // Device, ROM and compare URLs name what they're for, e.g. /devices/google/pixel-9-pro-xl/
   const [, section, ...rest] = pathname.split('/');
-  if (section === 'devices' || section === 'roms') {
+  if (['devices', 'roms', 'compare'].includes(section)) {
     const matches = document.querySelector('.matches');
-    const words = rest
-      .join(' ')
-      .split(/[^a-z0-9]+/i)
-      .filter(Boolean);
+    const words = pathWords(rest);
     closestPages(words, 4)
       .then((pages) => {
         matches.querySelector('ul').append(...pages.map(resultItem));
