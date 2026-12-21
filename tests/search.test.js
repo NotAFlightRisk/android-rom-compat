@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { nearly, prepare, readQuery, search } from '../src/lib/search.js';
+import { nearly, prepare, readQuery, search, searchPath } from '../src/lib/search.js';
 
 const device = (name, extra) => ({
   name,
@@ -55,6 +55,15 @@ const catalogue = prepare({
 });
 
 const names = (query, filters) => search(catalogue, query, filters).devices.map(({ name }) => name);
+
+test('generated search links reuse the static search page and preserve the full query', () => {
+  assert.equal(searchPath('pixel 8'), '/search/?q=pixel%208');
+
+  const term = 'Realme 5/5i/5s + & model';
+  const link = new URL(searchPath(term), 'https://example.test');
+  assert.equal(link.pathname, '/search/');
+  assert.deepEqual([...link.searchParams], [['q', term]]);
+});
 
 test('the plainest name that fits comes first', () => {
   assert.deepEqual(names('pixel 7'), ['Google Pixel 7', 'Google Pixel 7a', 'Google Pixel 7 Pro']);
