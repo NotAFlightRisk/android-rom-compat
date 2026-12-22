@@ -1,6 +1,17 @@
 {
-  "commit": "ea2c98fdc5be5bf70e0854e38e3c3af9d642ac19",
+  "commit": "ac1a8eb6a5afc407bb1f74559e453a10032b8848",
   "entries": [
+    {"date":"2026-12-22","commit":"ac1a8eb","pr":336,"type":"support","id":"fairphone/fp4","rom":"eos","kind":"updated","fields":["features.5g"]},
+    {"date":"2026-12-22","commit":"ac1a8eb","pr":336,"type":"support","id":"fairphone/fp5","rom":"eos","kind":"updated","fields":["features.5g"]},
+    {"date":"2026-12-22","commit":"ac1a8eb","pr":336,"type":"support","id":"google/redfin","rom":"eos","kind":"updated","fields":["features.5g"]},
+    {"date":"2026-12-22","commit":"ac1a8eb","pr":336,"type":"support","id":"motorola/bangkk","rom":"lineageos","kind":"updated","fields":["features.5g"]},
+    {"date":"2026-12-22","commit":"ac1a8eb","pr":336,"type":"support","id":"motorola/nairo","rom":"lineageos","kind":"updated","fields":["features.5g"]},
+    {"date":"2026-12-22","commit":"ac1a8eb","pr":336,"type":"support","id":"nothing/tetris","rom":"eos","kind":"updated","fields":["features.5g"]},
+    {"date":"2026-12-22","commit":"ac1a8eb","pr":336,"type":"support","id":"oneplus/dodge","rom":"lineageos","kind":"updated","fields":["features.5g"]},
+    {"date":"2026-12-22","commit":"ac1a8eb","pr":336,"type":"support","id":"oneplus/instantnoodle","rom":"lineageos","kind":"updated","fields":["features.5g"]},
+    {"date":"2026-12-22","commit":"ac1a8eb","pr":336,"type":"support","id":"samsung/gts7xl","rom":"lineageos","kind":"updated","fields":["features.5g"]},
+    {"date":"2026-12-22","commit":"ac1a8eb","pr":336,"type":"support","id":"xiaomi/gauguin","rom":"lineageos","kind":"updated","fields":["features.5g"]},
+    {"date":"2026-12-22","commit":"ac1a8eb","pr":336,"type":"support","id":"xiaomi/onyx","rom":"axionos","kind":"updated","fields":["features.5g"]},
     {"date":"2026-12-22","commit":"ea2c98f","pr":335,"type":"support","id":"fairphone/fp6","rom":"eos","kind":"updated","fields":["features.widevine"]},
     {"date":"2026-12-22","commit":"ea2c98f","pr":335,"type":"support","id":"nintendo/nx_tab","rom":"lineageos","kind":"updated","fields":["features.widevine"]},
     {"date":"2026-12-22","commit":"ea2c98f","pr":335,"type":"support","id":"oneplus/avalon","rom":"crdroid","kind":"updated","fields":["features.widevine"]},
