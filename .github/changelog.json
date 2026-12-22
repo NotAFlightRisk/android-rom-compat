@@ -1,6 +1,8 @@
 {
-  "commit": "713a2699e94ba5191db660ee2455408186635d60",
+  "commit": "470f0c29846049150206f727410615f6c6fff4a7",
   "entries": [
+    {"date":"2026-12-22","commit":"470f0c2","pr":321,"type":"support","id":"samsung/star2lte","rom":"eos","kind":"updated","fields":["channel","android"]},
+    {"date":"2026-12-22","commit":"470f0c2","pr":321,"type":"support","id":"samsung/starlte","rom":"eos","kind":"updated","fields":["channel","android"]},
     {"date":"2026-12-22","commit":"713a269","pr":319,"type":"support","id":"fairphone/fp4","rom":"lineageos","kind":"updated","fields":["features.esim"]},
     {"date":"2026-12-22","commit":"713a269","pr":319,"type":"support","id":"fairphone/fp6","rom":"lineageos","kind":"updated","fields":["features.5g"]},
     {"date":"2026-12-22","commit":"713a269","pr":319,"type":"support","id":"google/blazer","rom":"lineageos","kind":"updated","fields":["features.esim"]},
