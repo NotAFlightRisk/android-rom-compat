@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  widevine: { status: L3, android: 15, build: '22.2-20261206', checked: 2026-12-13, source: https://github.com/LineageOS/issues/issues/1329 }
