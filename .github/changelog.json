@@ -1,6 +1,13 @@
 {
-  "commit": "6e8dcabaeb020ecccc68325a79d8a1e0c110a591",
+  "commit": "fa1f5a00ab27bf8ca6d5bdca8f2f512d6da1e78c",
   "entries": [
+    {"date":"2026-12-22","commit":"fa1f5a0","pr":324,"type":"support","id":"fairphone/fp3","rom":"eos","kind":"updated","fields":["features.volte","features.bluetooth_audio","features.vowifi"]},
+    {"date":"2026-12-22","commit":"fa1f5a0","pr":324,"type":"support","id":"fairphone/fp4","rom":"eos","kind":"updated","fields":["features.nfc"]},
+    {"date":"2026-12-22","commit":"fa1f5a0","pr":324,"type":"support","id":"fairphone/fp5","rom":"eos","kind":"updated","fields":["features.bluetooth_audio"]},
+    {"date":"2026-12-22","commit":"fa1f5a0","pr":324,"type":"support","id":"fairphone/fp6","rom":"eos","kind":"updated","fields":["features.vowifi","features.esim","features.nfc","features.fingerprint"]},
+    {"date":"2026-12-22","commit":"fa1f5a0","pr":324,"type":"support","id":"gigaset/gs6_venus","rom":"eos","kind":"updated","fields":["features.fingerprint"]},
+    {"date":"2026-12-22","commit":"fa1f5a0","pr":324,"type":"support","id":"google/redfin","rom":"eos","kind":"updated","fields":["features.fingerprint"]},
+    {"date":"2026-12-22","commit":"fa1f5a0","pr":324,"type":"support","id":"nothing/tetris","rom":"eos","kind":"updated","fields":["features.fingerprint"]},
     {"date":"2026-12-22","commit":"6e8dcab","pr":323,"type":"support","id":"10-or/g","rom":"eos","kind":"updated","fields":["features.bluetooth_audio"]},
     {"date":"2026-12-22","commit":"6e8dcab","pr":323,"type":"support","id":"asus/x00td","rom":"eos","kind":"updated","fields":["features.bluetooth_audio"]},
     {"date":"2026-12-22","commit":"6e8dcab","pr":323,"type":"support","id":"bq/bardock","rom":"eos","kind":"updated","fields":["features.bluetooth_audio"]},
