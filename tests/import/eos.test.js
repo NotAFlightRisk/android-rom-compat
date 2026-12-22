@@ -32,6 +32,11 @@ test('a community build is community, not relockable, and its integrity is uncon
   assert.deepEqual(row.features.integrity, { status: 'basic', note: 'To be confirmed' });
 });
 
+test('a phone with an official build is stable, even when its release type says community', () => {
+  const official = text('tegu').replace('build_version_dev', 'build_version_stable');
+  assert.equal(parseDevice(official).row.channel, 'stable');
+});
+
 test('a lockable bootloader on a userdebug build still counts as no relock', () => {
   const debuggable = text('FP4').replace('build_variant: user', 'build_variant: userdebug');
   assert.equal(parseDevice(debuggable).row.relock, 'no');
