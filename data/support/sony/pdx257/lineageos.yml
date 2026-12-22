@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261101', checked: 2026-11-01, source: https://github.com/LineageOS/android_device_sony_elbe-common/blob/8ab913c8eb7da506ac8016ef760950701b9e2295/proprietary-files.txt#L798 }
+  vowifi: { status: working, note: "Works for the maintainer without any tweaks, but it depends on your carrier", android: 16, checked: 2026-08-18, source: https://github.com/LineageOS/issues/issues/466#issuecomment-5327585925 }

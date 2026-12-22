@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  vowifi: { status: working, note: "Tested on MegaFon in Russia, and needs a build from 19 December 2026 or later", android: 17, checked: 2026-12-13, source: https://github.com/LineageOS/android_device_xiaomi_sm8250-common/commit/b097978d9fd9fa3fab4f237de2e19803602d8b23 }
+  volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261219', checked: 2026-12-19, source: https://github.com/LineageOS/android_device_xiaomi_sm8250-common/blob/b097978d9fd9fa3fab4f237de2e19803602d8b23/proprietary-files.txt#L361 }
