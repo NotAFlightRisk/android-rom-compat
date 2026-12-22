@@ -7,3 +7,4 @@ features:
   esim: { status: working, android: 16, build: '4.2', checked: 2026-09-14, source: https://community.e.foundation/t/84739/4 }
   nfc: { status: working, note: "Tap to pay works in some banking apps, like MobilePay", android: 16, checked: 2026-12-21, source: https://community.e.foundation/t/86350/25 }
   fingerprint: { status: partial, note: "Unlocks fine, but some phones forget your fingerprints after a restart", android: 16, build: '4.3', checked: 2026-10-22, source: https://community.e.foundation/t/81966/15 }
+  widevine: { status: L1, note: "Disney+, HBO Max and other streaming apps don't play while the bootloader's unlocked", android: 16, build: '4.4.2', checked: 2026-11-26, source: https://gitlab.e.foundation/e/backlog/-/work_items/9885 }
