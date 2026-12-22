@@ -8,7 +8,7 @@ import { isoDate } from '../../../src/lib/dates.js';
 
 const DOCS = 'https://doc.e.foundation/devices';
 const OTA = 'https://ota.ecloud.global/api/v1';
-const channels = { official: 'stable', community: 'community' };
+const releaseTypes = ['official', 'community'];
 
 const androidOf = (version) => Number(String(version ?? '').match(/\d+/)?.[0]) || undefined;
 
@@ -28,8 +28,7 @@ const hardware = ({ network, peripherals }) =>
 export function parseDevice(text) {
   const file = parse(text);
   const { vendor, compatibility = {} } = file;
-  const channel = channels[compatibility.release_type];
-  if (!channel) return null;
+  if (!releaseTypes.includes(compatibility.release_type)) return null;
 
   const codename = String(file.codename);
   const [name, ...aliases] = String(file.name)
@@ -59,7 +58,8 @@ export function parseDevice(text) {
     },
     row: {
       status: 'active',
-      channel,
+      // the S9s say community, but only have official builds
+      channel: file.build_version_stable ? 'stable' : 'community',
       ...(android && { android }),
       ...(file.maintainers?.length && { maintainer: file.maintainers.join(', ') }),
       relock: relockable ? 'yes' : 'no',
