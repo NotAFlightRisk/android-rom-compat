@@ -1,6 +1,8 @@
 {
-  "commit": "793bcdb8fc34650e3c0844106c0c0277229638a2",
+  "commit": "a46dc7ec24b7ac870b57e12d34ab61c0983d143e",
   "entries": [
+    {"date":"2026-12-22","commit":"a46dc7e","pr":333,"type":"rom","id":"grapheneos","name":"GrapheneOS","kind":"updated","fields":["features.integrity"]},
+    {"date":"2026-12-22","commit":"a46dc7e","pr":333,"type":"rom","id":"iodeos","name":"iodéOS","kind":"updated","fields":["features.integrity"]},
     {"date":"2026-12-22","commit":"793bcdb","pr":332,"type":"rom","id":"grapheneos","name":"GrapheneOS","kind":"updated","fields":["features.wallet","features.nfc"]},
     {"date":"2026-12-22","commit":"793bcdb","pr":332,"type":"support","id":"google/blazer","rom":"grapheneos","kind":"updated","fields":["features.bluetooth_audio"]},
     {"date":"2026-12-22","commit":"793bcdb","pr":332,"type":"support","id":"google/comet","rom":"grapheneos","kind":"updated","fields":["features.bluetooth_audio"]},
