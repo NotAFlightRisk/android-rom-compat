@@ -1,6 +1,9 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, note: If your carrier supports it, android: 16, checked: 2026-10-14, source: https://murena.com/shop/smartphones/brand-new/murena-fairphone-6/ }
-  vowifi: { status: working, note: If your carrier supports it, android: 16, checked: 2026-10-14, source: https://murena.com/shop/smartphones/brand-new/murena-fairphone-6/ }
+  vowifi: { status: working, note: "Depends on your carrier, and a few owners can't get it going", android: 16, build: '4.5.2', checked: 2026-12-19, source: https://community.e.foundation/t/86825/10 }
   5g: { status: working, note: "Used to interrupt calls for some, which one owner says 4.1.1 fixed", android: 16, build: '4.1.1', checked: 2026-08-08, source: https://gitlab.e.foundation/e/backlog/-/work_items/9269#note_913893 }
   bluetooth_audio: { status: partial, note: "Music plays, but alarms only sound on the phone itself", android: 16, build: '4.2', checked: 2026-09-22, source: https://gitlab.e.foundation/e/backlog/-/work_items/8836#note_941591 }
+  esim: { status: working, android: 16, build: '4.2', checked: 2026-09-14, source: https://community.e.foundation/t/84739/4 }
+  nfc: { status: working, note: "Tap to pay works in some banking apps, like MobilePay", android: 16, checked: 2026-12-21, source: https://community.e.foundation/t/86350/25 }
+  fingerprint: { status: partial, note: "Unlocks fine, but some phones forget your fingerprints after a restart", android: 16, build: '4.3', checked: 2026-10-22, source: https://community.e.foundation/t/81966/15 }
