@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 15, build: '4.4.2', checked: 2026-10-28, source: https://github.com/LineageOS/android_device_xiaomi_surya/blob/e5a8a8a42c95d8ad588f261bdc9d60c75ca3b3fd/proprietary-files.txt#L644 }
+  vowifi: { status: broken, note: "Two owners in different countries can't get it to work", android: 15, checked: 2026-08-22, source: https://community.e.foundation/t/81037/6 }
