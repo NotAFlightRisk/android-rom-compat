@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  esim: { status: partial, note: "Adding an eSIM can fail, as the phone loses its eSIM chip soon after starting up", android: 17, build: '8.0.5.21', checked: 2026-12-09, source: https://gitlab.com/CalyxOS/calyxos/-/issues/3724 }

@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  esim: { status: partial, note: "Works for some, but others can't add an eSIM since the Android 17 update", android: 17, build: '8.0.5.21', checked: 2026-11-28, source: https://gitlab.com/CalyxOS/calyxos/-/issues/3716 }
