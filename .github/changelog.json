@@ -1,6 +1,15 @@
 {
-  "commit": "8adc621d98e5da0a9c0c53690e0f4931716a9ba2",
+  "commit": "ea2c98fdc5be5bf70e0854e38e3c3af9d642ac19",
   "entries": [
+    {"date":"2026-12-22","commit":"ea2c98f","pr":335,"type":"support","id":"fairphone/fp6","rom":"eos","kind":"updated","fields":["features.widevine"]},
+    {"date":"2026-12-22","commit":"ea2c98f","pr":335,"type":"support","id":"nintendo/nx_tab","rom":"lineageos","kind":"updated","fields":["features.widevine"]},
+    {"date":"2026-12-22","commit":"ea2c98f","pr":335,"type":"support","id":"oneplus/avalon","rom":"crdroid","kind":"updated","fields":["features.widevine"]},
+    {"date":"2026-12-22","commit":"ea2c98f","pr":335,"type":"support","id":"oneplus/dodge","rom":"lineageos","kind":"updated","fields":["features.integrity"]},
+    {"date":"2026-12-22","commit":"ea2c98f","pr":335,"type":"support","id":"oneplus/hotdogb","rom":"lineageos","kind":"updated","fields":["features.integrity"]},
+    {"date":"2026-12-22","commit":"ea2c98f","pr":335,"type":"support","id":"samsung/a52sxq","rom":"lineageos","kind":"updated","fields":["features.integrity"]},
+    {"date":"2026-12-22","commit":"ea2c98f","pr":335,"type":"support","id":"samsung/gta4lwifi","rom":"lineageos","kind":"updated","fields":["features.widevine"]},
+    {"date":"2026-12-22","commit":"ea2c98f","pr":335,"type":"support","id":"xiaomi/cmi","rom":"lineageos","kind":"updated","fields":["features.integrity","features.widevine"]},
+    {"date":"2026-12-22","commit":"ea2c98f","pr":335,"type":"support","id":"xiaomi/rosemary","rom":"lineageos","kind":"updated","fields":["features.widevine"]},
     {"date":"2026-12-22","commit":"8adc621","pr":334,"type":"support","id":"fairphone/fp3","rom":"eos","kind":"updated","fields":["features.vowifi","features.fingerprint","features.nfc"]},
     {"date":"2026-12-22","commit":"8adc621","pr":334,"type":"support","id":"fairphone/fp4","rom":"eos","kind":"updated","fields":["features.volte","features.vowifi","features.fingerprint","features.bluetooth_audio"]},
     {"date":"2026-12-22","commit":"8adc621","pr":334,"type":"support","id":"fairphone/fp5","rom":"eos","kind":"updated","fields":["features.volte","features.vowifi","features.fingerprint"]},
