@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  volte: { status: working, android: 17, checked: 2026-12-18, source: https://github.com/LineageOS/lineage_wiki/commit/507a9e5cc7981a4599bc87111c7a834f13779ec9 }
+  vowifi: { status: working, android: 17, checked: 2026-12-18, source: https://github.com/LineageOS/lineage_wiki/commit/507a9e5cc7981a4599bc87111c7a834f13779ec9 }

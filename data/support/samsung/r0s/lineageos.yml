@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  volte: { status: partial, inferred: true, note: "LineageOS only added this in October 2026, so calls may still be patchy on some carriers", android: 17, checked: 2026-10-11, source: https://github.com/LineageOS/lineage_wiki/commit/fad848556df7f969bb353c6df353175c1dc4d8b5 }
