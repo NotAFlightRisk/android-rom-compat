@@ -2,3 +2,4 @@
 features:
   fingerprint: { status: working, android: 17, build: '8.0.0.0', checked: 2026-09-14, source: https://gitlab.com/CalyxOS/calyxos/-/issues/3649 }
   bluetooth_audio: { status: working, note: Calls and media, android: 17, build: '8.0.0.0', checked: 2026-09-14, source: https://gitlab.com/CalyxOS/calyxos/-/issues/3649 }
+  esim: { status: partial, note: "One owner's eSIM stopped working after the 8.0.5.21 update, though adding one has worked for another", android: 17, build: '8.0.5.21', checked: 2026-11-17, source: https://gitlab.com/CalyxOS/calyxos/-/issues/3715 }
