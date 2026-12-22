@@ -1,6 +1,13 @@
 {
-  "commit": "cd12904e977f228ee16279c525c7ca24991232cf",
+  "commit": "327dfb670e738ce386ad32988147cb629e1630e9",
   "entries": [
+    {"date":"2026-12-22","commit":"327dfb6","pr":327,"type":"support","id":"google/bramble","rom":"eos","kind":"updated","fields":["features.vowifi"]},
+    {"date":"2026-12-22","commit":"327dfb6","pr":327,"type":"support","id":"google/oriole","rom":"eos","kind":"updated","fields":["features.vowifi"]},
+    {"date":"2026-12-22","commit":"327dfb6","pr":327,"type":"support","id":"google/sunfish","rom":"eos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-22","commit":"327dfb6","pr":327,"type":"support","id":"oneplus/dodge","rom":"eos","kind":"updated","fields":["features.fingerprint"]},
+    {"date":"2026-12-22","commit":"327dfb6","pr":327,"type":"support","id":"oneplus/enchilada","rom":"eos","kind":"updated","fields":["features.vowifi"]},
+    {"date":"2026-12-22","commit":"327dfb6","pr":327,"type":"support","id":"teracube/emerald","rom":"eos","kind":"updated","fields":["features.vowifi"]},
+    {"date":"2026-12-22","commit":"327dfb6","pr":327,"type":"support","id":"xiaomi/surya","rom":"eos","kind":"updated","fields":["features.vowifi"]},
     {"date":"2026-12-22","commit":"cd12904","pr":326,"type":"support","id":"fairphone/fp5","rom":"eos","kind":"updated","fields":["features.nfc","features.esim"]},
     {"date":"2026-12-22","commit":"cd12904","pr":326,"type":"support","id":"fairphone/fp6","rom":"iodeos","kind":"updated","fields":["features.fingerprint"]},
     {"date":"2026-12-22","commit":"cd12904","pr":326,"type":"support","id":"google/caiman","rom":"eos","kind":"updated","fields":["features.esim"]},
