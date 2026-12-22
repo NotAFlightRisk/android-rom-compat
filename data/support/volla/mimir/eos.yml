@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  volte: { status: working, note: "If your carrier supports it", android: 14, build: '4.4-rc.2', checked: 2026-10-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/972 }
+  vowifi: { status: working, note: "If your carrier supports it", android: 14, build: '4.4-rc.2', checked: 2026-10-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/972 }
+  bluetooth_audio: { status: working, android: 14, build: '4.4-rc.2', checked: 2026-10-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/972 }

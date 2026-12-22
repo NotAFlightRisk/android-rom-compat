@@ -5,3 +5,5 @@ features:
   camera: { status: partial, note: "Photos come out soft and washed out, worst in low light", android: 16, build: '4.3', checked: 2026-10-06, source: https://gitlab.e.foundation/e/backlog/-/issues/9718 }
   fingerprint: { status: working, note: "Was patchy before /e/OS 4.3, where setting it up again helped", android: 16, build: '4.4.2', checked: 2026-11-19, source: https://community.e.foundation/t/82730/23 }
   esim: { status: working, note: "One owner can't find the menu to add one, though scanning a code worked for another", android: 16, checked: 2026-11-17, source: https://community.e.foundation/t/86131/2 }
+  nfc: { status: working, android: 16, build: '4.6-beta', checked: 2026-12-08, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1004 }
+  bluetooth_audio: { status: working, android: 16, build: '4.6-beta', checked: 2026-12-08, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1004 }

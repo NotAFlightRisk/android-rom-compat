@@ -2,3 +2,6 @@
 features:
   volte: { status: working, android: 16, build: '4.5', checked: 2026-11-06, source: https://gitlab.e.foundation/e/backlog/-/work_items/9747#note_984328 }
   bluetooth_audio: { status: partial, note: "Headphones and calls work, but alarms stutter while they are connected", android: 16, build: '4.5.1', checked: 2026-12-14, source: https://gitlab.e.foundation/e/backlog/-/work_items/8836#note_1025336 }
+  vowifi: { status: working, note: "If your carrier supports it", android: 16, build: '4.5.1', checked: 2026-12-10, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1009 }
+  fingerprint: { status: working, android: 16, build: '4.5.1', checked: 2026-12-10, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1009 }
+  nfc: { status: working, android: 16, build: '4.5.1', checked: 2026-12-10, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1009 }

@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  fingerprint: { status: working, android: 14, build: '4.5-rc', checked: 2026-11-14, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/998 }
+  bluetooth_audio: { status: working, android: 14, build: '4.5-rc', checked: 2026-11-14, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/998 }
