@@ -1,6 +1,12 @@
 {
-  "commit": "470f0c29846049150206f727410615f6c6fff4a7",
+  "commit": "ada13d1a79dd3ed5c777b84106875d8b64097592",
   "entries": [
+    {"date":"2026-12-22","commit":"ada13d1","pr":322,"type":"support","id":"fairphone/fp6","rom":"eos","kind":"updated","fields":["features.5g","features.bluetooth_audio"]},
+    {"date":"2026-12-22","commit":"ada13d1","pr":322,"type":"support","id":"google/panther","rom":"eos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-22","commit":"ada13d1","pr":322,"type":"support","id":"oneplus/avicii","rom":"eos","kind":"updated","fields":["features.volte","features.bluetooth_audio"]},
+    {"date":"2026-12-22","commit":"ada13d1","pr":322,"type":"support","id":"samsung/star2lte","rom":"eos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-22","commit":"ada13d1","pr":322,"type":"support","id":"samsung/starlte","rom":"eos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-22","commit":"ada13d1","pr":322,"type":"support","id":"shift/otter","rom":"eos","kind":"updated","fields":["features.vowifi","features.fingerprint"]},
     {"date":"2026-12-22","commit":"470f0c2","pr":321,"type":"support","id":"samsung/star2lte","rom":"eos","kind":"updated","fields":["channel","android"]},
     {"date":"2026-12-22","commit":"470f0c2","pr":321,"type":"support","id":"samsung/starlte","rom":"eos","kind":"updated","fields":["channel","android"]},
     {"date":"2026-12-22","commit":"713a269","pr":319,"type":"support","id":"fairphone/fp4","rom":"lineageos","kind":"updated","fields":["features.esim"]},
