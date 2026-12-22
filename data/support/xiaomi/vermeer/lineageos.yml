@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261031', checked: 2026-10-31, source: https://github.com/LineageOS/android_device_xiaomi_sm8550-common/blob/ee829c5256ad7e1dbd1ab2845f3a10377004065f/proprietary-files.txt#L616 }
+  vowifi: { status: working, note: "One owner has it working on a German sim24 SIM", android: 17, checked: 2026-11-29, source: https://github.com/LineageOS/issues/issues/1238 }

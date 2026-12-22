@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261022', checked: 2026-10-22, source: https://github.com/LineageOS/android_device_motorola_sm6375-common/blob/7a3abf0c7f7620b6735dfce0ac381e840bebd088/proprietary-files.txt#L699 }
+  vowifi: { status: working, note: "Tested on T-Mobile", android: 16, checked: 2026-08-21, source: https://github.com/LineageOS/android_device_motorola_fogo/commit/ec7eea71572a7e2e3d74fed79e09d9f1ff332e87 }
