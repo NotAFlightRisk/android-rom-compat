@@ -1,6 +1,13 @@
 {
-  "commit": "54279f7a6f20dc3d5c57befe8857d1a6fbfae05c",
+  "commit": "713a2699e94ba5191db660ee2455408186635d60",
   "entries": [
+    {"date":"2026-12-22","commit":"713a269","pr":319,"type":"support","id":"fairphone/fp4","rom":"lineageos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-22","commit":"713a269","pr":319,"type":"support","id":"fairphone/fp6","rom":"lineageos","kind":"updated","fields":["features.5g"]},
+    {"date":"2026-12-22","commit":"713a269","pr":319,"type":"support","id":"google/blazer","rom":"lineageos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-22","commit":"713a269","pr":319,"type":"support","id":"google/frankel","rom":"lineageos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-22","commit":"713a269","pr":319,"type":"support","id":"google/shiba","rom":"lineageos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-22","commit":"713a269","pr":319,"type":"support","id":"google/tegu","rom":"lineageos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-22","commit":"713a269","pr":319,"type":"support","id":"xiaomi/lmi","rom":"lineageos","kind":"updated","fields":["features.5g"]},
     {"date":"2026-12-22","commit":"54279f7","pr":318,"type":"support","id":"motorola/fogo","rom":"lineageos","kind":"updated","fields":["features.vowifi"]},
     {"date":"2026-12-22","commit":"54279f7","pr":318,"type":"support","id":"motorola/fogos","rom":"lineageos","kind":"updated","fields":["features.vowifi"]},
     {"date":"2026-12-22","commit":"54279f7","pr":318,"type":"support","id":"oneplus/guacamole","rom":"lineageos","kind":"updated","fields":["features.volte"]},
