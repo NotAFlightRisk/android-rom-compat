@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261021', checked: 2026-10-21, source: https://github.com/LineageOS/android_device_fairphone_FP4/blob/ba16d76dfef27f8457d41a63883affaacaa2de2a/proprietary-files.txt#L561 }
+  esim: { status: working, note: "Works alongside a physical SIM, but you can't have two eSIMs on at once", android: 17, checked: 2026-10-30, source: https://github.com/LineageOS/issues/issues/980#issuecomment-6519696398 }

@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 16, build: '23.2-20261021', checked: 2026-10-21, source: https://github.com/LineageOS/android_device_xiaomi_sm8250-common/blob/da4ba935256abcc07973fb17d6b7729058fc9f9b/proprietary-files.txt#L361 }
+  5g: { status: working, inferred: true, note: "An owner's phone shows live 5G signal readings", android: 16, build: '23.2-20261127', checked: 2026-12-05, source: https://github.com/LineageOS/issues/issues/1279 }

@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261208', checked: 2026-12-08, source: https://github.com/LineageOS/android_device_fairphone_FP6/blob/8fc3790deda1fe3c2dacd132baede9a45f8c544b/proprietary-files.txt#L977 }
+  5g: { status: working, note: "Calls over 5G are tested on T-Mobile US", android: 17, checked: 2026-12-16, source: https://github.com/LineageOS/android_device_fairphone_FP6/commit/ae1ad99a7a0e76365d188fcaac0dc7f34af5b625 }
