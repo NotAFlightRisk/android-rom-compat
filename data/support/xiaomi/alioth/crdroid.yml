@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  nfc: { status: working, android: 17, build: '13.0', checked: 2026-11-02, source: https://github.com/crdroidandroid/issue_tracker/issues/1185#issuecomment-6571917690 }
