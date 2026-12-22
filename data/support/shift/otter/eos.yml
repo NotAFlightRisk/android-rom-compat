@@ -1,3 +1,5 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 14, build: '4.4.1', checked: 2026-10-21, source: https://gitlab.e.foundation/e/devices/android_device_shift_otter/-/blob/2258419766f715c71c1d6bee8b22f47bed16cd4f/proprietary-files.txt#L601 }
+  vowifi: { status: partial, note: "Comes and goes since /e/OS 4.3, and calls over it can cut out", android: 14, build: '4.4', checked: 2026-11-06, source: https://gitlab.e.foundation/e/backlog/-/work_items/9719 }
+  fingerprint: { status: partial, note: "You can't add a fingerprint with the bootloader locked until you recalibrate the sensor", android: 14, build: '4.4.2', checked: 2026-11-08, source: https://gitlab.e.foundation/e/backlog/-/work_items/9852 }
