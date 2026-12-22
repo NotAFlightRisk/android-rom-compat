@@ -1,15 +1,13 @@
 import { isName } from './text.js';
 
-/** Lower case, no accents, "+" spelt out and split at every gap and digit: "S23+" is s 23 plus */
+/** Lower case, no accents, "+" spelt out, split at gaps and digits: "S23+ 5G" is s 23 plus 5g */
 export const wordsOf = (text) =>
   text
     .normalize('NFKD')
     .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
     .replace(/\+/g, ' plus ')
-    .replace(/([a-z])(?=\d)|(\d)(?=[a-z])/g, '$1$2 ')
-    .split(/[^a-z0-9]+/)
-    .filter(Boolean);
+    .match(/[45]g(?![a-z\d])|[a-z]+|\d+/g) ?? [];
 
 /** The words of a URL's segments after its section: "pixel%208" is pixel 8, not pixel 208 */
 export const pathWords = (segments) =>
@@ -78,6 +76,10 @@ const joinsOf = (words) =>
     .map((word, i) => words[i] + word)
     .filter((join) => /^[a-z]+$/.test(join));
 
+/** What people tack onto a name that doesn't say it, like "galaxy s23 5g" */
+const networkOf = (hardware = []) =>
+  hardware.includes('5g') ? '5g' : hardware.includes('cellular') && '4g';
+
 /** The index from /search.json, with each device's words and codes worked out once */
 export function prepare(index) {
   const vocabulary = new Set();
@@ -89,7 +91,11 @@ export function prepare(index) {
     for (const word of [...words, ...otherWords, ...codes]) vocabulary.add(word);
     const joins = joinsOf(words);
     const otherJoins = aliases.filter(isName).flatMap((alias) => joinsOf(wordsOf(alias)));
-    return { ...device, words, otherWords, joins, otherJoins, codes, whole: compact(device.name) };
+    const network = networkOf(device.hardware);
+    const brand = index.brands.find(({ key }) => key === device.brand)?.name ?? '';
+    const names = [device.name, device.name.replace(brand, ''), ...aliases.filter(isName)];
+    const wholes = names.map(compact);
+    return { ...device, words, otherWords, joins, otherJoins, codes, network, wholes };
   });
   const withPhrases = (items) => items.map((item) => ({ ...item, phrases: phrasesOf(item) }));
   return {
@@ -150,9 +156,9 @@ export function readQuery(query, { roms, features, vocabulary }) {
 }
 
 /** How well one query word fits a device, or 0 if it doesn't */
-function fit(word, { words, otherWords, joins, otherJoins, codes }) {
+function fit(word, { words, otherWords, joins, otherJoins, codes, network }) {
   if (codes.includes(word)) return 6;
-  if (words.includes(word) || joins.includes(word)) return 4;
+  if (words.includes(word) || joins.includes(word) || word === network) return 4;
   if (otherWords.includes(word) || otherJoins.includes(word)) return 3;
   if (words.some((own) => own.startsWith(word))) return 2;
   if (otherWords.some((own) => own.startsWith(word))) return 1;
@@ -175,10 +181,11 @@ function codeRun(words, codes) {
   }
 }
 
-/** Every word has to fit, unless the whole query is the device's name or a code run together */
+/** Every word has to fit, unless the whole query is one of the device's names or codes run together */
 function score(words, device) {
   const whole = words.join('');
-  if (device.whole === whole || device.codes.includes(whole)) return 100;
+  if ([...device.wholes, ...device.codes].includes(whole)) return 100;
+  if (device.wholes.some((name) => name + device.network === whole)) return 99;
   const fits = words.map((word) => fit(word, device));
   if (fits.every(Boolean)) return total(fits);
   const run = codeRun(words, device.codes);
@@ -221,21 +228,15 @@ const ranking = (a, b) =>
   (b.device.released ?? 0) - (a.device.released ?? 0);
 
 const filler = new Set(
-  wordsOf(`a an any best can custom do does for get i install is it my need of on rom roms run
+  wordsOf(`4g 5g a an any best can custom do does for get i install is it my need of on rom roms run
     runs software support supports that the there to what which will with work works`),
 );
-
-// Network generations split into "5 g" by wordsOf, so they are checked whole, as typed
-const generations = new Set(['4g', '5g']);
 
 /** The query without the words people wrap a phone in, like "roms for the" or "does it support" */
 const withoutFiller = (query) =>
   query
     .split(/\s+/)
-    .filter(
-      (typed) =>
-        !generations.has(compact(typed)) && !wordsOf(typed).every((word) => filler.has(word)),
-    )
+    .filter((typed) => !wordsOf(typed).every((word) => filler.has(word)))
     .join(' ');
 
 const startsAny = (words, name) => {

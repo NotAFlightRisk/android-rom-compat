@@ -170,6 +170,34 @@ test('the, work and 5G wrapped round a phone drop out too', () => {
   assert.deepEqual(names('Samsung Galaxy S21 5G'), ['Samsung Galaxy S21']);
 });
 
+test("a phone's whole name or alias finds it first, with or without 4G or 5G on the end", () => {
+  const hardware = ['5g', 'cellular'];
+  const phones = prepare({
+    roms: [],
+    brands: [{ key: 'samsung', name: 'Samsung' }],
+    features: [],
+    devices: [
+      device('Samsung Galaxy M23 5G', { hardware }),
+      device('Samsung Galaxy S23', { hardware }),
+      device('Google Pixel 4a 5G', { hardware }),
+      device('Google Pixel 4a', { hardware: ['cellular'] }),
+      device('Google Pixel 5', { hardware }),
+      device('Samsung Galaxy S20 (4G/5G)', { hardware }),
+      device('Samsung Galaxy S4', { brand: 'samsung', hardware: ['cellular'] }),
+      device('Xiaomi Redmi 12 5G', { hardware }),
+      device('Xiaomi Note 12/Poco X5', { aliases: ['Redmi Note 12'], hardware }),
+    ],
+  });
+  const first = (query) => search(phones, query).devices[0].name;
+  assert.equal(first('galaxy s23 5g'), 'Samsung Galaxy S23');
+  assert.equal(first('pixel 5 5g'), 'Google Pixel 5');
+  assert.equal(first('pixel 4a 4g'), 'Google Pixel 4a');
+  assert.equal(first('pixel 4a 5g'), 'Google Pixel 4a 5G');
+  assert.equal(first('galaxy s4'), 'Samsung Galaxy S4');
+  assert.equal(first('redmi note 12'), 'Xiaomi Note 12/Poco X5');
+  assert.equal(first('redmi note 12 5g'), 'Xiaomi Note 12/Poco X5');
+});
+
 test('a phone name that happens to hold one of those words still counts', () => {
   assert.deepEqual(names('samsung a52'), ['Samsung Galaxy A52 4G']);
   assert.deepEqual(names('poco x3 pro'), ['Xiaomi POCO X3 Pro']);
