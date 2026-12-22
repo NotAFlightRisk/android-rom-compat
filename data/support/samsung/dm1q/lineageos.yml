@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  volte: { status: working, note: "Tested with calls both ways on the first SIM", android: 16, checked: 2026-09-27, source: https://github.com/LineageOS/android_device_samsung_sm8550-common/commit/d6c569cb766c5ba75e9a412c9ae5851e3ca2b317 }
+  vowifi: { status: working, note: "An echo on speakerphone was fixed in September 2026", android: 16, checked: 2026-09-13, source: https://github.com/LineageOS/android_device_samsung_dm1q/commit/d5b927f9800b73f8b85f5daae8e8fa9cf28e9a67 }
