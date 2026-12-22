@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  bluetooth_audio: { status: broken, inferred: true, note: "Builds since 4.4 have a bug that drops Bluetooth headphones and speakers", android: 13, build: '4.5.1', checked: 2026-11-20, source: https://github.com/LineageOS/android_packages_modules_Bluetooth/commit/5cdc61982bb486da0b55adee7b710f7209bd6e6e }
