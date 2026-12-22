@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  volte: { status: broken, note: Not supported on this phone yet, android: 10, checked: 2023-03-23, source: https://web.archive.org/web/20230328044320/https://murena.com/shop/smartphones/premium-refurbished/murena-galaxy-s9-plus-refurbished/ }
+  volte: { status: partial, note: "Incoming calls could fail on 4.4, but one owner says the fix that went into 4.5 sorted it", android: 15, checked: 2026-11-12, source: https://gitlab.e.foundation/e/backlog/-/work_items/9706#note_988429 }
   vowifi: { status: broken, note: Not supported on this phone yet, android: 10, checked: 2023-03-23, source: https://web.archive.org/web/20230328044320/https://murena.com/shop/smartphones/premium-refurbished/murena-galaxy-s9-plus-refurbished/ }
