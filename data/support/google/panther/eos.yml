@@ -1,5 +1,8 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  volte: { status: working, note: If your carrier supports it, android: 13, checked: 2026-10-02, source: https://murena.com/shop/smartphones/premium-refurbished/murena-pixel-7-refurbished/ }
-  vowifi: { status: working, note: If your carrier supports it, android: 13, checked: 2026-10-02, source: https://murena.com/shop/smartphones/premium-refurbished/murena-pixel-7-refurbished/ }
+  volte: { status: working, note: "If your carrier supports it", android: 15, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1019 }
+  vowifi: { status: working, note: "If your carrier supports it", android: 15, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1019 }
   esim: { status: partial, note: "One owner's eSIM gets no mobile data, while their physical SIM is fine", android: 15, checked: 2026-12-20, source: https://gitlab.e.foundation/e/backlog/-/work_items/9098#note_1032867 }
+  fingerprint: { status: working, android: 15, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1019 }
+  nfc: { status: working, android: 15, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1019 }
+  bluetooth_audio: { status: working, android: 15, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1019 }

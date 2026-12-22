@@ -1,3 +1,6 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 15, build: '4.5.1', checked: 2026-11-17, source: https://gitlab.e.foundation/e/devices/device_gigaset_gs290/-/blob/e3a6da46cee52e71d18dc27ca20e1abd23462cca/proprietary-files.txt#L903 }
+  volte: { status: working, note: "If your carrier supports it", android: 15, build: '4.6-beta', checked: 2026-12-11, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1003 }
+  fingerprint: { status: working, android: 15, build: '4.6-beta', checked: 2026-12-11, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1003 }
+  nfc: { status: working, android: 15, build: '4.6-beta', checked: 2026-12-11, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1003 }
+  bluetooth_audio: { status: working, android: 15, build: '4.6-beta', checked: 2026-12-11, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1003 }

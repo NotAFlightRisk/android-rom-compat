@@ -1,4 +1,7 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  volte: { status: working, note: If your carrier supports it, android: 13, checked: 2024-04-04, source: https://web.archive.org/web/20240524073408/https://murena.com/shop/smartphones/brand-new/murena-2/ }
+  volte: { status: working, note: "If your carrier supports it", android: 15, build: '4.6-rc.2', checked: 2026-12-18, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1018 }
   vowifi: { status: working, note: If your carrier supports it, android: 13, checked: 2024-04-04, source: https://web.archive.org/web/20240524073408/https://murena.com/shop/smartphones/brand-new/murena-2/ }
+  fingerprint: { status: working, android: 15, build: '4.6-rc.2', checked: 2026-12-18, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1018 }
+  nfc: { status: working, android: 15, build: '4.6-rc.2', checked: 2026-12-18, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1018 }
+  bluetooth_audio: { status: working, android: 15, build: '4.6-rc.2', checked: 2026-12-18, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1018 }

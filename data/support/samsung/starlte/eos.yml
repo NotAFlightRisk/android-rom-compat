@@ -2,3 +2,6 @@
 features:
   volte: { status: partial, note: "Some owners had incoming calls rejected, and nobody has confirmed that 4.5 fixes it", android: 15, build: '4.5', checked: 2026-11-12, source: https://gitlab.e.foundation/e/backlog/-/work_items/9706#note_989490 }
   vowifi: { status: broken, note: Not supported on this phone yet, android: 10, checked: 2023-04-28, source: https://web.archive.org/web/20230430163616/https://murena.com/shop/smartphones/premium-refurbished/murena-galaxy-s9-refurbished/ }
+  fingerprint: { status: working, android: 15, build: '4.6-beta', checked: 2026-12-11, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1005 }
+  nfc: { status: broken, note: "Murena's testers couldn't get it to read a card", android: 15, build: '4.6-beta', checked: 2026-12-11, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1005 }
+  bluetooth_audio: { status: working, android: 15, build: '4.6-beta', checked: 2026-12-11, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1005 }

@@ -1,5 +1,7 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  volte: { status: working, note: If your carrier supports it, android: 11, checked: 2024-10-01, source: https://web.archive.org/web/20241006063013/https://murena.com/shop/smartphones/brand-new/murena-one/ }
-  vowifi: { status: working, note: If your carrier supports it, android: 11, checked: 2024-10-01, source: https://web.archive.org/web/20241006063013/https://murena.com/shop/smartphones/brand-new/murena-one/ }
-  android_auto: { status: broken, note: /e/ only supports it from Android 13 and this phone is on Android 12, android: 12, checked: 2026-09-22, source: https://doc.e.foundation/os/how-to/android-auto/ }
+  volte: { status: working, note: "If your carrier supports it", android: 15, build: '4.6-rc.2', checked: 2026-12-19, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1017 }
+  vowifi: { status: partial, note: "Murena's testers had it switched on, but their calls still went over the mobile network", android: 15, build: '4.6-rc.2', checked: 2026-12-19, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1017 }
+  nfc: { status: working, android: 15, build: '4.6-rc.2', checked: 2026-12-19, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1017 }
+  bluetooth_audio: { status: working, android: 15, build: '4.6-rc.2', checked: 2026-12-19, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1017 }
+  fingerprint: { status: working, android: 15, build: '4.4', checked: 2026-10-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/968 }

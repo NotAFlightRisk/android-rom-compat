@@ -2,4 +2,6 @@
 features:
   volte: { status: working, note: "If your carrier supports it", android: 15, checked: 2026-11-14, source: https://community.e.foundation/t/86070/1 }
   bluetooth_audio: { status: working, android: 15, build: '4.5.1', checked: 2026-12-06, source: https://community.e.foundation/t/86106/204 }
-  vowifi: { status: working, note: "If your carrier supports it", android: 15, checked: 2026-11-14, source: https://community.e.foundation/t/86070/1 }
+  vowifi: { status: partial, note: "Wouldn't connect when Murena's testers tried 4.5.1, though it has worked for others", android: 15, build: '4.5.1', checked: 2026-12-11, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1002 }
+  fingerprint: { status: working, android: 15, build: '4.5.1', checked: 2026-12-11, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1002 }
+  nfc: { status: working, android: 15, build: '4.5.1', checked: 2026-12-11, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1002 }

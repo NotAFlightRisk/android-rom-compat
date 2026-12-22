@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  volte: { status: working, note: If your carrier supports it, android: 13, checked: 2026-01-02, source: https://web.archive.org/web/20260105053757/https://murena.com/shop/smartphones/brand-new/murena-fairphone-4-eu/ }
-  vowifi: { status: working, note: If your carrier supports it, android: 13, checked: 2026-01-02, source: https://web.archive.org/web/20260105053757/https://murena.com/shop/smartphones/brand-new/murena-fairphone-4-eu/ }
+  volte: { status: working, note: "If your carrier supports it", android: 16, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1015 }
+  vowifi: { status: working, note: "If your carrier supports it", android: 16, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1015 }
   widevine: { status: L1, note: Seen with the bootloader relocked, android: 16, build: '4.3', checked: 2026-10-08, source: https://gitlab.e.foundation/e/backlog/-/issues/9776 }
   nfc: { status: partial, note: "Some can't turn it on since the move to Android 16, though a restart can fix it", android: 16, build: '4.5.1', checked: 2026-12-09, source: https://community.e.foundation/t/86609/3 }
+  fingerprint: { status: working, android: 16, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1015 }
+  bluetooth_audio: { status: working, android: 16, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1015 }
