@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  volte: { status: working, note: "If your carrier supports it", android: 15, build: '4.5-beta.2', checked: 2026-11-14, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/980 }
-  vowifi: { status: working, note: "If your carrier supports it", android: 15, build: '4.5-beta.2', checked: 2026-11-14, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/980 }
+  volte: { status: working, note: "If your carrier supports it", android: 15, build: '4.4', checked: 2026-10-12, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/959 }
+  vowifi: { status: working, note: "If your carrier supports it", android: 15, build: '4.4', checked: 2026-10-12, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/959 }
   bluetooth_audio: { status: working, android: 15, build: '4.3', checked: 2026-09-25, source: https://community.e.foundation/t/84915/114 }
   nfc: { status: working, android: 15, build: '4.0', checked: 2026-06-18, source: https://community.e.foundation/t/82394/85 }
   esim: { status: working, note: "One other owner's stopped working after an update", android: 15, build: '4.0', checked: 2026-06-28, source: https://community.e.foundation/t/82394/208 }
-  fingerprint: { status: working, android: 15, build: '4.5-beta.2', checked: 2026-11-14, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/980 }
+  fingerprint: { status: working, android: 15, build: '4.4', checked: 2026-10-12, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/959 }
