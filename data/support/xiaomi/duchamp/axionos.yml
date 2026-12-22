@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  fingerprint: { status: partial, note: 'Works, but the light under the reader can stay on afterwards, or the reader stops responding', android: 16, build: '2.8-20261005', checked: 2026-11-28, source: https://github.com/AxionAOSP/issue_tracker/issues/447 }
+  bluetooth_audio: { status: partial, note: 'Headphones connect but can be silent, with a fix promised in the Android 17 version', android: 16, build: '2.9-20261128', checked: 2026-12-03, source: https://github.com/AxionAOSP/issue_tracker/issues/440#issuecomment-7366324216 }

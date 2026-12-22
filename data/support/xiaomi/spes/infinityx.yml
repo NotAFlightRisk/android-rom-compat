@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  bluetooth_audio: { status: partial, note: "Calls don't ring out loud while it's connected to a car over Bluetooth", android: 16, build: '3.12-20260731', checked: 2026-11-07, source: https://github.com/ProjectInfinity-X/issue_tracker/issues/48 }
