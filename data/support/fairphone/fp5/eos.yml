@@ -3,3 +3,5 @@ features:
   volte: { status: working, note: If your carrier supports it, android: 14, checked: 2026-03-06, source: https://web.archive.org/web/20260308090540/https://murena.com/shop/smartphones/brand-new/murena-fairphone-5/ }
   vowifi: { status: working, note: If your carrier supports it, android: 14, checked: 2026-03-06, source: https://web.archive.org/web/20260308090540/https://murena.com/shop/smartphones/brand-new/murena-fairphone-5/ }
   bluetooth_audio: { status: working, android: 15, build: '4.3', checked: 2026-09-25, source: https://community.e.foundation/t/84915/114 }
+  nfc: { status: working, android: 15, build: '4.0', checked: 2026-06-18, source: https://community.e.foundation/t/82394/85 }
+  esim: { status: working, note: "One other owner's stopped working after an update", android: 15, build: '4.0', checked: 2026-06-28, source: https://community.e.foundation/t/82394/208 }

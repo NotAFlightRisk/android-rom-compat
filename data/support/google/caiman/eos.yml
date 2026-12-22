@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 16, build: '4.3', checked: 2026-09-19, source: https://github.com/LineageOS/android_device_google_caimito/blob/87246db47d5f218f5389956126d1fca802152772/caiman/proprietary-files.txt#L154 }
+  esim: { status: partial, note: "One owner couldn't add an eSIM, and another's only gets 2G", android: 16, build: '4.0', checked: 2026-06-23, source: https://community.e.foundation/t/82394/179 }
