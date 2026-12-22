@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  5g: { status: working, android: 17, build: '24.0-20261201', checked: 2026-12-09, source: 'https://github.com/LineageOS/issues/issues/1284#issuecomment-7558653056' }
