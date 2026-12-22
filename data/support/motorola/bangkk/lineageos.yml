@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261016', checked: 2026-10-16, source: https://github.com/LineageOS/android_device_motorola_sm6375-common/blob/08b6b50ba78bfb545bd93314ce56e36936c7102a/proprietary-files.txt#L699 }
+  5g: { status: partial, note: "The back camera can crash while you're on 5G, in builds before 19 December 2026", android: 17, checked: 2026-12-19, source: https://review.lineageos.org/c/LineageOS/android_device_motorola_bangkk/+/515394 }

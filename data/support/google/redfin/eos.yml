@@ -5,3 +5,4 @@ features:
   nfc: { status: working, note: "Some cards stopped reading after the move to Android 16, until /e/OS 4.5.1 fixed it", android: 16, build: '4.5.1', checked: 2026-12-11, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1010 }
   fingerprint: { status: working, note: "The screen can glitch for a moment after unlocking", android: 16, build: '4.5.1', checked: 2026-12-03, source: https://community.e.foundation/t/86106/184 }
   bluetooth_audio: { status: working, android: 16, build: '4.5.1', checked: 2026-12-11, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1010 }
+  5g: { status: partial, note: "Works for one owner, but two others are mostly stuck on 4G", android: 16, build: '4.5.1', checked: 2026-11-26, source: https://community.e.foundation/t/86106/108 }

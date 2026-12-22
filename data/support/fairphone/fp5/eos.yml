@@ -6,3 +6,4 @@ features:
   nfc: { status: working, android: 15, build: '4.0', checked: 2026-06-18, source: https://community.e.foundation/t/82394/85 }
   esim: { status: working, note: "One other owner's stopped working after an update", android: 15, build: '4.0', checked: 2026-06-28, source: https://community.e.foundation/t/82394/208 }
   fingerprint: { status: working, android: 15, build: '4.4', checked: 2026-10-12, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/959 }
+  5g: { status: partial, note: "One owner's keeps dropping to 2G or no signal", android: 15, build: '4.4.2', checked: 2026-11-17, source: https://gitlab.e.foundation/e/backlog/-/work_items/9889 }

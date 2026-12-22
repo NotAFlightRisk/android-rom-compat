@@ -6,3 +6,4 @@ features:
   nfc: { status: partial, note: "Some can't turn it on since the move to Android 16, though a restart can fix it", android: 16, build: '4.5.1', checked: 2026-12-09, source: https://community.e.foundation/t/86609/3 }
   fingerprint: { status: working, android: 16, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1015 }
   bluetooth_audio: { status: working, android: 16, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1015 }
+  5g: { status: working, note: "A couple of owners say it drains the battery quickly", android: 16, build: '4.4.1', checked: 2026-11-04, source: https://community.e.foundation/t/85649/132 }

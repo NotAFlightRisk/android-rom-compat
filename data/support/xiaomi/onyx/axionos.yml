@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   fingerprint: { status: working, android: 16, build: '2.8-20261003', checked: 2026-10-04, source: https://github.com/AxionAOSP/issue_tracker/issues/423 }
+  5g: { status: working, note: "The status bar can show one bar even when it's fast", android: 16, checked: 2026-09-24, source: https://github.com/AxionAOSP/issue_tracker/issues/379 }
