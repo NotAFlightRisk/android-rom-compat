@@ -71,6 +71,13 @@ export function buildIndex({ devices, roms, brands, features }) {
   };
 }
 
+/** Neighbouring words run together, since people type "redmagic" and "pixelfold" */
+const joinsOf = (words) =>
+  words
+    .slice(1)
+    .map((word, i) => words[i] + word)
+    .filter((join) => /^[a-z]+$/.test(join));
+
 /** The index from /search.json, with each device's words and codes worked out once */
 export function prepare(index) {
   const vocabulary = new Set();
@@ -80,7 +87,9 @@ export function prepare(index) {
     const otherWords = wordsOf(aliases.filter(isName).join(' '));
     const codes = [...device.codenames, ...aliases.filter((alias) => !isName(alias))].map(compact);
     for (const word of [...words, ...otherWords, ...codes]) vocabulary.add(word);
-    return { ...device, words, otherWords, codes, whole: compact(device.name) };
+    const joins = joinsOf(words);
+    const otherJoins = aliases.filter(isName).flatMap((alias) => joinsOf(wordsOf(alias)));
+    return { ...device, words, otherWords, joins, otherJoins, codes, whole: compact(device.name) };
   });
   const withPhrases = (items) => items.map((item) => ({ ...item, phrases: phrasesOf(item) }));
   return {
@@ -141,10 +150,10 @@ export function readQuery(query, { roms, features, vocabulary }) {
 }
 
 /** How well one query word fits a device, or 0 if it doesn't */
-function fit(word, { words, otherWords, codes }) {
+function fit(word, { words, otherWords, joins, otherJoins, codes }) {
   if (codes.includes(word)) return 6;
-  if (words.includes(word)) return 4;
-  if (otherWords.includes(word)) return 3;
+  if (words.includes(word) || joins.includes(word)) return 4;
+  if (otherWords.includes(word) || otherJoins.includes(word)) return 3;
   if (words.some((own) => own.startsWith(word))) return 2;
   if (otherWords.some((own) => own.startsWith(word))) return 1;
   if (word.length > 2 && codes.some((code) => code.startsWith(word))) return 1;
