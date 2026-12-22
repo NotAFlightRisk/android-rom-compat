@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  bluetooth_audio: { status: partial, note: 'Music can stutter on some headphones until you turn off A2DP hardware offload in Developer options', android: 17, build: '2026091001', checked: 2026-09-12, source: https://github.com/GrapheneOS/os-issue-tracker/issues/8703 }
