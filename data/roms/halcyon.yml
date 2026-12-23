@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../schema/rom.json
 name: Halcyon
-description: Minimalist, close-to-stock ROM on top of LineageOS, with a small set of Google apps or none at all. Its Android 17 builds are still in beta.
+description: Minimalist, close-to-stock ROM on top of LineageOS, with a small set of Google apps or none at all.
 status: active
 base: lineageos
 focus: [near-stock, performance]
