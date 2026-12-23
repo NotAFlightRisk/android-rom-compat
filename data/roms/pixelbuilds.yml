@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/rom.json
+name: PixelBuilds
+description: Degoogled Android 14 for Pixels from the 2 XL to the 5a and two Motorolas, with microG, Aurora Store and a Pixel feel.
+status: active
+base: aosp
+focus: [degoogled, near-stock]
+google: microg
+app_store: aurora
+org: community
+security:
+  relockable_bootloader: true
+  verified_boot: true
+  patches: best-effort
+install: [recovery]
+root: false
+links:
+  website: https://pixelbuilds.org
+  source: https://github.com/PixelBuildsROM
+  docs: https://pixelbuilds.org/docs/
+  community: https://t.me/PixelBuildsChat
+features:
+  wallet: { status: broken, inferred: true, note: "Google says tap-to-pay doesn't run on custom ROMs or unlocked bootloaders", source: https://support.google.com/wallet/answer/12200245 }
+  push: { status: working, inferred: true, note: 'Through microG, which comes built in', source: https://pixelbuilds.org/blog/oss-release/ }
+  rcs: { status: partial, note: 'Experimental, through microG. Sign in to your Google account in its settings first', source: https://pixelbuilds.org/blog/april-2026-rcs/ }
+  integrity: { status: basic, inferred: true, note: 'Its February 2026 update fixed apps that need the basic verdict', source: https://pixelbuilds.org/blog/february-2026/ }
+  fingerprint: { status: working, inferred: true, note: Official builds need all the phone's hardware working, source: https://pixelbuilds.org/docs/device-requirements/ }
+  nfc: { status: working, inferred: true, note: Official builds need all the phone's hardware working, source: https://pixelbuilds.org/docs/device-requirements/ }
+  bluetooth_audio: { status: working, inferred: true, note: Official builds need all the phone's hardware working, source: https://pixelbuilds.org/docs/device-requirements/ }
