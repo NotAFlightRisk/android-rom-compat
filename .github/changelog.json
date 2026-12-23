@@ -1,6 +1,7 @@
 {
-  "commit": "58548ea1e835ab9354a5572f8c8c65996e4a2a28",
+  "commit": "d6fd4a06bdb696cb563adcdb40af0758de225f2e",
   "entries": [
+    {"date":"2026-12-23","commit":"d6fd4a0","pr":343,"type":"rom","id":"halcyon","name":"Halcyon","kind":"updated","fields":["description"]},
     {"date":"2026-12-23","commit":"58548ea","pr":342,"type":"device","id":"xiaomi/xun","name":"Redmi Pad SE","kind":"added"},
     {"date":"2026-12-23","commit":"58548ea","pr":342,"type":"rom","id":"halcyon","name":"Halcyon","kind":"added"},
     {"date":"2026-12-23","commit":"58548ea","pr":342,"type":"support","id":"asus/x00td","rom":"halcyon","kind":"added"},
