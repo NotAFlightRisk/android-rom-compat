@@ -38,6 +38,7 @@ Brand, ROM and app names and logos are trademarks of their respective owners and
 | `roms/derpfest.svg` | https://github.com/DerpFest-AOSP/DerpSite/blob/1b81f98accb3c7f47ee31a0ca8763e84382c273f/public/img/favicon.svg | Trademark of DerpFest (gradient dropped) |
 | `roms/pixelbuilds.svg` | https://pixelbuilds.org/favicon.svg | Trademark of PixelBuilds (background square removed) |
 | `roms/clover.svg` | https://thecloverproject.com (the site's own inline logo) | Trademark of The Clover Project |
+| `roms/halcyon.svg` | https://github.com/halcyonproject/packages_apps_SetupWizard/blob/6b4af8fc4384a19ce4ae51de660562b139882b87/app/src/main/res/drawable/halcyon_logo.xml | Trademark of Halcyon |
 | `software/aosp.svg` | https://unpkg.com/simple-icons@16.34.0/icons/android.svg | Simple Icons 16.34.0, CC0-1.0 |
 | `software/fdroid.svg` | https://unpkg.com/simple-icons@16.34.0/icons/fdroid.svg | Simple Icons 16.34.0, CC0-1.0 |
 | `software/play-store.svg` | https://unpkg.com/simple-icons@16.34.0/icons/googleplay.svg | Simple Icons 16.34.0, CC0-1.0 |

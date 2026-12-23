@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Pad SE
+codenames: [xun]
+aliases: [23073RPBFG, 23073RPBFC, 23073RPBFL]
+released: 2023
+soc: Qualcomm SM6225 Snapdragon 680 4G
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown
