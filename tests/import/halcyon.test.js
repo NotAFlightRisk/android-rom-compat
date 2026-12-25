@@ -18,8 +18,8 @@ const phone = {
 const now = Date.parse('2026-12-23');
 
 test('only release branches with an update feed count, newest first', () => {
-  const branches = ['16.2', '17.0', '17.0-pif', '18.0', '17.1', 'ursinia'];
-  assert.deepEqual(versionsOf(branches), ['18.0', '17.1', '17.0']);
+  const branches = ['16.0', '16.2', '17.0', '17.0-pif', '18.0', '17.1', 'ursinia'];
+  assert.deepEqual(versionsOf(branches), ['18.0', '17.1', '17.0', '16.2']);
 });
 
 test('a page gives the name without its codename, and who maintains it', () => {

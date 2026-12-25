@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Note 13 Pro 4G
+codenames: [emerald]
+aliases: [POCO M6 Pro, 23117RA68G, 2312FPCA6G]
+released: 2024
+soc: MediaTek Helio G99-Ultra
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
