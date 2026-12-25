@@ -6,6 +6,7 @@ import { filterData } from './filters.js';
 import {
   ageTone,
   buildFact,
+  channelText,
   lockTone,
   maintainerOf,
   needsOf,
@@ -170,9 +171,12 @@ export const romStatus = (device, rom) => {
   const row = device.support.find((entry) => entry.rom === rom);
   if (!row) return { tone: 'n/a', text: 'No' };
   if (!row.active) return { tone: 'ended', text: row.stalled ? 'Stalled' : 'Ended' };
-  return !row.latest || ageTone(row.latest.date) !== 'broken'
-    ? { tone: 'working', text: 'Active' }
-    : { tone: 'partial', text: 'Old build' };
+  if (row.latest && ageTone(row.latest.date) === 'broken') {
+    return { tone: 'partial', text: 'Old build' };
+  }
+  return row.channel === 'beta'
+    ? { tone: 'partial', text: channelText(row) }
+    : { tone: 'working', text: 'Active' };
 };
 
 export const deviceRows = (devices, roms) =>

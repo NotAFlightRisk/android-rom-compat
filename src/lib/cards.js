@@ -1,5 +1,6 @@
 import {
   buildFact,
+  channelText,
   deviceType,
   googleApps,
   lockTone,
@@ -63,7 +64,7 @@ export const romDeviceCard = (row) => {
     prefix: prefixOf(row.device),
     title: row.device.name,
     code: row.device.codenames[0],
-    meta: metaOf(row.android && `Android ${row.android}`),
+    meta: metaOf(row.android && `Android ${row.android}`, channelText(row)),
     status: build && {
       tone: build.old && 'partial',
       text: `${build.old ? 'Last built' : 'Built'} ${build.text}`,
