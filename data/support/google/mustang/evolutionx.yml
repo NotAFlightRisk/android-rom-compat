@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  bluetooth_audio: { status: partial, note: "The phone freezes if a call comes in while Bluetooth is on, says Evolution X", android: 16, build: '11.9', checked: 2026-07-14, source: https://github.com/Evolution-X/OTA/blob/485042ed4415f148a9ec53f8d741996d52860356/changelogs/mustang.txt#L11 }
