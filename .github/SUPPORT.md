@@ -15,6 +15,7 @@ Have a look at the [README](./README.md) and the [contributing guide](./CONTRIBU
 | Ask a question or share an idea | [Discussions](https://github.com/NotAFlightRisk/android-rom-compat/discussions) |
 | Report what works on your phone | [Report what works](https://github.com/NotAFlightRisk/android-rom-compat/issues/new?template=report-feature.yml) |
 | Fix wrong data | [Correction](https://github.com/NotAFlightRisk/android-rom-compat/issues/new?template=correction.yml) |
+| Report a bug on the site | [Report a bug](https://github.com/NotAFlightRisk/android-rom-compat/issues/new?template=bug-report.yml) |
 | Add a device | [Add a device](https://github.com/NotAFlightRisk/android-rom-compat/issues/new?template=add-device.yml) |
 | Report a vulnerability | [Security policy](./SECURITY.md) - **not** a public issue |
 | Contribute a change | [Contributing guide](./CONTRIBUTING.md) |
