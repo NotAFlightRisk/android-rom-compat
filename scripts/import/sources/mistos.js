@@ -1,5 +1,6 @@
 import { androidOf, fetchJson, fetchMetadata, mapLimit, patchOf } from '../fetch.js';
 import { brandKey, brandsOf, known, rowsFor, upsertDevice } from '../store.js';
+import { withoutGoogle } from '../vanilla.js';
 import { freshest } from './crdroid.js';
 import { dateOf, namesOf, typeOfName } from './evolutionx.js';
 import { newestFirst } from './voltageos.js';
@@ -28,7 +29,8 @@ export const newestOf = (feeds) =>
     .sort((a, b) => b.build.timestamp - a.build.timestamp)[0];
 
 /** Device, row and maker from a phone's newest build and its buildDevices.json entry */
-export function parse({ build, path }, { codename, branch, entry }, now = Date.now()) {
+export function parse({ build, path }, { codename, branch, entry, vanilla }, now = Date.now()) {
+  const feed = `https://github.com/${OTA}/blob/${branch}/${path}`;
   const maker = entry?.OEM || build.oem || undefined;
   const brand = maker && brandKey(maker) === 'xiaomi' ? 'Xiaomi' : maker;
   const model = build.device || entry?.deviceName || '';
@@ -44,9 +46,8 @@ export function parse({ build, path }, { codename, branch, entry }, now = Date.n
       ...(build.version && { version: String(build.version).split('-')[0] }),
       date: dateOf(build.timestamp),
     },
-    source: entry?.enabled
-      ? `${SITE}/${entry.codename}`
-      : `https://github.com/${OTA}/blob/${branch}/${path}`,
+    source: entry?.enabled ? `${SITE}/${entry.codename}` : feed,
+    ...(vanilla && withoutGoogle(feed)),
   };
   const device = {
     name: name && name.toLowerCase() !== codename ? name : undefined,
@@ -81,7 +82,8 @@ export default async function mistos({ previous }) {
       Object.assign(devices, rowsFor(previous, codename));
       return;
     }
-    const parsed = parse(newest, { codename, branch, entry: entries.get(codename) });
+    const vanilla = paths.every((path) => path.startsWith('VANILLA/'));
+    const parsed = parse(newest, { codename, branch, entry: entries.get(codename), vanilla });
     const owners = brandsOf(codename);
     const brand = parsed.brand ?? (owners.length === 1 ? owners[0] : undefined);
     const { status, android: named, ...rest } = parsed.row;

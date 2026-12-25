@@ -1,5 +1,6 @@
 import { fetchJson, fetchMetadata, mapLimit, patchOf } from '../fetch.js';
 import { brandKey, brandsOf, known, rowsFor, upsertDevice, withoutBrand } from '../store.js';
+import { withoutGoogle } from '../vanilla.js';
 import { freshest } from './crdroid.js';
 import { isoDate } from '../../../src/lib/dates.js';
 
@@ -31,12 +32,14 @@ export function parse(json, site, codename, now = Date.now()) {
   if (!build) return;
   const built = build.timestamp * 1000;
   const android = androidOf(build.filename);
+  const vanilla = json.response.every(({ filename = '' }) => filename.includes('-vanilla-'));
   const row = {
     status: build.maintainer && now - built < 180 * DAY ? 'active' : 'discontinued',
     ...(android && { android }),
     ...(build.maintainer && { maintainer: build.maintainer }),
     latest: { ...(build.version && { version: String(build.version) }), date: isoDate(built) },
     source: `https://alphadroid.org/#devices?codename=${codename}`,
+    ...(vanilla && withoutGoogle(`https://github.com/${REPO}/blob/main/${codename}.json`)),
   };
   const brand = build.oem || site?.oem || undefined;
   return { brand, name: nameOf(build, site, codename), download: build.download, row };

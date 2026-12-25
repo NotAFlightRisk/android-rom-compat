@@ -1,8 +1,10 @@
 import { fetchJson, mapLimit } from '../fetch.js';
 import { brandKey, known, upsertDevice } from '../store.js';
+import { withoutGoogle } from '../vanilla.js';
 import { dateOf, namesOf, typeOfName } from './evolutionx.js';
 
 const REPO = 'https://raw.githubusercontent.com/AxionAOSP/official_devices/HEAD';
+const PAGES = 'https://github.com/AxionAOSP/official_devices/blob/main';
 const MANIFEST = 'https://api.github.com/repos/AxionAOSP/android';
 
 /** POCO and Redmi are Xiaomi, else the brand as the name spells it (first word for "other") */
@@ -30,7 +32,8 @@ async function buildOf({ gms, vanilla }) {
     const json = await fetchJson(url).catch((error) => {
       if (error.status !== 404) throw error;
     });
-    if (json) return newestBuild(json);
+    const build = newestBuild(json);
+    if (build) return { ...build, vanilla: url === vanilla };
   }
 }
 
@@ -57,8 +60,9 @@ export function parse(entry, { build, maintainers, android, current }) {
     }),
     source: `https://www.axionos.org/download/${entry.codename}`,
     ...(entry.guide && {
-      install: `https://github.com/AxionAOSP/official_devices/blob/main/Wiki/${entry.codename}.md`,
+      install: `${PAGES}/Wiki/${entry.codename}.md`,
     }),
+    ...(build?.vanilla && withoutGoogle(`${PAGES}/OTA/VANILLA/${entry.codename}.json`)),
   };
   // Names like "Realme C25/S/N50A" make poor model numbers, so other sources fill those
   const device = { name, codenames: [entry.codename.toLowerCase()], ...(type && { type }) };
