@@ -1,6 +1,10 @@
 {
-  "commit": "bdae76b43b50689aa921d0a16947292d8ece8f39",
+  "commit": "860af9b8573e7467b291fdcb949b0360edd7764f",
   "entries": [
+    {"date":"2026-12-25","commit":"860af9b","pr":348,"type":"support","id":"google/blazer","rom":"evolutionx","kind":"updated","fields":["features.bluetooth_audio"]},
+    {"date":"2026-12-25","commit":"860af9b","pr":348,"type":"support","id":"google/frankel","rom":"evolutionx","kind":"updated","fields":["features.bluetooth_audio"]},
+    {"date":"2026-12-25","commit":"860af9b","pr":348,"type":"support","id":"google/mustang","rom":"evolutionx","kind":"updated","fields":["features.bluetooth_audio"]},
+    {"date":"2026-12-25","commit":"860af9b","pr":348,"type":"support","id":"google/rango","rom":"evolutionx","kind":"updated","fields":["features.bluetooth_audio"]},
     {"date":"2026-12-25","commit":"bdae76b","pr":346,"type":"support","id":"google/bluejay","rom":"alphadroid","kind":"updated","fields":["features.push","features.android_auto","features.integrity"]},
     {"date":"2026-12-25","commit":"bdae76b","pr":346,"type":"support","id":"google/oriole","rom":"alphadroid","kind":"updated","fields":["features.push","features.android_auto","features.integrity"]},
     {"date":"2026-12-25","commit":"bdae76b","pr":346,"type":"support","id":"google/raven","rom":"alphadroid","kind":"updated","fields":["features.push","features.android_auto","features.integrity"]},
