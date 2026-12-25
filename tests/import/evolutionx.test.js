@@ -7,16 +7,18 @@ const fixture = (name) =>
   JSON.parse(readFileSync(new URL(`../fixtures/feeds/${name}`, import.meta.url), 'utf8'));
 const feeds = (...names) => names.map((name) => ({ name }));
 
-test('each phone comes from the newest branch with a feed for it, vanilla builds aside', () => {
+test('each phone comes from its newest Android, and only from vanilla builds without a Google apps one', () => {
   const picked = newestBranches({
     cnb: feeds('marble.json', 'README.md'),
     bka: feeds('marble.json', 'Pong.json'),
-    'bka-vanilla': feeds('vanilla.json'),
+    'bka-vanilla': feeds('mido.json', 'Pong.json'),
+    vic: feeds('mido.json'),
     udc: feeds('PL2.json', 'pong.json'),
   });
   assert.deepEqual(picked, [
     { codename: 'marble', branch: 'cnb' },
     { codename: 'Pong', branch: 'bka' },
+    { codename: 'mido', branch: 'bka-vanilla' },
     { codename: 'PL2', branch: 'udc' },
   ]);
 });

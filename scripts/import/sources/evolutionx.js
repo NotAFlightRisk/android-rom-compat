@@ -1,17 +1,20 @@
 import { fetchJson, fetchText, mapLimit } from '../fetch.js';
 import { brandKey, rowsFor, upsertDevice, withoutBrand } from '../store.js';
+import { withoutGoogle } from '../vanilla.js';
 import { isoDate } from '../../../src/lib/dates.js';
 
 const API = 'https://api.github.com/repos/Evolution-X/OTA';
 const OTA = 'https://raw.githubusercontent.com/Evolution-X/OTA';
 
-/** Branches are Android codenames, newest first */
-export const androidOf = { cnb: 17, bka: 16, vic: 15, udc: 14 };
+/** Android codename branches, newest first, each with one for builds without Google apps after it */
+const androids = { cnb: 17, bka: 16, vic: 15, udc: 14 };
+export const branchesOf = Object.keys(androids).flatMap((name) => [name, `${name}-vanilla`]);
+const androidOf = (branch) => androids[branch.replace('-vanilla', '')];
 
 /** Each phone from the newest branch with a feed for it, the way the site lists its builds */
 export function newestBranches(listings) {
   const newest = new Map();
-  for (const branch of Object.keys(androidOf)) {
+  for (const branch of branchesOf) {
     for (const { name } of listings[branch] ?? []) {
       const codename = name.replace(/\.json$/, '');
       const lower = codename.toLowerCase();
@@ -59,7 +62,7 @@ export function parse(json, { codename, branch }) {
   const type = typeOfName(build.device);
   const row = {
     status: build.currently_maintained ? 'active' : 'discontinued',
-    android: androidOf[branch],
+    android: androidOf(branch),
     ...(build.maintainer && { maintainer: maintainerOf(build) }),
     ...(build.timestamp > 0 && {
       latest: {
@@ -69,6 +72,8 @@ export function parse(json, { codename, branch }) {
     }),
     source: `https://evolution-x.org/device/${codename}`,
     ...(build.forum?.startsWith('http') && { install: build.forum }),
+    ...(branch.endsWith('-vanilla') &&
+      withoutGoogle(`https://github.com/Evolution-X/OTA/blob/${branch}/builds/${codename}.json`)),
   };
   const device = { name, codenames: [codename.toLowerCase()], aliases, ...(type && { type }) };
   return { brand, device, row };
@@ -77,8 +82,11 @@ export function parse(json, { codename, branch }) {
 export default async function evolutionx({ previous }) {
   const branches = (await fetchJson(`${API}/branches?per_page=100`)).map(({ name }) => name);
   const listings = {};
-  for (const branch of Object.keys(androidOf).filter((name) => branches.includes(name))) {
-    listings[branch] = await fetchJson(`${API}/contents/builds?ref=${branch}`);
+  for (const branch of branchesOf.filter((name) => branches.includes(name))) {
+    listings[branch] = await fetchJson(`${API}/contents/builds?ref=${branch}`).catch((error) => {
+      // A vanilla branch can turn up before its first build
+      if (error.status !== 404 || !branch.endsWith('-vanilla')) throw error;
+    });
   }
   const entries = newestBranches(listings);
 

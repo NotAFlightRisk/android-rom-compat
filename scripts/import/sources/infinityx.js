@@ -1,5 +1,6 @@
 import { fetchJson, fetchPatchLevel, mapLimit } from '../fetch.js';
 import { rowsFor, upsertDevice } from '../store.js';
+import { withoutGoogle } from '../vanilla.js';
 import { freshest } from './crdroid.js';
 import { dateOf, namesOf, typeOfName } from './evolutionx.js';
 
@@ -40,6 +41,8 @@ export function parse(info, build, { codename, branch, paths }, now = Date.now()
   const built = build && builtOn(build, now);
   const fresh = built && now - Date.parse(built) < 180 * DAY;
   const guide = `flashguide/${codename}.txt`;
+  const vanilla = `vanilla/${codename}.json`;
+  const google = paths.has(`gapps/${codename}.json`);
   const row = {
     status: info.maintainer && fresh ? 'active' : 'discontinued',
     android: androidOf(branch),
@@ -53,6 +56,9 @@ export function parse(info, build, { codename, branch, paths }, now = Date.now()
     }),
     source: `https://projectinfinity-x.com/downloads/${codename}`,
     ...(paths.has(guide) && { install: `https://github.com/${REPO}/blob/${branch}/${guide}` }),
+    ...(paths.has(vanilla) &&
+      !google &&
+      withoutGoogle(`https://github.com/${REPO}/blob/${branch}/${vanilla}`)),
   };
   // Names like "Motorola G54/G64" make poor model numbers, so other sources fill those
   const device = { name, codenames: [codename.toLowerCase()], ...(type && { type }) };
