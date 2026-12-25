@@ -1,6 +1,9 @@
 {
-  "commit": "d6fd4a06bdb696cb563adcdb40af0758de225f2e",
+  "commit": "a59de6661a96b1928b8a49ee67fdcbaa9c4f6a7c",
   "entries": [
+    {"date":"2026-12-25","commit":"a59de66","pr":345,"type":"device","id":"xiaomi/emerald","name":"Redmi Note 13 Pro 4G","kind":"added"},
+    {"date":"2026-12-25","commit":"a59de66","pr":345,"type":"rom","id":"halcyon","name":"Halcyon","kind":"updated","fields":["features.fingerprint","features.nfc","features.bluetooth_audio"]},
+    {"date":"2026-12-25","commit":"a59de66","pr":345,"type":"support","id":"xiaomi/emerald","rom":"halcyon","kind":"added"},
     {"date":"2026-12-23","commit":"d6fd4a0","pr":343,"type":"rom","id":"halcyon","name":"Halcyon","kind":"updated","fields":["description"]},
     {"date":"2026-12-23","commit":"58548ea","pr":342,"type":"device","id":"xiaomi/xun","name":"Redmi Pad SE","kind":"added"},
     {"date":"2026-12-23","commit":"58548ea","pr":342,"type":"rom","id":"halcyon","name":"Halcyon","kind":"added"},
