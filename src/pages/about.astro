@@ -3,7 +3,7 @@ import Base from '../components/layout/Base.astro';
 import PageHead from '../components/layout/PageHead.astro';
 import Icon from '../components/ui/Icon.astro';
 import { staleText, statusText } from '../lib/facts.js';
-import { relatedApps, site } from '../lib/site.js';
+import { endpoints, huggingFace, relatedApps, site } from '../lib/site.js';
 
 const sources = [
   [
@@ -36,21 +36,6 @@ const answers = [
       'The ROM has moved to a newer Android since that report, or the report is over a year old.',
   },
 ];
-
-const endpoints = [
-  {
-    name: 'devices',
-    hint: 'Every device, with codenames, model numbers, bootloader, what unlocking costs and stock support.',
-  },
-  { name: 'roms', hint: 'The ROMs, how they compare, and what they say works on every device.' },
-  {
-    name: 'support',
-    hint: 'Which ROM supports which device, its latest build, what works, and where each answer came from.',
-  },
-  { name: 'features', hint: 'The features we track.' },
-];
-
-const huggingFace = 'https://huggingface.co/datasets/NotAFlightRisk/android-rom-compat';
 
 const dataset = {
   '@type': 'Dataset',

@@ -3,13 +3,16 @@ import { everywhereCells, statusText } from './facts.js';
 import { slugify } from './text.js';
 
 const MIN_SHARED = 10;
+const MIN_LEFT = 2;
 const unknown = { tone: 'unknown', text: 'Unknown' };
 const perDevice = { tone: 'unknown', text: 'Depends on the device' };
 
-const activeDevices = (rom) =>
-  new Set(rom.support.filter((row) => row.active).map((row) => row.device));
+const devicesOf = (rows) => new Set(rows.map((row) => row.device));
+const activeDevices = (rom) => devicesOf(rom.support.filter((row) => row.active));
+const everShared = (first, second) =>
+  devicesOf(first.support).intersection(devicesOf(second.support)).size;
 
-/** Every pair of active ROMs with enough devices in common to be worth a page, keys in order */
+/** Every pair of active ROMs that have shared enough devices to be worth a page, keys in order */
 export function romPairs(roms) {
   const live = roms
     .filter((rom) => rom.status === 'active')
@@ -18,7 +21,7 @@ export function romPairs(roms) {
     live.slice(i + 1).flatMap((second) => {
       const [a, b] = [first, second].map(activeDevices);
       const both = [...a].filter((device) => b.has(device));
-      if (both.length < MIN_SHARED) return [];
+      if (both.length < MIN_LEFT || everShared(first, second) < MIN_SHARED) return [];
       const key = `${first.key}-vs-${second.key}`;
       return {
         key,

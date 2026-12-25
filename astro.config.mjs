@@ -31,6 +31,7 @@ const redirectsFile = {
         Object.entries(codenameRedirects)
           .map(([from, to]) => `${from} ${to} 301\n`)
           .concat('/search/:term /search/ 200\n/search/:term/ /search/ 200\n')
+          .concat('/api /about/#api 301\n/api/ /about/#api 301\n')
           .join(''),
       ),
   },
