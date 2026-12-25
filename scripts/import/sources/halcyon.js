@@ -7,13 +7,13 @@ const GITHUB = 'https://api.github.com/repos/halcyonproject';
 const WIKI = 'halcyonproject/wiki';
 const PAGES = /^docs\/official_devices\/(?!deprecated\/)([^/]+)\/([^/]+)\.md$/;
 const SITE = 'https://wiki.hlcyn.org/devices';
-// The same feed the phone's own updater reads, which only covers 17.0 and up
+// The same feed the phone's own updater reads, which only covers 16.2 and up
 const OTA = 'https://canna.hlcyn.org/api/v2/ota/release';
 const DAY = 24 * 60 * 60 * 1000;
 
 /** Release branches the update feed covers, newest first */
 export const versionsOf = (branches) =>
-  newestFirst(branches).filter((branch) => /^\d+\.\d+$/.test(branch) && Number(branch) >= 17);
+  newestFirst(branches).filter((branch) => /^\d+\.\d+$/.test(branch) && Number(branch) >= 16.2);
 
 /** Name and maintainer from a phone's wiki page */
 export function parsePage(text) {
