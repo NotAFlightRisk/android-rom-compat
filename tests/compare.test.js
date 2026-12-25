@@ -29,6 +29,17 @@ test('only active ROMs with ten active devices in common get paired, keys in ord
   assert.deepEqual(pair.only.map(ids), [['phone-20'], ['phone-10', 'phone-11']]);
 });
 
+test('a pair keeps its page as support ends, until the ROMs share fewer than two devices', () => {
+  const shared = phones(0, 10);
+  const fading = (left) => ({
+    ...rom('fading', shared),
+    support: shared.map((device, i) => ({ active: i < left, device })),
+  });
+  const pairsWith = (left) => romPairs([fading(left), rom('steady', shared)]);
+  assert.deepEqual(ids(pairsWith(2)[0].both), ['phone-0', 'phone-1']);
+  assert.equal(pairsWith(1).length, 0);
+});
+
 test('the comparison leads with differences and skips what neither ROM answers', () => {
   const { features, roms } = buildModel(loadData('tests/fixtures/good'), new Date('2026-02-01'));
   const rows = compareRows(roms, roms, features);
