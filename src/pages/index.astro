@@ -23,6 +23,7 @@ const recent = recentlyBuilt(devices, popular, listLength);
     live.map((rom) => rom.name),
     'and',
   )}.`}
+  jsonLd={[{ '@type': 'WebSite', name: site.name, url: new URL('/', Astro.site).href }]}
 >
   <section class="intro">
     <h1>What can your phone run?</h1>

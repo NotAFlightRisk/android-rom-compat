@@ -8,7 +8,7 @@ import Select from '../../components/ui/Select.astro';
 import { getModel } from '../../lib/data/model.js';
 import { deviceFilters } from '../../lib/filters.js';
 import { buildIndex } from '../../lib/search.js';
-import { issueUrl, site } from '../../lib/site.js';
+import { issueUrl } from '../../lib/site.js';
 
 const model = getModel();
 const { devices, roms, brands } = model;
@@ -41,23 +41,12 @@ const groups = [
     })),
   ],
 ];
-const website = {
-  '@type': 'WebSite',
-  name: site.name,
-  url: site.url,
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: { '@type': 'EntryPoint', urlTemplate: `${site.url}/search/?q={query}` },
-    'query-input': 'required name=query',
-  },
-};
 ---
 
 <Base
   title="Search phones, ROMs and features"
   description={`Find any of ${devices.length} Android phones and tablets by name, model number or codename, then narrow it down by ROM, brand, bootloader and what works.`}
   crumbs={[{ label: 'Search', url: '/search/' }]}
-  jsonLd={[website]}
   headerSearch={false}
 >
   <PageHead title="Search" />

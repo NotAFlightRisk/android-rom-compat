@@ -109,16 +109,6 @@ const models = device.aliases?.filter((alias) => !isName(alias)) ?? [];
     { label: device.brand.name, url: device.brand.url },
     { label: device.name, url: device.url },
   ]}
-  jsonLd={[
-    {
-      '@type': 'Product',
-      name: device.title,
-      brand: { '@type': 'Brand', name: device.brand.name },
-      model: codename,
-      ...(models.length && { mpn: models[0] }),
-      ...(device.released && { releaseDate: String(device.released) }),
-    },
-  ]}
   edit={[device.file, ...support.map((row) => row.file).filter(Boolean)]}
   sources={support
     .filter((row) => row.generated)
