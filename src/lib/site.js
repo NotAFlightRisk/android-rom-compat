@@ -12,6 +12,21 @@ export const nav = [
 export const editUrl = (file) => `${site.repo}/edit/main/${file.slice(file.indexOf('data/'))}`;
 export const issueUrl = (template) => `${site.repo}/issues/new?template=${template}.yml`;
 
+export const endpoints = [
+  {
+    name: 'devices',
+    hint: 'Every device, with codenames, model numbers, bootloader, what unlocking costs and stock support.',
+  },
+  { name: 'roms', hint: 'The ROMs, how they compare, and what they say works on every device.' },
+  {
+    name: 'support',
+    hint: 'Which ROM supports which device, its latest build, what works, and where each answer came from.',
+  },
+  { name: 'features', hint: 'The features we track.' },
+];
+
+export const huggingFace = 'https://huggingface.co/datasets/NotAFlightRisk/android-rom-compat';
+
 // Shown at the end of the about page
 export const relatedApps = [
   {
