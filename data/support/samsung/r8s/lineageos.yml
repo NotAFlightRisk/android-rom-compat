@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: partial, inferred: true, note: "LineageOS only added this in October 2026, so calls may still be patchy on some carriers", android: 17, checked: 2026-10-24, source: https://github.com/LineageOS/lineage_wiki/commit/d783d042c3f169374438f9354c6ab69b88ed38ca }
+  vowifi: { status: partial, note: "Calls connect, but they can be very quiet at both ends", android: 17, build: '24.0-20261214', checked: 2026-12-26, source: https://github.com/LineageOS/issues/issues/1463 }

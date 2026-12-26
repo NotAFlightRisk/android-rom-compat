@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  volte: { status: working, inferred: true, note: "One owner's phone registers for it on 1&1 in Germany, as long as there's a 4G signal", android: 17, build: '24.0-20261216', checked: 2026-12-16, source: https://github.com/LineageOS/issues/issues/1238#issuecomment-7772201861 }
+  vowifi: { status: broken, note: "Doesn't connect on 1&1 in Germany or SFR in France, though a fix is being tested", android: 17, build: '24.0-20261223', checked: 2026-12-25, source: https://github.com/LineageOS/issues/issues/1238 }

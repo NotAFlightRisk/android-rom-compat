@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  volte: { status: partial, note: "The app that handles 4G calls kept crashing for one owner on Jio in India", android: 16, build: '2.9', checked: 2026-12-25, source: https://github.com/AxionAOSP/issue_tracker/issues/460 }

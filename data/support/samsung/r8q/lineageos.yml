@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
-  volte: { status: partial, inferred: true, note: "LineageOS only added this in November 2026, so calls may still be patchy on some carriers", android: 17, checked: 2026-11-29, source: https://github.com/LineageOS/lineage_wiki/commit/dfe94076fac017d93556608ced21727ec22738fb }
+  volte: { status: partial, note: "You can talk, but an incoming call can stay stuck on the answer screen and get logged as missed", android: 17, build: '24.0-20261219', checked: 2026-12-25, source: https://github.com/LineageOS/issues/issues/1452 }
+  vowifi: { status: partial, note: "An incoming call can stay stuck on the answer screen, then drop after about two minutes", android: 17, build: '24.0-20261219', checked: 2026-12-25, source: https://github.com/LineageOS/issues/issues/1452 }

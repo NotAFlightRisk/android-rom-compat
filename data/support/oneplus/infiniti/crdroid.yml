@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  volte: { status: partial, note: "Calls work, but one can get stuck and refuse to hang up until you restart the phone", android: 17, build: '13.2', checked: 2026-12-24, source: https://github.com/crdroidandroid/issue_tracker/issues/1336 }
