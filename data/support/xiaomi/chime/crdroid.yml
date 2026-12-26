@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  bluetooth_audio: { status: partial, note: "Calls work over Bluetooth, but the phone doesn't ring while headphones are connected", android: 16, build: '12.15', checked: 2026-12-26, source: https://github.com/crdroidandroid/issue_tracker/issues/1347 }

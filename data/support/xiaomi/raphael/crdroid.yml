@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  camera: { status: partial, note: "The 0.6x preview can stutter while you move, but the photos are fine", android: 17, build: '13.2', checked: 2026-12-25, source: https://github.com/crdroidandroid/android_vendor_crDroidOTA/blob/bf3a3d562e8e39e027cc6f48ccb05f0986176d97/raphael_changelog.txt#L19 }
