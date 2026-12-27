@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A35 5G
+codenames: [a35x]
+aliases: [SM-A356B, SM-A356B/DS, SM-A356E, SM-A356E/DS, SM-A356N, SM-A3560, SM-A356U, SM-A356U1, SM-A356W, SM-S356V]
+released: 2024
+soc: Samsung Exynos 1380
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

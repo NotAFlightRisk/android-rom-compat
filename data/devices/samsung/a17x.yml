@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A17 5G
+codenames: [a17x]
+aliases: [SM-A176B, SM-A176B/DS, SM-E176B, SM-M176B, SM-E176E, SM-A1760, SM-A176L, SM-A176U, SM-A176U1, SM-A176W, SM-M176S, SM-S176V]
+released: 2025
+soc: Samsung Exynos 1330
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

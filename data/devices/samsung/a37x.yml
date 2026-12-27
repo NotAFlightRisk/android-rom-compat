@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A37 5G
+codenames: [a37x]
+aliases: [SM-A376B, SM-A376E, SM-A376N, SM-A3760, SM-A376U, SM-A376U1, SM-A376W, SM-S376V]
+released: 2026
+soc: Samsung Exynos 1480
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 8.5, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

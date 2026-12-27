@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Z Fold3 5G
+codenames: [q2q]
+aliases: [SM-F926B, SM-F926N, SM-F9260, SM-F926U, SM-F926U1, SM-F926W, SC-55B, SCG11]
+released: 2021
+soc: Qualcomm SM8350 Snapdragon 888
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

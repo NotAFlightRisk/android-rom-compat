@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A16 5G
+codenames: [a16x]
+aliases: [SM-A166B, SM-A166B/DS, SM-A166E, SM-A166E/DS, SM-A1660, SM-A166L, SM-A166M, SM-A166U, SM-A166U1, SM-A166W, SM-S166V]
+released: 2024
+soc: Samsung Exynos 1330
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown
