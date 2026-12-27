@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Nord CE4 Lite
+codenames: [camry]
+aliases: [Nord CE4 Lite 5G, CPH2619, CPH2621]
+released: 2024
+soc: Qualcomm SM6375 Snapdragon 695
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

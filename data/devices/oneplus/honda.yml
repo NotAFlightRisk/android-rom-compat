@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Nord CE5
+codenames: [honda]
+aliases: [CPH2717, CPH2719]
+released: 2025
+soc: MediaTek Dimensity 8350 Apex
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
