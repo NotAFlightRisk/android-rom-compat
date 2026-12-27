@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Redmi Note 17
 codenames: [zephyr]
-aliases: [26012RN62A, 26012RN62Y]
+aliases: [26012RN62A, 26012RN62Y, 26012RN62L]
 released: 2026
 soc: Qualcomm Snapdragon 6s 4G Gen 2
 hardware: [cellular, fingerprint, nfc]

@@ -184,8 +184,9 @@ function codeRun(words, codes) {
 /** Every word has to fit, unless the whole query is one of the device's names or codes run together */
 function score(words, device) {
   const whole = words.join('');
-  if ([...device.wholes, ...device.codes].includes(whole)) return 100;
-  if (device.wholes.some((name) => name + device.network === whole)) return 99;
+  const { wholes, codes, network } = device;
+  if ([...wholes, ...codes].includes(whole)) return 100;
+  if (wholes.some((name) => name + network === whole || name === whole + network)) return 99;
   const fits = words.map((word) => fit(word, device));
   if (fits.every(Boolean)) return total(fits);
   const run = codeRun(words, device.codes);
