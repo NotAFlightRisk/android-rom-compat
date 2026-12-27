@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A34 5G
+codenames: [a34x]
+aliases: [SM-A346B, SM-A346B/DS, SM-A346E, SM-A346E/DS, SM-A346N, SM-A3460, SM-A346M]
+released: 2023
+soc: MediaTek Dimensity 1080
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

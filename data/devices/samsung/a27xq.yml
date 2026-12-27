@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A27 5G
+codenames: [a27xq]
+aliases: [SM-A276B, SM-A2760, SM-A276K, SM-A276U, SM-A276U1, SM-S276V]
+released: 2026
+soc: Qualcomm SM6475-AB Snapdragon 6 Gen 3
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 8.5, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

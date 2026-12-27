@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A56 5G
+codenames: [a56x]
+aliases: [SM-A566B, SM-A566B/DS, SM-A566E, SM-A566E/DS, SM-A5660, SM-A566S, SM-A566U1, SM-A566W]
+released: 2025
+soc: Samsung Exynos 1580
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

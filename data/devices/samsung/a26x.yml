@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A26 5G
+codenames: [a26x]
+aliases: [SM-A266B, SM-A266B/DS, SM-A266U, SM-A266U1, SM-S266V]
+released: 2025
+soc: Samsung Exynos 1380
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

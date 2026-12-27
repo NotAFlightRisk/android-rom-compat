@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A15
+codenames: [a15]
+aliases: [SM-A155F, SM-A155N, SM-A155M, SM-A155M/DS]
+released: 2023
+soc: MediaTek Helio G99
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A16
+codenames: [a16]
+aliases: [SM-A165F, SM-A165F/DS, SM-A165N, SM-A165M, SM-A165M/DS]
+released: 2024
+soc: MediaTek Helio G99
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

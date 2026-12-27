@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A15 5G
+codenames: [a15x]
+aliases: [SM-A156B, SM-A156B/DS, SM-A156E, SM-A1560, SM-A156L, SM-A156M, SM-A156U, SM-A156U1, SM-A156U1/DS, SM-A156W, SM-S156V]
+released: 2023
+soc: MediaTek Dimensity 6100+
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

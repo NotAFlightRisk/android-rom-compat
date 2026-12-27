@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A36 5G
+codenames: [a36xq]
+aliases: [SM-A366B, SM-A366B/DS, SM-A366E, SM-A366E/DS, SM-A366N, SM-A3660, SM-A366Q, SM-A366U, SM-A366U1, SM-A366W, SM-S366V, SC-54F]
+released: 2025
+soc: Qualcomm SM6475-AB Snapdragon 6 Gen 3
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

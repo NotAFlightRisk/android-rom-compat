@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A57 5G
+codenames: [a57x]
+aliases: [SM-A576B, SM-A5760, SM-A576Q, SM-A576S, SM-A576U, SM-A576U1, SM-A576W, SM-A576Z, SC-54G]
+released: 2026
+soc: Samsung Exynos 1680
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 8.5, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

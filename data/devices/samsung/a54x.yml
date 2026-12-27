@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A54 5G
+codenames: [a54x]
+aliases: [SM-A546B, SM-A546B/DS, SM-A546E, SM-A546E/DS, SM-A5460, SM-A546S, SM-A546U, SM-A546U1, SM-A546V, SM-A546W, SM-S546VL, SC-53D, SCG21]
+released: 2023
+soc: Samsung Exynos 1380
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

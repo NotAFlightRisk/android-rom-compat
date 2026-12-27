@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A23
+codenames: [a23]
+aliases: [SM-A235F, SM-A235F/DS, SM-A235N, SM-A235M, SM-A235M/DS]
+released: 2022
+soc: Qualcomm SM6225 Snapdragon 680
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

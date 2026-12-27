@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A17
+codenames: [a17]
+aliases: [SM-A175F, SM-A175F/DS, SM-A175N]
+released: 2025
+soc: MediaTek Helio G99
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

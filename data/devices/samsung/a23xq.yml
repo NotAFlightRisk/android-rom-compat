@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A23 5G
+codenames: [a23xq]
+aliases: [SM-A236B, SM-A236B/DS, SM-A236E, SM-A2360, SM-A236M, SM-A236U, SM-A236U1, SM-A236V, SM-S236DL, SM-S237VL, SC-56C, SCG18]
+released: 2022
+soc: Qualcomm SM6375 Snapdragon 695
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
