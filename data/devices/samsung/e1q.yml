@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S24 (Snapdragon)
+codenames: [e1q]
+aliases: [SM-S921E, SM-S9210, SM-S921Q, SM-S921U, SM-S921U1, SM-S921W, SC-51E, SCG25]
+released: 2024
+soc: Qualcomm SM8650 Snapdragon 8 Gen 3
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S25
+codenames: [pa1q]
+aliases: [SM-S931B, SM-S931B/DS, SM-S931N, SM-S9310, SM-S931Q, SM-S931U, SM-S931U1, SM-S931W, SM-S931Z, SC-51F, SCG31]
+released: 2025
+soc: Qualcomm SM8750 Snapdragon 8 Elite
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

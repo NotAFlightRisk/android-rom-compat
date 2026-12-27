@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S25 Ultra
+codenames: [pa3q]
+aliases: [SM-S938B, SM-S938B/DS, SM-S938N, SM-S9380, SM-S938Q, SM-S938U, SM-S938U1, SM-S938W, SM-S938Z, SC-52F, SCG32]
+released: 2025
+soc: Qualcomm SM8750 Snapdragon 8 Elite
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Z Fold7
+codenames: [q7q]
+aliases: [SM-F966B, SM-F966N, SM-F9660, SM-F966Q, SM-F966U, SM-F966U1, SM-F966W, SM-F966Z, SM-W9026, SC-56F, SCG34]
+released: 2025
+soc: Qualcomm SM8750 Snapdragon 8 Elite
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 8, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S25+
+codenames: [pa2q]
+aliases: [Galaxy S25 Plus, SM-S936B, SM-S936B/DS, SM-S936N, SM-S9360, SM-S936U, SM-S936U1, SM-S936W]
+released: 2025
+soc: Qualcomm SM8750 Snapdragon 8 Elite
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

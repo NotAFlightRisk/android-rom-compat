@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S24 FE
+codenames: [r12s]
+aliases: [SM-S721B, SM-S721B/DS, SM-S721N, SM-S7210, SM-S721Q, SM-S721U, SM-S721U1, SM-S721W, SCG30]
+released: 2024
+soc: Samsung Exynos 2400e
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

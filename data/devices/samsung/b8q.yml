@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Z Flip8 (Snapdragon)
+codenames: [b8q]
+aliases: [SM-F7760, SM-F776C, SM-F776Q, SM-F776U, SM-F776U1, SM-F776W, SM-F776Z, SC-55G, SCG40]
+released: 2026
+soc: Qualcomm SM8850 Snapdragon 8 Elite Gen 5
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 9, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

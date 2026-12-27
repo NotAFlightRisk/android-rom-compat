@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S26 Ultra
+codenames: [m3q]
+aliases: [SM-S948B, SM-S948N, SM-S9480, SM-S948C, SM-S948Q, SM-S948U, SM-S948U1, SM-S948W, SM-S948Z, SC-53G, SCG37]
+released: 2026
+soc: Qualcomm SM8850 Snapdragon 8 Elite Gen 5
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 8.5, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

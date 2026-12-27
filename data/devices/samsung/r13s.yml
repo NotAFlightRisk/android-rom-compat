@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S25 FE
+codenames: [r13s]
+aliases: [SM-S731B, SM-S731B/DS, SM-S731N, SM-S731U, SM-S731U1, SM-S731W]
+released: 2025
+soc: Samsung Exynos 2400
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 8, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129
