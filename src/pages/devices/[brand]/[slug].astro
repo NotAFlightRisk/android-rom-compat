@@ -45,7 +45,7 @@ const updates = stockFact(stock);
 const facts = [
   { label: 'Bootloader', ...unlock },
   customKeyFact(device),
-  costsFact(device.unlock_costs),
+  (support.length || device.bootloader.unlock !== 'no') && costsFact(device.unlock_costs),
   updates && { label: 'Stock Android', ...updates },
 ].filter(Boolean);
 // A bare "Unknown" says nothing, so the panel only shows once a fact has something to tell
