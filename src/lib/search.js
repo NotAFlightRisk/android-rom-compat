@@ -76,6 +76,12 @@ const joinsOf = (words) =>
     .map((word, i) => words[i] + word)
     .filter((join) => /^[a-z]+$/.test(join));
 
+/** A name's last two words or more, so "s21" is a Galaxy S21 5G (Exynos) before an A21s */
+const endingsOf = (name) =>
+  wordsOf(name.replace(/ *\(.*\)$/, '').replace(/ [45]g$/i, ''))
+    .map((_, i, words) => words.slice(i).join(''))
+    .slice(0, -1);
+
 /** What people tack onto a name that doesn't say it, like "galaxy s23 5g" */
 const networkOf = (hardware = []) =>
   hardware.includes('5g') ? '5g' : hardware.includes('cellular') && '4g';
@@ -95,7 +101,8 @@ export function prepare(index) {
     const brand = index.brands.find(({ key }) => key === device.brand)?.name ?? '';
     const names = [device.name, device.name.replace(brand, ''), ...aliases.filter(isName)];
     const wholes = names.map(compact);
-    return { ...device, words, otherWords, joins, otherJoins, codes, network, wholes };
+    const endings = names.flatMap(endingsOf);
+    return { ...device, words, otherWords, joins, otherJoins, codes, network, wholes, endings };
   });
   const withPhrases = (items) => items.map((item) => ({ ...item, phrases: phrasesOf(item) }));
   return {
@@ -184,11 +191,12 @@ function codeRun(words, codes) {
 /** Every word has to fit, unless the whole query is one of the device's names or codes run together */
 function score(words, device) {
   const whole = words.join('');
-  const { wholes, codes, network } = device;
+  const { wholes, endings, codes, network } = device;
   if ([...wholes, ...codes].includes(whole)) return 100;
   if (wholes.some((name) => name + network === whole || name === whole + network)) return 99;
   const fits = words.map((word) => fit(word, device));
-  if (fits.every(Boolean)) return total(fits);
+  const ending = endings.some((name) => name === whole || name + network === whole);
+  if (fits.every(Boolean)) return total(fits) + (ending ? 50 : 0);
   const run = codeRun(words, device.codes);
   if (run) {
     const rest = [...words.slice(0, run[0]), ...words.slice(run[1])];
