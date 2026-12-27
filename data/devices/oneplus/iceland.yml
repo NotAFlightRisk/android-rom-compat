@@ -7,4 +7,6 @@ soc: Qualcomm SM8850 Snapdragon 8 Elite Gen 5
 type: tablet
 hardware: []
 bootloader:
-  unlock: unknown
+  unlock: conditional
+  notes: If yours was sold in China, you first need a verified account and one of a limited number of monthly slots in OnePlus's Deep Testing app.
+  source: https://bbs.oneplus.com/thread/2175833961601695750

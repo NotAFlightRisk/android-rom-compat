@@ -6,4 +6,6 @@ released: 2024
 soc: Qualcomm SM8650 Snapdragon 8 Gen3
 hardware: [5g, cellular, fingerprint, nfc]
 bootloader:
-  unlock: unknown
+  unlock: conditional
+  notes: Sold only in China, and once it runs ColorOS 17 you need a verified account and one of a limited number of monthly slots in OnePlus's Deep Testing app.
+  source: https://bbs.oneplus.com/thread/2175833961601695750
