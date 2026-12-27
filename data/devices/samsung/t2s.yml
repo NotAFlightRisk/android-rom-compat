@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S21+ 5G (Exynos)
+codenames: [t2s]
+aliases: [Galaxy S21 Plus (Exynos), SM-G996B, SM-G996B/DS, SM-G996N]
+released: 2021
+soc: Samsung Exynos 2100
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

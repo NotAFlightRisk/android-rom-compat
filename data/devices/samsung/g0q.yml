@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S22+ (Snapdragon)
+codenames: [g0q]
+aliases: [Galaxy S22 Plus (Snapdragon), SM-S906E, SM-S906E/DS, SM-S906N, SM-S9060, SM-S906U, SM-S906U1, SM-S906W]
+released: 2022
+soc: Qualcomm SM8450 Snapdragon 8 Gen1
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

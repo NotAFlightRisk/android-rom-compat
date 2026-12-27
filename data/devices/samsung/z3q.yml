@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S20 Ultra 5G (Snapdragon)
+codenames: [z3q]
+aliases: [SM-G988N, SM-G9880, SM-G988Q, SM-G988U, SM-G988U1, SM-G988W, SCG03]
+released: 2020
+soc: Qualcomm SM8250 Snapdragon 865
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

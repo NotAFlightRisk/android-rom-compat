@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A52 5G
+codenames: [a52xq]
+aliases: [SM-A526B, SM-A526B/DS, SM-A526N, SM-A5260, SM-A526U, SM-A526U1, SM-A526W, SC-53B]
+released: 2021
+soc: Qualcomm SM7225 Snapdragon 750G
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S20 5G (Snapdragon)
+codenames: [x1q]
+aliases: [SM-G981N, SM-G9810, SM-G981U, SM-G981U1, SM-G981V, SM-G981W, SC-51A, SCG01]
+released: 2020
+soc: Qualcomm SM8250 Snapdragon 865
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

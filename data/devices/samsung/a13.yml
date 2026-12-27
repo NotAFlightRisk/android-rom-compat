@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A13
+codenames: [a13]
+aliases: [SM-A135F, SM-A135F/DS, SM-A135N, SM-A135M, SM-A135U, SM-A135U1]
+released: 2022
+soc: Samsung Exynos 850
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

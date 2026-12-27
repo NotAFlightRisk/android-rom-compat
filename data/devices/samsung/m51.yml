@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M51
+codenames: [m51]
+aliases: [SM-M515F]
+released: 2020
+soc: Qualcomm SM7150-AB Snapdragon 730G
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

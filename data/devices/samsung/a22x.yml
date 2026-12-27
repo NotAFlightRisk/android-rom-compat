@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A22 5G
+codenames: [a22x]
+aliases: [SM-A226B, SM-A226B/DS, SM-A226BR, SM-A226L, Galaxy A22s 5G, SC-56B]
+released: 2021
+soc: MediaTek Dimensity 700
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A24
+codenames: [a24]
+aliases: [SM-A245F, SM-A245F/DS, SM-A245N, SM-A245M, SM-A245M/DS]
+released: 2023
+soc: MediaTek Helio G99
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

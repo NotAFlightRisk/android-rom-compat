@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S21 FE 5G (Exynos)
+codenames: [r9s]
+aliases: [SM-G990E]
+released: 2022
+soc: Samsung Exynos 2100
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

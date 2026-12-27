@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S21 Ultra 5G (Snapdragon)
+codenames: [p3q]
+aliases: [SM-G9980, SM-G998U, SM-G998U1, SM-G998W, SC-52B]
+released: 2021
+soc: Qualcomm SM8350 Snapdragon 888
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

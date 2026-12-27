@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Note20 5G (Snapdragon)
+codenames: [c1q]
+aliases: [SM-N981N, SM-N9810, SM-N981U, SM-N981U1, SM-N981W]
+released: 2020
+soc: Qualcomm SM8250-AB Snapdragon 865+
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

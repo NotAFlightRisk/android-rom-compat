@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A31
+codenames: [a31]
+aliases: [SM-A315F, SM-A315F/DS, SM-A315N, SM-A315G, SM-A315G/DS]
+released: 2020
+soc: MediaTek Helio P65
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

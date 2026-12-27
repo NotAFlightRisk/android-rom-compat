@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S22 (Snapdragon)
+codenames: [r0q]
+aliases: [SM-S901E, SM-S901E/DS, SM-S901N, SM-S9010, SM-S901U, SM-S901U1, SM-S901W, SC-51C, SCG13]
+released: 2022
+soc: Qualcomm SM8450 Snapdragon 8 Gen1
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

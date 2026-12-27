@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S20+ 5G (Snapdragon)
+codenames: [y2q]
+aliases: [Galaxy S20 Plus 5G (Snapdragon), SM-G986N, SM-G9860, SM-G986U, SM-G986U1, SM-G986W, SC-52A, SCG02]
+released: 2020
+soc: Qualcomm SM8250 Snapdragon 865
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

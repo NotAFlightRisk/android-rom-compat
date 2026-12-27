@@ -227,7 +227,17 @@ devices:
   oneplus/waffle: { updates_until: 2028-01-23, security_until: 2029-01-23, source: https://endoflife.date/oneplus }
   oneplus/wly: { security_until: 2026-01-01, source: https://www.oneplus.com/uk/psti }
   oneplus/xueying: { security_until: 2028-10-01, source: https://www.oneplus.com/uk/psti }
+  samsung/a04s: { security_until: 2026-10-06, source: https://endoflife.date/samsung-mobile }
+  samsung/a05s: { updates_until: 2025-10-18, security_until: 2027-10-18, source: https://endoflife.date/samsung-mobile }
   samsung/a10: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-mobile }
+  samsung/a12: { updates_until: 2022-11-24, security_until: 2024-11-24, source: https://endoflife.date/samsung-mobile }
+  samsung/a12s: { updates_until: 2022-11-24, security_until: 2024-11-24, source: https://endoflife.date/samsung-mobile }
+  samsung/a13: { updates_until: 2025-03-23, security_until: 2026-05-06, source: https://endoflife.date/samsung-mobile }
+  samsung/a13x: { updates_until: 2024-12-03, security_until: 2026-01-06, source: https://endoflife.date/samsung-mobile }
+  samsung/a14: { updates_until: 2025-05-22, security_until: 2027-05-22, source: https://endoflife.date/samsung-mobile }
+  samsung/a14m: { updates_until: 2025-05-22, security_until: 2027-05-22, source: https://endoflife.date/samsung-mobile }
+  samsung/a14x: { updates_until: 2025-01-05, security_until: 2027-01-05, source: https://endoflife.date/samsung-mobile }
+  samsung/a14xm: { updates_until: 2025-01-05, security_until: 2027-01-05, source: https://endoflife.date/samsung-mobile }
   samsung/a15: { updates_until: 2027-12-11, security_until: 2028-12-11, source: https://endoflife.date/samsung-mobile }
   samsung/a15x: { updates_until: 2027-12-11, security_until: 2028-12-11, source: https://endoflife.date/samsung-mobile }
   samsung/a16: { updates_until: 2030-11-20, security_until: 2030-11-20, source: https://endoflife.date/samsung-mobile }
@@ -237,11 +247,17 @@ devices:
   samsung/a17x: { updates_until: 2031-08-27, security_until: 2031-08-27, source: https://endoflife.date/samsung-mobile }
   samsung/a20: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-mobile }
   samsung/a21s: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-mobile }
+  samsung/a22: { updates_until: 2023-06-03, security_until: 2025-08-05, source: https://endoflife.date/samsung-mobile }
+  samsung/a22x: { updates_until: 2023-06-24, security_until: 2025-07-08, source: https://endoflife.date/samsung-mobile }
   samsung/a23: { updates_until: 2025-03-25, security_until: 2026-05-06, source: https://endoflife.date/samsung-mobile }
   samsung/a23xq: { updates_until: 2025-09-02, security_until: 2026-10-06, source: https://endoflife.date/samsung-mobile }
+  samsung/a24: { updates_until: 2027-05-05, security_until: 2028-05-05, source: https://endoflife.date/samsung-mobile }
   samsung/a25x: { updates_until: 2027-12-11, security_until: 2028-12-11, source: https://endoflife.date/samsung-mobile }
   samsung/a26x: { updates_until: 2031-03-28, security_until: 2031-03-28, source: https://endoflife.date/samsung-mobile }
   samsung/a27xq: { updates_until: 2032-07-14, security_until: 2032-07-14, source: https://endoflife.date/samsung-mobile }
+  samsung/a31: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-mobile }
+  samsung/a32: { updates_until: 2023-02-13, security_until: 2025-02-13, source: https://endoflife.date/samsung-mobile }
+  samsung/a32x: { updates_until: ended, security_until: 2025-02-13, source: https://endoflife.date/samsung-mobile }
   samsung/a33x: { updates_until: 2026-04-01, security_until: 2027-04-01, source: https://endoflife.date/samsung-mobile }
   samsung/a34x: { updates_until: 2027-03-24, security_until: 2028-03-24, source: https://endoflife.date/samsung-mobile }
   samsung/a35x: { updates_until: 2028-03-11, security_until: 2029-03-11, source: https://endoflife.date/samsung-mobile }
@@ -252,6 +268,7 @@ devices:
   samsung/a51: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-mobile }
   samsung/a52q: { updates_until: 2024-03-26, security_until: ended, source: https://endoflife.date/samsung-mobile }
   samsung/a52sxq: { updates_until: 2024-09-01, security_until: 2025-10-10, source: https://endoflife.date/samsung-mobile }
+  samsung/a52xq: { updates_until: 2024-03-17, security_until: 2025-03-17, source: https://endoflife.date/samsung-mobile }
   samsung/a53x: { updates_until: 2026-04-01, security_until: 2027-04-01, source: https://endoflife.date/samsung-mobile }
   samsung/a54x: { updates_until: 2027-03-24, security_until: 2028-03-24, source: https://endoflife.date/samsung-mobile }
   samsung/a55x: { updates_until: 2028-03-11, security_until: 2029-03-11, source: https://endoflife.date/samsung-mobile }
@@ -265,7 +282,11 @@ devices:
   samsung/a73xq: { updates_until: 2026-04-22, security_until: 2027-04-22, source: https://endoflife.date/samsung-mobile }
   samsung/a7xelte: { updates_until: ended, security_until: 2018-11-01, source: https://endoflife.date/samsung-mobile }
   samsung/a7y17lte: { updates_until: ended, security_until: 2020-08-01, source: https://endoflife.date/samsung-mobile }
+  samsung/b0q: { updates_until: 2026-02-25, security_until: 2027-02-25, source: https://endoflife.date/samsung-mobile }
   samsung/b0s: { updates_until: 2026-02-25, security_until: 2027-02-25, source: https://endoflife.date/samsung-mobile }
+  samsung/b2q: { updates_until: 2025-08-27, security_until: 2026-09-08, source: https://endoflife.date/samsung-mobile }
+  samsung/b4q: { updates_until: 2026-08-25, security_until: 2027-08-25, source: https://endoflife.date/samsung-mobile }
+  samsung/b5q: { updates_until: 2027-08-11, security_until: 2028-08-11, source: https://endoflife.date/samsung-mobile }
   samsung/b6q: { updates_until: 2031-07-24, security_until: 2031-07-24, source: https://endoflife.date/samsung-mobile }
   samsung/b7r: { updates_until: 2032-07-25, security_until: 2032-07-25, source: https://endoflife.date/samsung-mobile }
   samsung/b7s: { updates_until: 2032-07-25, security_until: 2032-07-25, source: https://endoflife.date/samsung-mobile }
@@ -275,7 +296,9 @@ devices:
   samsung/beyond1lte: { updates_until: ended, security_until: 2023-04-01, source: https://endoflife.date/samsung-mobile }
   samsung/beyond2lte: { updates_until: ended, security_until: 2023-04-01, source: https://endoflife.date/samsung-mobile }
   samsung/beyondx: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-mobile }
+  samsung/c1q: { updates_until: 2023-08-21, security_until: 2025-09-02, source: https://endoflife.date/samsung-mobile }
   samsung/c1s: { updates_until: 2023-08-21, security_until: 2025-09-02, source: https://endoflife.date/samsung-mobile }
+  samsung/c2q: { updates_until: ended, security_until: 2025-09-02, source: https://endoflife.date/samsung-mobile }
   samsung/c2s: { updates_until: 2023-08-21, security_until: 2025-09-02, source: https://endoflife.date/samsung-mobile }
   samsung/chagalllte: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/chagallwifi: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-galaxy-tab }
@@ -294,8 +317,10 @@ devices:
   samsung/e2q: { updates_until: 2031-01-24, security_until: 2031-01-24, source: https://endoflife.date/samsung-mobile }
   samsung/e2s: { updates_until: 2031-01-24, security_until: 2031-01-24, source: https://endoflife.date/samsung-mobile }
   samsung/e3q: { updates_until: 2031-01-24, security_until: 2031-01-24, source: https://endoflife.date/samsung-mobile }
+  samsung/f2q: { updates_until: 2023-11-04, security_until: 2024-11-04, source: https://endoflife.date/samsung-mobile }
   samsung/f41: { updates_until: 2022-10-16, security_until: ended, source: https://endoflife.date/samsung-mobile }
   samsung/f62: { updates_until: 2024-02-22, security_until: 2024-02-22, source: https://endoflife.date/samsung-mobile }
+  samsung/g0q: { updates_until: 2026-02-25, security_until: 2027-02-25, source: https://endoflife.date/samsung-mobile }
   samsung/g0s: { updates_until: 2026-02-25, security_until: 2027-02-25, source: https://endoflife.date/samsung-mobile }
   samsung/gta4l: { updates_until: 2022-08-10, security_until: 2024-08-10, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gta4lwifi: { updates_until: 2022-08-10, security_until: 2024-08-10, source: https://endoflife.date/samsung-galaxy-tab }
@@ -347,28 +372,44 @@ devices:
   samsung/m33x: { updates_until: 2025-04-08, security_until: 2026-05-06, source: https://endoflife.date/samsung-mobile }
   samsung/m34x: { updates_until: 2027-07-07, source: https://endoflife.date/samsung-mobile }
   samsung/m3q: { updates_until: 2033-03-06, security_until: 2033-03-06, source: https://endoflife.date/samsung-mobile }
+  samsung/m51: { updates_until: 2022-08-06, security_until: 2023-08-06, source: https://endoflife.date/samsung-mobile }
   samsung/m52xq: { updates_until: 2023-10-03, security_until: 2025-11-04, source: https://endoflife.date/samsung-mobile }
+  samsung/o1q: { updates_until: 2025-10-06, security_until: 2026-02-21, source: https://endoflife.date/samsung-mobile }
+  samsung/o1s: { updates_until: 2025-10-06, security_until: 2026-02-21, source: https://endoflife.date/samsung-mobile }
+  samsung/p3q: { updates_until: 2025-10-06, security_until: 2026-02-21, source: https://endoflife.date/samsung-mobile }
+  samsung/p3s: { updates_until: 2025-10-06, security_until: 2026-02-21, source: https://endoflife.date/samsung-mobile }
   samsung/pa1q: { updates_until: 2032-02-03, security_until: 2032-02-03, source: https://endoflife.date/samsung-mobile }
   samsung/pa2q: { updates_until: 2032-02-03, security_until: 2032-02-03, source: https://endoflife.date/samsung-mobile }
   samsung/pa3q: { updates_until: 2032-02-03, security_until: 2032-02-03, source: https://endoflife.date/samsung-mobile }
   samsung/psq: { updates_until: 2032-05-29, security_until: 2032-05-29, source: https://endoflife.date/samsung-mobile }
   samsung/q2q: { updates_until: 2025-08-27, security_until: 2026-09-08, source: https://endoflife.date/samsung-mobile }
+  samsung/q4q: { updates_until: 2026-08-25, security_until: 2027-08-25, source: https://endoflife.date/samsung-mobile }
   samsung/q5q: { updates_until: 2027-08-11, security_until: 2028-08-11, source: https://endoflife.date/samsung-mobile }
   samsung/q6q: { updates_until: 2031-07-24, security_until: 2031-07-24, source: https://endoflife.date/samsung-mobile }
   samsung/q7q: { updates_until: 2032-07-25, security_until: 2032-07-25, source: https://endoflife.date/samsung-mobile }
   samsung/q8q: { updates_until: 2033-08-07, security_until: 2033-08-07, source: https://endoflife.date/samsung-mobile }
+  samsung/r0q: { updates_until: 2026-02-25, security_until: 2027-02-25, source: https://endoflife.date/samsung-mobile }
   samsung/r0s: { updates_until: 2026-02-25, security_until: 2027-02-25, source: https://endoflife.date/samsung-mobile }
+  samsung/r11q: { security_until: 2028-10-05, source: https://endoflife.date/samsung-mobile }
+  samsung/r11s: { security_until: 2028-10-05, source: https://endoflife.date/samsung-mobile }
   samsung/r12s: { updates_until: 2031-09-26, security_until: 2031-09-26, source: https://endoflife.date/samsung-mobile }
   samsung/r13s: { updates_until: 2032-09-04, security_until: 2032-09-04, source: https://endoflife.date/samsung-mobile }
   samsung/r14s: { updates_until: 2033-09-04, security_until: 2033-09-04, source: https://endoflife.date/samsung-mobile }
   samsung/r8q: { updates_until: 2025-03-31, security_until: 2025-11-04, source: https://endoflife.date/samsung-mobile }
   samsung/r8s: { updates_until: 2025-03-31, security_until: 2025-11-04, source: https://endoflife.date/samsung-mobile }
+  samsung/r9q: { updates_until: 2026-01-07, security_until: 2027-01-07, source: https://endoflife.date/samsung-mobile }
+  samsung/r9s: { updates_until: 2026-01-07, security_until: 2027-01-07, source: https://endoflife.date/samsung-mobile }
   samsung/s5neolte: { updates_until: ended, security_until: 2018-04-01, source: https://endoflife.date/samsung-mobile }
   samsung/star2lte: { updates_until: ended, security_until: 2022-04-05, source: https://endoflife.date/samsung-mobile }
   samsung/starlte: { updates_until: ended, security_until: 2022-04-05, source: https://endoflife.date/samsung-mobile }
+  samsung/t2q: { updates_until: 2025-10-06, security_until: 2026-02-21, source: https://endoflife.date/samsung-mobile }
+  samsung/t2s: { updates_until: 2025-10-06, security_until: 2026-02-21, source: https://endoflife.date/samsung-mobile }
   samsung/v1awifi: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-mobile }
+  samsung/x1q: { updates_until: ended, security_until: 2025-03-05, source: https://endoflife.date/samsung-mobile }
   samsung/x1s: { updates_until: ended, security_until: 2025-03-05, source: https://endoflife.date/samsung-mobile }
+  samsung/y2q: { updates_until: ended, security_until: 2025-03-05, source: https://endoflife.date/samsung-mobile }
   samsung/y2s: { updates_until: ended, security_until: 2025-03-05, source: https://endoflife.date/samsung-mobile }
+  samsung/z3q: { updates_until: ended, security_until: 2025-03-05, source: https://endoflife.date/samsung-mobile }
   samsung/z3s: { updates_until: ended, security_until: 2025-03-05, source: https://endoflife.date/samsung-mobile }
   samsung/zerofltexx: { updates_until: ended, security_until: 2018-06-01, source: https://endoflife.date/samsung-mobile }
   samsung/zeroltexx: { updates_until: ended, security_until: 2018-06-01, source: https://endoflife.date/samsung-mobile }

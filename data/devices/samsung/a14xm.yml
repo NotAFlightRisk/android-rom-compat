@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A14 5G (Dimensity)
+codenames: [a14xm]
+aliases: [SM-A146P, SM-A146P/DS, SM-A146U, SM-A146U1, SM-A146U1/DS, SM-A146W, SM-S146VL]
+released: 2023
+soc: MediaTek Dimensity 700
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

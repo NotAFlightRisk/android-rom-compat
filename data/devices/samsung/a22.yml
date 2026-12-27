@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A22
+codenames: [a22]
+aliases: [SM-A225F, SM-A225F/DS, SM-A225M, SM-A225M/DS]
+released: 2021
+soc: MediaTek Helio G80
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

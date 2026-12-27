@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A04s
+codenames: [a04s]
+aliases: [SM-A047F, SM-A047F/DS, SM-A047M]
+released: 2022
+soc: Samsung Exynos 850
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

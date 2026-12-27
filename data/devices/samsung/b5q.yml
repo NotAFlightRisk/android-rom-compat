@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Z Flip5
+codenames: [b5q]
+aliases: [SM-F731B, SM-F731B/DS, SM-F731N, SM-F7310, SM-F731Q, SM-F731U, SM-F731U1, SM-F731W, SC-54D, SCG23]
+released: 2023
+soc: Qualcomm SM8550 Snapdragon 8 Gen2
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

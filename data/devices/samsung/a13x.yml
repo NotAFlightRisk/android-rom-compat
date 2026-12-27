@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A13 5G
+codenames: [a13x]
+aliases: [SM-A136B, SM-M136B, SM-A136M, SM-A136S, SM-A136U, SM-A136U1, SM-A136W, SM-S136DL, Galaxy M13 5G]
+released: 2021
+soc: MediaTek Dimensity 700
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

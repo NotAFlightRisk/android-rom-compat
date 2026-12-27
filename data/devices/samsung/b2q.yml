@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Z Flip3 5G
+codenames: [b2q]
+aliases: [SM-F711B, SM-F711N, SM-F7110, SM-F711U, SM-F711U1, SM-F711W, SC-54B, SCG12]
+released: 2021
+soc: Qualcomm SM8350 Snapdragon 888
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown
