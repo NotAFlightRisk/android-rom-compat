@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S24+ (Exynos)
+codenames: [e2s]
+aliases: [Galaxy S24 Plus (Exynos), SM-S926B, SM-S926B/DS, SM-S926N]
+released: 2024
+soc: Samsung Exynos 2400
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

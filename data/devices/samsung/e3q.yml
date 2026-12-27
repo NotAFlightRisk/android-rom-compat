@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S24 Ultra
+codenames: [e3q]
+aliases: [SM-S928B, SM-S928B/DS, SM-S928N, SM-S9280, SM-S928Q, SM-S928U, SM-S928U1, SM-S928W, SC-52E, SCG26]
+released: 2024
+soc: Qualcomm SM8650 Snapdragon 8 Gen 3
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

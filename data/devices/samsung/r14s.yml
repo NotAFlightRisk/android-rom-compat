@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S26 FE
+codenames: [r14s]
+aliases: [SM-S741B, SM-S741N, SM-S741U, SM-S741U1, SM-S741W]
+released: 2026
+soc: Samsung Exynos 2500
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 9, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

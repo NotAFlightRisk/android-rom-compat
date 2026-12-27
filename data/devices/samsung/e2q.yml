@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S24+ (Snapdragon)
+codenames: [e2q]
+aliases: [Galaxy S24 Plus (Snapdragon), SM-S9260, SM-S926U, SM-S926U1, SM-S926W]
+released: 2024
+soc: Qualcomm SM8650 Snapdragon 8 Gen 3
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

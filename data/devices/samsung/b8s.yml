@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Z Flip8 (Exynos)
+codenames: [b8s]
+aliases: [SM-F776B, SM-F776N]
+released: 2026
+soc: Samsung Exynos 2600
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 9, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

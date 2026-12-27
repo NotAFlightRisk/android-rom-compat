@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Z Flip6
+codenames: [b6q]
+aliases: [SM-F741B, SM-F741N, SM-F7410, SM-F741Q, SM-F741U, SM-F741U1, SM-F741W, SM-W7025, SC-54E, SCG29]
+released: 2024
+soc: Qualcomm SM8650 Snapdragon 8 Gen 3
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

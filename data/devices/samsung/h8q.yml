@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Z Fold8
+codenames: [h8q]
+aliases: [SM-F971B, SM-F971N, SM-F9710, SM-F971C, SM-F971Q, SM-F971U, SM-F971U1, SM-F971W, SM-F971Z, SC-57G, SCG41]
+released: 2026
+soc: Qualcomm SM8850 Snapdragon 8 Elite Gen 5
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 9, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

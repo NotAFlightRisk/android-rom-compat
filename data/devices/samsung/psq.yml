@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S25 Edge
+codenames: [psq]
+aliases: [SM-S937B, SM-S937B/DS, SM-S937N, SM-S9370, SM-S937U, SM-S937U1, SM-S937W]
+released: 2025
+soc: Qualcomm SM8750 Snapdragon 8 Elite
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S26+ (Exynos)
+codenames: [m2s]
+aliases: [Galaxy S26 Plus (Exynos), SM-S947B, SM-S947N]
+released: 2026
+soc: Samsung Exynos 2600
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 8.5, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

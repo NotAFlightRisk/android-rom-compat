@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S26+ (Snapdragon)
+codenames: [m2q]
+aliases: [Galaxy S26 Plus (Snapdragon), SM-S9470, SM-S947C, SM-S947Q, SM-S947U, SM-S947U1, SM-S947W, SM-S947Z, SC-52G, SCG38]
+released: 2026
+soc: Qualcomm SM8850 Snapdragon 8 Elite Gen 5
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 8.5, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129
