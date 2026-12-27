@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Note 14 Pro
+codenames: [obsidian]
+aliases: [Redmi Note 14 Pro 4G, 24116RACCG]
+released: 2025
+soc: MediaTek Helio G100 Ultra
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

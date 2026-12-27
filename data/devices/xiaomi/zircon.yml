@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Note 13 Pro+ 5G
+codenames: [zircon]
+aliases: [Redmi Note 13 Pro+, Redmi Note 13 Pro Plus, 23090RA98G, 23090RA98I, 23090RA98C, 24040RA98R]
+released: 2023
+soc: MediaTek Dimensity 7200 Ultra
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

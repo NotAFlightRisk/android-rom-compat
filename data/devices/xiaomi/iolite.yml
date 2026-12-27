@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Note 17 Pro 5G
+codenames: [iolite]
+aliases: [Redmi Note 17 Pro, POCO X8, 2607DPC18G, 2607DPC18I, 2607DRA18G, 2607DRA18I, 2607DRA18C, 2607DRA18T]
+released: 2026
+soc: Qualcomm SM6435-AA Snapdragon 6s Gen 4
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

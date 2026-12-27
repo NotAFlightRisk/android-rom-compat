@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: 14T Pro
+codenames: [rothko]
+aliases: [Redmi K70 Ultra, 2407FPN8EG, 2407FPN8ER, 2407FRK8EC, A402XM]
+released: 2024
+soc: MediaTek Dimensity 9300+
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

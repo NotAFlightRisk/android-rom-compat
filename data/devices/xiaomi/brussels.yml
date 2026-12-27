@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Note 17 Pro Max 5G
+codenames: [brussels]
+aliases: [Redmi Note 17 Pro Max, POCO X8 Power, 2609FPC74I, 2609FRA74G, 2609FRA74I]
+released: 2026
+soc: Qualcomm SM6850 Snapdragon 6 Gen 5
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

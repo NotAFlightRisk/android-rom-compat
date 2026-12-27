@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi 17
+codenames: [leedsa]
+aliases: [POCO C95 Pro, 2606FPC72L, 2606FPC72Y, 2606FRN72L, 2606FRN72Y]
+released: 2026
+soc: MediaTek Helio G91 Ultra
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

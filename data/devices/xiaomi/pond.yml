@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi 14C
+codenames: [pond]
+aliases: [Redmi A3 Pro, 2409BRN2CA, 2409BRN2CG, 2409BRN2CL]
+released: 2024
+soc: MediaTek Helio G81 Ultra
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

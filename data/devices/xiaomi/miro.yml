@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: POCO F7 Ultra
+codenames: [miro]
+aliases: [REDMI K80 Pro, 24122RKC7G, 24122RKC7C]
+released: 2025
+soc: Qualcomm SM8750 Snapdragon 8 Elite
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

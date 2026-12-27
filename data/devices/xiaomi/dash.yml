@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: POCO X8 Pro Max
+codenames: [dash]
+aliases: [REDMI Turbo 5 Max, 2602BPC18G, 2602BPC18I, 2602BRT18C]
+released: 2026
+soc: MediaTek Dimensity 9500s
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

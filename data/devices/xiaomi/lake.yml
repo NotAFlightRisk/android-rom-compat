@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi 14C NFC
+codenames: [lake]
+aliases: [POCO C75, 2409BRN2CY, 2410FPCC5G]
+released: 2024
+soc: MediaTek Helio G81 Ultra
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
