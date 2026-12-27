@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: edge 50 fusion
+codenames: [cusco]
+aliases: [XT2429-1]
+released: 2024
+soc: Qualcomm SM7435-AB Snapdragon 7s Gen 2 / Qualcomm SM6450 Snapdragon 6 Gen 1
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

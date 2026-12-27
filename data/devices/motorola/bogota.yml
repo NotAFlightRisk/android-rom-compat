@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g56 5G
+codenames: [bogota]
+aliases: [moto g66j 5G, moto g66y 5G]
+released: 2025
+soc: MediaTek Dimensity 7060
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

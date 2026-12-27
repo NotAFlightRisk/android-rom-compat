@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: razr 70
+codenames: [volcano]
+aliases: [razr 2026]
+released: 2026
+soc: MediaTek Dimensity 7450X
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g06
+codenames: [lagos]
+aliases: [moto g06 power, XT2535-1, XT2535-2, XT2535-3, XT2535-13, XT2535-14]
+released: 2025
+soc: MediaTek Helio G81 Extreme
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

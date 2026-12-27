@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g14
+codenames: [cancun]
+released: 2023
+soc: Unisoc T616
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

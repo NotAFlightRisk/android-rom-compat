@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g55 5G
+codenames: [taipei]
+aliases: [XT2435-2]
+released: 2024
+soc: MediaTek Dimensity 7025
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: razr 50
+codenames: [aito]
+aliases: [razr 50s, razr 60, razr 60s, razr 2024, razr 2025, XT2453-2, XT2553-1]
+released: 2024
+soc: MediaTek Dimensity 7300X / MediaTek Dimensity 7400X
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

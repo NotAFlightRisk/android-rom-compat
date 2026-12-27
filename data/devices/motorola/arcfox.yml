@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: razr 50 ultra
+codenames: [arcfox]
+aliases: [razr plus 2024, razr plus 2025, XT2451-3, XT2451-4]
+released: 2024
+soc: Qualcomm SM8635 Snapdragon 8s Gen 3
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: edge 60 pro
+codenames: [cybert]
+aliases: [edge 60s pro, XT2507-1]
+released: 2025
+soc: MediaTek Dimensity 8350 Extreme
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

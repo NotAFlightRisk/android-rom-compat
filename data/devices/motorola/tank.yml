@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: edge 50
+codenames: [tank]
+aliases: [XT2407-1]
+released: 2024
+soc: Qualcomm SM7450-AB Snapdragon 7 Gen 1
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

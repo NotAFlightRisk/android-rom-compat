@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g96 5G
+codenames: [cuscoi]
+aliases: [edge 50 fusion]
+released: 2025
+soc: Qualcomm SM7435-AB Snapdragon 7s Gen 2
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown
