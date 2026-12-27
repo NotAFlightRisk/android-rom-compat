@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g75 5G
+codenames: [sorap]
+aliases: [XT2437-2, XT2437-3]
+released: 2024
+soc: Qualcomm SM6475-AB Snapdragon 6 Gen 3
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

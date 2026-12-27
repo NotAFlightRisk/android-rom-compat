@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: edge 50 neo
+codenames: [vienna]
+aliases: [edge 60 neo, ThinkPhone 25, XT2409-1]
+released: 2024
+soc: MediaTek Dimensity 7300 / MediaTek Dimensity 7400
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

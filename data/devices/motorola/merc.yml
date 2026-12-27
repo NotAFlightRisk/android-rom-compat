@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: edge 70 pro
+codenames: [merc]
+aliases: [edge 70 pro+, edge 70 pro plus]
+released: 2026
+soc: MediaTek Dimensity 8500 Extreme
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

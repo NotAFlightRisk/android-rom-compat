@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g85 5G
+codenames: [malmo]
+aliases: [XT2427-3, XT2427-4]
+released: 2024
+soc: Qualcomm SM6375-AC Snapdragon 6s Gen 3
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

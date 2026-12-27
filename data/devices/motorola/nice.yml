@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g86 5G
+codenames: [nice]
+aliases: [moto g86 power 5G]
+released: 2025
+soc: MediaTek Dimensity 7300
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

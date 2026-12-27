@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g24
+codenames: [fogorow]
+aliases: [moto g24 power, XT2423-1, XT2423-3]
+released: 2024
+soc: MediaTek Helio G85
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

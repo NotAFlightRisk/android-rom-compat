@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g04
+codenames: [lion]
+aliases: [moto g04s, XT2421-2, XT2421-3]
+released: 2024
+soc: Unisoc T606
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g67
+codenames: [naples]
+aliases: [moto g77, moto g87, moto g max]
+released: 2026
+soc: MediaTek Dimensity 6300 / MediaTek Dimensity 6400
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown
