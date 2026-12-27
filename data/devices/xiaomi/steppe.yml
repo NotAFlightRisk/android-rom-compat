@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi 17 5G
+codenames: [steppe]
+aliases: [POCO M8x 5G, 26062PC92I, 26062RN92G, 26062RN92I]
+released: 2026
+soc: Qualcomm Snapdragon 4 Gen 5
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

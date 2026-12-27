@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: 13T
+codenames: [aristotle]
+aliases: [2306EPN60G, XIG04]
+released: 2023
+soc: MediaTek Dimensity 8200 Ultra
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

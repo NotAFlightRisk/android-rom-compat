@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi A5
+codenames: [serenity]
+aliases: [Redmi A7, POCO C71, POCO C81x, 25028PC03G, 25028PC03I, 25028RN03I, 26020PCB4I, 26020RNB4I, 25028RN03A, 25028RN03L, 25028RN03Y, 26020RNB4A, 26020RNB4L]
+released: 2025
+soc: Unisoc T7250
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

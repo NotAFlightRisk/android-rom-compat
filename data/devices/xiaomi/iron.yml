@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Note 13 5G
+codenames: [iron]
+aliases: [2312DRAABG]
+released: 2024
+soc: MediaTek Dimensity 6080
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

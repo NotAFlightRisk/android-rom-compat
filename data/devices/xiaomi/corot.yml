@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: 13T Pro
+codenames: [corot]
+aliases: [Redmi K60 Ultra, 23078PND5G, 23078RKD5C, 23088PND5R, A301XM]
+released: 2023
+soc: MediaTek Dimensity 9200+
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

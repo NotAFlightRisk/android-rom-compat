@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: 15T
+codenames: [goya]
+aliases: [25069PTEBG]
+released: 2025
+soc: MediaTek Dimensity 8400 Ultra
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

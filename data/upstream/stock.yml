@@ -360,14 +360,18 @@ devices:
   sony/pdx256: { android: 15 - 16, security_until: 2031-04-01, source: https://endoflife.date/sony-xperia }
   sony/pdx257: { android: 15 - 16, security_until: 2031-08-01, source: https://endoflife.date/sony-xperia }
   xiaomi/amber: { security_until: 2025-09-23, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/amethyst: { security_until: 2029-01-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/annibale: { security_until: 2031-11-26, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/apollon: { security_until: 2023-09-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/arctic: { security_until: 2032-04-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/aristotle: { security_until: 2028-10-04, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/athens: { security_until: 2032-09-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/aurora: { security_until: 2029-03-15, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/begonia: { security_until: 2022-09-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/beryl: { security_until: 2029-01-09, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/blossom: { security_until: 2023-07-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/blue: { security_until: 2027-02-21, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/brussels: { security_until: 2032-09-17, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/camellia: { security_until: 2024-06-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/cepheus: { security_until: 2022-02-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/chagall: { security_until: 2032-05-28, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
@@ -375,12 +379,14 @@ devices:
   xiaomi/chime: { security_until: 2024-03-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/chiron: { security_until: 2020-10-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/cmi: { security_until: 2023-02-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/corot: { security_until: 2028-10-04, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/courbet: { security_until: 2024-03-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/creek: { security_until: 2029-09-22, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/cupid: { security_until: 2026-03-17, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/dada: { security_until: 2031-03-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/daisy: { security_until: 2021-09-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/darwin: { security_until: 2032-10-25, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/dash: { security_until: 2032-03-17, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/davinci: { security_until: 2022-05-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/degas: { security_until: 2029-09-26, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/dew: { security_until: 2031-08-28, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
@@ -401,18 +407,23 @@ devices:
   xiaomi/gauguin: { security_until: 2023-09-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/gemstone: { security_until: 2026-03-23, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/ginkgo: { security_until: 2022-12-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/goya: { security_until: 2031-09-24, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/grus: { security_until: 2022-02-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/haydn: { security_until: 2025-02-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/houji: { security_until: 2029-02-25, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/iolite: { security_until: 2032-08-27, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/iron: { security_until: 2028-01-15, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/ishtar: { security_until: 2028-06-12, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/jasmine_sprout: { security_until: 2021-07-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/klee: { security_until: 2032-03-17, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/klimt: { security_until: 2031-09-24, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/kunzite: { security_until: 2032-01-15, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/lake: { security_until: 2028-09-26, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/lancelot: { security_until: 2023-06-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/lapis: { security_until: 2032-01-15, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/laurel_sprout: { security_until: 2022-08-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/lavender: { security_until: 2022-03-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/leedsa: { security_until: 2032-08-07, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/lime: { security_until: 2024-03-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/lisa: { security_until: 2025-09-23, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/malachite: { security_until: 2029-01-30, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
@@ -423,6 +434,7 @@ devices:
   xiaomi/mi8937: { security_until: 2020-08-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/miatoll: { security_until: 2023-03-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/mido: { security_until: 2020-02-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/miro: { security_until: 2031-03-27, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/mist: { security_until: 2032-08-27, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/mojito: { security_until: 2024-03-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/mondrian: { security_until: 2026-05-09, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
@@ -432,6 +444,7 @@ devices:
   xiaomi/myron: { security_until: 2031-11-26, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/nezha: { security_until: 2032-02-28, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/nuwa: { security_until: 2028-03-08, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/obsidian: { security_until: 2029-01-15, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/olive: { security_until: 2022-10-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/onyx: { security_until: 2031-06-24, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/oxygen: { security_until: 2020-07-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
@@ -443,6 +456,7 @@ devices:
   xiaomi/platina: { security_until: 2021-09-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/plato: { security_until: 2026-10-13, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/polaris: { security_until: 2021-03-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/pond: { security_until: 2028-09-26, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/psyche: { security_until: 2025-03-17, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/pudding: { security_until: 2032-02-28, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/pyxis: { security_until: 2021-07-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
@@ -451,15 +465,18 @@ devices:
   xiaomi/rodin: { security_until: 2029-01-07, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/rosemary: { security_until: 2024-05-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/rosy: { security_until: 2020-12-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/rothko: { security_until: 2029-09-26, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/rubyx: { security_until: 2027-03-23, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/sagit: { security_until: 2020-04-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/sapphire: { security_until: 2028-01-15, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/selene: { security_until: 2024-11-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/serenity: { security_until: 2029-04-30, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/sky: { security_until: 2027-09-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/songyuan: { security_until: 2032-09-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/spes: { security_until: 2025-01-28, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/spinel: { security_until: 2032-01-15, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/spring: { security_until: 2029-08-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/steppe: { security_until: 2032-08-06, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/sweet: { security_until: 2024-03-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/sweet2: { security_until: 2026-04-20, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/tanzanite: { security_until: 2031-03-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
@@ -478,6 +495,7 @@ devices:
   xiaomi/vili: { security_until: 2025-09-23, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/vince: { security_until: 2020-12-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/violet: { security_until: 2022-03-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/warhol: { security_until: 2032-05-28, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/whyred: { security_until: 2021-06-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/xaga: { security_until: 2025-06-27, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/xuanyuan: { security_until: 2031-03-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
@@ -485,4 +503,6 @@ devices:
   xiaomi/ysl: { security_until: 2021-05-01, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/zephyr: { security_until: 2032-08-31, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/zeus: { security_until: 2026-03-17, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/zircon: { security_until: 2028-01-15, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
+  xiaomi/ziyi: { security_until: 2027-03-02, source: https://trust.mi.com/misrc/updates/detail?tab=phone }
   xiaomi/zorn: { security_until: 2031-03-27, source: https://trust.mi.com/misrc/updates/detail?tab=phone }

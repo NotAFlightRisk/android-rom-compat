@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: POCO F9 Pro
+codenames: [athens]
+aliases: [REDMI K100 Pro, 2607APCA5G, M511CD]
+released: 2026
+soc: Qualcomm SM8850-1-AB Snapdragon 8 Elite Gen 5 V
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown
