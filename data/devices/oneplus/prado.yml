@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Nord CE6
+codenames: [prado]
+aliases: [Turbo 6V, Turbo 6Vs, CPH2805, CPH2807, PLY110]
+released: 2026
+soc: Qualcomm SM7635-AC Snapdragon 7s Gen 4
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: conditional
+  notes: If yours was sold in China, you first need a verified account and one of a limited number of monthly slots in OnePlus's Deep Testing app.
+  source: https://bbs.oneplus.com/thread/2175833961601695750

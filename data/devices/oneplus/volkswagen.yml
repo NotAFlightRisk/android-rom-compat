@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Nord 6
+codenames: [volkswagen]
+aliases: [Turbo 6, CPH2793, CPH2795, PLU110]
+released: 2026
+soc: Qualcomm SM8735 Snapdragon 8s Gen 4
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: conditional
+  notes: If yours was sold in China, you first need a verified account and one of a limited number of monthly slots in OnePlus's Deep Testing app.
+  source: https://bbs.oneplus.com/thread/2175833961601695750

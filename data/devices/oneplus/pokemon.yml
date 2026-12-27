@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: "16"
+codenames: [pokemon]
+aliases: [PYB110]
+released: 2026
+soc: Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: conditional
+  notes: Sold only in China, where you apply through OnePlus's Deep Testing app with a verified account and wait up to seven working days for one of a limited number of monthly slots.
+  source: https://bbs.oneplus.com/thread/2175833961601695750
