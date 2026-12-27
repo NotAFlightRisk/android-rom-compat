@@ -36,7 +36,7 @@
   bootloader:
     unlock: conditional
     notes: Pixel and Nexus devices unlock with fastboot, unless a carrier has SIM locked them.
-    source: https://source.android.com/docs/setup/build/running
+    source: https://source.android.com/docs/setup/test/running
 - key: htc
   name: HTC
   bootloader:
@@ -83,7 +83,7 @@
   name: OnePlus
   bootloader:
     unlock: conditional
-    notes: OnePlus supports unlocking for custom ROMs, but T-Mobile editions need a SIM unlock and a token from OnePlus first, which takes a week or two.
+    notes: OnePlus supports unlocking for custom ROMs, but T-Mobile editions also need a token from OnePlus, and the page where you asked for one has been taken down.
     source: https://www.oneplus.com/us/unlock_token
 - key: oppo
   name: OPPO
