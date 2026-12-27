@@ -1,18 +1,14 @@
+import { androidOfBuild, dateOf, freshest, isFresh, newestFirst } from '../builds.js';
 import { fetchJson, fetchMetadata, mapLimit, patchOf } from '../fetch.js';
+import { namesOf, typeOfName } from '../names.js';
 import { brandKey, brandsOf, known, rowsFor, upsertDevice } from '../store.js';
-import { freshest } from './crdroid.js';
-import { dateOf, namesOf, typeOfName } from './evolutionx.js';
 
 const REPO = 'Lunaris-AOSP/OTA';
 const API = `https://api.github.com/repos/${REPO}`;
-const DAY = 24 * 60 * 60 * 1000;
 
 /** Release branches, newest first, as in 16.10 over 16.2 over 16 */
 export const releaseBranches = (branches) =>
-  branches
-    .map(({ name }) => name)
-    .filter((name) => /^\d+(\.\d+)?$/.test(name))
-    .sort((a, b) => b.localeCompare(a, 'en', { numeric: true }));
+  newestFirst(branches.map(({ name }) => name)).filter((name) => /^\d+(\.\d+)?$/.test(name));
 
 /** Codename and path of every feed on a branch, vanilla builds included */
 export const feedsOf = (tree) =>
@@ -20,12 +16,6 @@ export const feedsOf = (tree) =>
     const codename = path.match(/^builds\/(?:vanilla\/)?([^/]+)\.json$/)?.[1];
     return codename ? [{ codename, path }] : [];
   });
-
-/** Android from the feed's SDK level, else the branch it sits on */
-export const androidOf = (build, branch) => {
-  const sdk = Number(build.os_sdk_level);
-  return sdk >= 34 ? sdk - 20 : parseInt(branch) || undefined;
-};
 
 /** The maker the feed names, or for "OnePlus/Realme" whichever one already has the phone */
 export function brandOf(oem = '', codename) {
@@ -40,12 +30,11 @@ export function brandOf(oem = '', codename) {
 export function parse(json, { branch, path }, codename, now = Date.now()) {
   const build = json.response?.[0];
   if (!build?.timestamp) return;
-  const built = build.timestamp * 1000;
-  const android = androidOf(build, branch);
+  const android = androidOfBuild(build, branch);
   const patch = build.os_patch_level?.match(/^\d{4}-\d\d-\d\d$/)?.[0];
   const maintainer = build.maintainer?.trim();
   const row = {
-    status: maintainer && now - built < 180 * DAY ? 'active' : 'discontinued',
+    status: maintainer && isFresh(build.timestamp, now) ? 'active' : 'discontinued',
     ...(android && { android }),
     ...(maintainer && { maintainer }),
     latest: {

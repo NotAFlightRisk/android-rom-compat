@@ -1,13 +1,12 @@
+import { dateOf, freshest, isFresh } from '../builds.js';
 import { androidOf, fetchJson, fetchMetadata, mapLimit, patchOf } from '../fetch.js';
+import { namesOf, typeOfName } from '../names.js';
 import { brandKey, known, upsertDevice } from '../store.js';
-import { freshest } from './crdroid.js';
-import { dateOf, namesOf, typeOfName } from './evolutionx.js';
 
 // The list the site's devices and downloads pages read
 const INDEX =
   'https://raw.githubusercontent.com/RisingOS-Revived-devices/RisingOS_Web/refs/heads/main/devices.json';
 const SITE = 'https://risingos-revived-devices.github.io';
-const DAY = 24 * 60 * 60 * 1000;
 
 /** A codename's variants (GAPPS, CORE, VANILLA, MICROG), newest build first */
 export function byCodename(index) {
@@ -27,7 +26,7 @@ export function parse([build], now = Date.now()) {
   if (!build?.oem || !build.device || !(build.timestamp > 0)) return;
   const { name, aliases } = namesOf(build.device, build.oem);
   const type = typeOfName(build.device);
-  const fresh = now - build.timestamp * 1000 < 180 * DAY;
+  const fresh = isFresh(build.timestamp, now);
   const row = {
     status: build.status === 'active' && build.maintainer && fresh ? 'active' : 'discontinued',
     ...(build.maintainer && { maintainer: build.maintainer }),

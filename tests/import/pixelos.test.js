@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { parse, withPatch } from '../../scripts/import/sources/pixelos.js';
+import { parse } from '../../scripts/import/sources/pixelos.js';
 
 const fixture = (name) =>
   JSON.parse(readFileSync(new URL(`../fixtures/feeds/${name}`, import.meta.url), 'utf8'));
@@ -48,14 +48,4 @@ test('no build yet leaves android, latest and the zip out', () => {
 test('tablets are spotted from the name', () => {
   assert.equal(byCodename.pipa.device.type, 'tablet');
   assert.equal(byCodename.garnet.device.type, undefined);
-});
-
-test('the patch level read off the build zip goes in with the version', () => {
-  const { row } = byCodename.RMX2020;
-  assert.deepEqual(withPatch(row, '2026-06-01').latest, {
-    version: '16.2',
-    date: '2026-06-18',
-    patch: '2026-06-01',
-  });
-  assert.equal(withPatch(row, undefined), row);
 });

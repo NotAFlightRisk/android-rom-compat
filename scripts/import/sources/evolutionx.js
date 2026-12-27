@@ -1,7 +1,8 @@
+import { dateOf } from '../builds.js';
 import { fetchJson, fetchText, mapLimit } from '../fetch.js';
-import { brandKey, rowsFor, upsertDevice, withoutBrand } from '../store.js';
+import { namesOf, typeOfName } from '../names.js';
+import { brandKey, rowsFor, upsertDevice } from '../store.js';
 import { withoutGoogle } from '../vanilla.js';
-import { isoDate } from '../../../src/lib/dates.js';
 
 const API = 'https://api.github.com/repos/Evolution-X/OTA';
 const OTA = 'https://raw.githubusercontent.com/Evolution-X/OTA';
@@ -23,19 +24,6 @@ export function newestBranches(listings) {
   }
   return [...newest.values()];
 }
-
-/** Splits "Redmi Note 12 5G/Poco X5 5G" into a name and aliases, minus bare suffixes like "8T" */
-export function namesOf(model, brand) {
-  const [name, ...aliases] = model
-    .split(/\s*(?:[/,]|&+)\s*(?![^(]*\))/)
-    .map((part) => withoutBrand(part, brand))
-    .filter(Boolean);
-  return { name, aliases: aliases.filter((alias) => /^[a-z][^/]*\d[^/]*$/i.test(alias)) };
-}
-
-export const typeOfName = (name) => (/\b(pad|tab|tablet)\b/i.test(name) ? 'tablet' : undefined);
-
-export const dateOf = (seconds) => isoDate(seconds * 1000);
 
 const months = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 

@@ -1,13 +1,11 @@
+import { dateOf, freshest, isFresh } from '../builds.js';
 import { fetchJson, fetchPatchLevel, mapLimit } from '../fetch.js';
+import { namesOf, typeOfName, vendorOf } from '../names.js';
 import { brandKey, brandsOf, known, upsertDevice } from '../store.js';
-import { freshest } from './crdroid.js';
-import { dateOf, namesOf, typeOfName } from './evolutionx.js';
-import { vendorOf } from './infinityx.js';
 
 // The list derpfest.org builds from its OTA repos, names and maintainers included
 const INDEX =
   'https://raw.githubusercontent.com/DerpFest-AOSP/DerpSite/master/public/devices-index.json';
-const DAY = 24 * 60 * 60 * 1000;
 
 /** Android version from "v16.2" or "13", or else the zip's name */
 export const androidOf = ({ version = '', filename = '' }) =>
@@ -30,10 +28,9 @@ export function parse(entry, repos, now = Date.now()) {
   const { codename, displayName = '', maintainer, latest } = entry;
   const source = feedOf(entry, repos);
   if (!latest?.datetime || !/\.zip$/i.test(latest.filename ?? '') || !source) return;
-  const built = latest.datetime * 1000;
   const android = androidOf(latest);
   const row = {
-    status: now - built < 180 * DAY ? 'active' : 'discontinued',
+    status: isFresh(latest.datetime, now) ? 'active' : 'discontinued',
     channel: /-beta\b/i.test(latest.filename) ? 'beta' : 'stable',
     ...(android && { android }),
     ...(maintainer && maintainer !== 'Unknown' && { maintainer }),

@@ -1,7 +1,8 @@
+import { dateOf } from '../builds.js';
 import { fetchJson, mapLimit } from '../fetch.js';
+import { namesOf, typeOfName } from '../names.js';
 import { brandKey, known, upsertDevice } from '../store.js';
 import { withoutGoogle } from '../vanilla.js';
-import { dateOf, namesOf, typeOfName } from './evolutionx.js';
 
 const REPO = 'https://raw.githubusercontent.com/AxionAOSP/official_devices/HEAD';
 const PAGES = 'https://github.com/AxionAOSP/official_devices/blob/main';

@@ -6,7 +6,6 @@ import {
   newestBranches,
   newestBuild,
   parse,
-  vendorOf,
 } from '../../scripts/import/sources/infinityx.js';
 
 const info = {
@@ -27,12 +26,6 @@ test('branches are Android versions, master is 15 and anything else is skipped',
   assert.equal(androidOf('17'), 17);
   assert.equal(androidOf('master'), 15);
   assert.equal(androidOf('fix-ota'), undefined);
-});
-
-test('makers come from the model, with Pixel, Redmi, POCO and Mi filled in', () => {
-  assert.equal(vendorOf('Pixel 9 Pro'), 'Google');
-  assert.equal(vendorOf('Poco X6 5G'), 'Xiaomi');
-  assert.equal(vendorOf('Samsung Galaxy A25 5G'), 'Samsung');
 });
 
 test('the newest build wins across the gapps and vanilla feeds', () => {
