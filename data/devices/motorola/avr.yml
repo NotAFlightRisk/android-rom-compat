@@ -3,6 +3,6 @@ name: edge 70 max
 codenames: [avr]
 released: 2026
 soc: Qualcomm SM8845 Snapdragon 8 Gen 5
-hardware: [5g, cellular, fingerprint, nfc]
+hardware: [5g, cellular, esim, fingerprint, nfc]
 bootloader:
   unlock: unknown
