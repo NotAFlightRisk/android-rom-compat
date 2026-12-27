@@ -1,11 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import {
-  newestFeeds,
-  newestFirst,
-  officialOf,
-  parse,
-} from '../../scripts/import/sources/voltageos.js';
+import { newestFeeds, officialOf, parse } from '../../scripts/import/sources/voltageos.js';
 
 const build = {
   maintainer: 'GuidixX',
@@ -19,21 +14,6 @@ const build = {
 const json = { response: [build] };
 const now = Date.parse('2026-11-29');
 const live = { codename: 'peridot', branch: '17', listed: true };
-
-test('branches sort newest first, with point releases above their own Android', () => {
-  const branches = ['12', '12l', '13', '15', '15-qpr1', '15-qpr2', '16', '16.2', '17', 'main'];
-  assert.deepEqual(newestFirst(branches), [
-    '17',
-    '16.2',
-    '16',
-    '15-qpr2',
-    '15-qpr1',
-    '15',
-    '13',
-    '12l',
-    '12',
-  ]);
-});
 
 test('the official list keeps each codename, minus blanks and comments', () => {
   const text = 'Tetris:187F57A9\n# raphael:1A9A912C\n\nsweet:0B14389A\n';

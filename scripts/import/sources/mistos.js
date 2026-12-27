@@ -1,15 +1,13 @@
+import { dateOf, freshest, isFresh, newestFirst } from '../builds.js';
 import { androidOf, fetchJson, fetchMetadata, mapLimit, patchOf } from '../fetch.js';
+import { namesOf, typeOfName } from '../names.js';
 import { brandKey, brandsOf, known, rowsFor, upsertDevice } from '../store.js';
 import { withoutGoogle } from '../vanilla.js';
-import { freshest } from './crdroid.js';
-import { dateOf, namesOf, typeOfName } from './evolutionx.js';
-import { newestFirst } from './voltageos.js';
 
 const OTA = 'MistOS-Devices/official_devices';
 const API = `https://api.github.com/repos/${OTA}`;
 const RAW = `https://raw.githubusercontent.com/${OTA}`;
 const SITE = 'https://projectmistos.in/devices';
-const DAY = 24 * 60 * 60 * 1000;
 
 /** Each codename's feeds, one per build type folder */
 export function feedsOf(paths) {
@@ -36,7 +34,7 @@ export function parse({ build, path }, { codename, branch, entry, vanilla }, now
   const model = build.device || entry?.deviceName || '';
   const { name } = namesOf(model, brand ?? '');
   const maintainer = entry?.maintainer || build.maintainer;
-  const fresh = now - build.timestamp * 1000 < 180 * DAY;
+  const fresh = isFresh(build.timestamp, now);
   const [, android] = build.filename?.match(/-(\d+)\.\d+-(?:GAPPS|MINI|PICO|VANILLA)-/) ?? [];
   const row = {
     status: entry?.enabled && maintainer && fresh ? 'active' : 'discontinued',

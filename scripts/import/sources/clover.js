@@ -1,14 +1,12 @@
+import { androidOfBuild, dateOf, isFresh, newestFirst } from '../builds.js';
 import { androidOf, fetchJson, fetchMetadata, mapLimit, patchOf } from '../fetch.js';
+import { namesOf, typeOfName } from '../names.js';
 import { brandKey, brandsOf, known, rowsFor, upsertDevice } from '../store.js';
-import { dateOf, namesOf, typeOfName } from './evolutionx.js';
-import { androidOf as androidFrom } from './lunaris.js';
-import { newestFirst } from './voltageos.js';
 
 const OTA = 'The-Clover-Project/official_updates';
 const API = `https://api.github.com/repos/${OTA}`;
 const RAW = `https://raw.githubusercontent.com/${OTA}`;
 const SITE = 'https://thecloverproject.com/download';
-const DAY = 24 * 60 * 60 * 1000;
 
 /** Each codename's GMS and vanilla feeds, off the newest branch that has any */
 export function newestFeeds(branches, trees) {
@@ -35,10 +33,10 @@ export function makerOf(brand = '', codename) {
 
 /** A row from a phone's newest build and its entry in the site's list */
 export function parse(build, { codename, branch, entry }, now = Date.now()) {
-  const android = androidFrom(build, branch);
+  const android = androidOfBuild(build, branch);
   const listed = entry?.maintainer?.name ?? build.maintainer;
   const maintainer = listed === 'Unmaintained' ? undefined : listed;
-  const fresh = now - build.datetime * 1000 < 180 * DAY;
+  const fresh = isFresh(build.datetime, now);
   return {
     status: entry?.released && maintainer && fresh ? 'active' : 'discontinued',
     ...(android && { android }),

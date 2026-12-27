@@ -1,8 +1,7 @@
+import { dateOf, freshest, isFresh } from '../builds.js';
 import { fetchJson, fetchMetadata, mapLimit, patchOf } from '../fetch.js';
 import { brandKey, brandsOf, known, rowsFor, upsertDevice, withoutBrand } from '../store.js';
 import { withoutGoogle } from '../vanilla.js';
-import { freshest } from './crdroid.js';
-import { isoDate } from '../../../src/lib/dates.js';
 
 const REPO = 'AlphaDroid-devices/OTA';
 const API = `https://api.github.com/repos/${REPO}`;
@@ -10,7 +9,6 @@ const RAW = `https://raw.githubusercontent.com/${REPO}/main`;
 // The names and makers alphadroid.org shows in place of its feed's
 const SITE_DB =
   'https://raw.githubusercontent.com/AlphaDroid-Project/alphadroid-project.github.io/main/data/device_db.json';
-const DAY = 24 * 60 * 60 * 1000;
 
 /** Android version from a zip named like AlphaDroid-16-20260901-gapps-aston-v4.7.zip */
 export const androidOf = (filename = '') =>
@@ -30,14 +28,16 @@ export function nameOf(build, site, codename) {
 export function parse(json, site, codename, now = Date.now()) {
   const build = json.response?.[0];
   if (!build) return;
-  const built = build.timestamp * 1000;
   const android = androidOf(build.filename);
   const vanilla = json.response.every(({ filename = '' }) => filename.includes('-vanilla-'));
   const row = {
-    status: build.maintainer && now - built < 180 * DAY ? 'active' : 'discontinued',
+    status: build.maintainer && isFresh(build.timestamp, now) ? 'active' : 'discontinued',
     ...(android && { android }),
     ...(build.maintainer && { maintainer: build.maintainer }),
-    latest: { ...(build.version && { version: String(build.version) }), date: isoDate(built) },
+    latest: {
+      ...(build.version && { version: String(build.version) }),
+      date: dateOf(build.timestamp),
+    },
     source: `https://alphadroid.org/#devices?codename=${codename}`,
     ...(vanilla && withoutGoogle(`https://github.com/${REPO}/blob/main/${codename}.json`)),
   };

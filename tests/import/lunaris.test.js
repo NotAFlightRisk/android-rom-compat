@@ -1,12 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import {
-  androidOf,
-  brandOf,
-  feedsOf,
-  releaseBranches,
-  parse,
-} from '../../scripts/import/sources/lunaris.js';
+import { brandOf, feedsOf, releaseBranches, parse } from '../../scripts/import/sources/lunaris.js';
 
 const build = {
   maintainer: 'Chethan',
@@ -39,12 +33,6 @@ test('feeds come from builds/ and builds/vanilla/, nothing else', () => {
     { codename: 'oscaro', path: 'builds/oscaro.json' },
     { codename: 'oscaro', path: 'builds/vanilla/oscaro.json' },
   ]);
-});
-
-test("Android comes from the SDK level, else the branch's number", () => {
-  assert.equal(androidOf(build, '16.2'), 16);
-  assert.equal(androidOf({ os_sdk_level: 37 }, '16.2'), 17);
-  assert.equal(androidOf({}, '16.2'), 16);
 });
 
 test('a two-maker feed picks the one that already has the phone', () => {

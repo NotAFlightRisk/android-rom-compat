@@ -1,7 +1,7 @@
+import { dateOf, freshest, isFresh, newestFirst } from '../builds.js';
 import { androidOf, fetchJson, fetchMetadata, fetchText, mapLimit, patchOf } from '../fetch.js';
+import { namesOf, typeOfName } from '../names.js';
 import { brandKey, brandsOf, known, rowsFor, upsertDevice } from '../store.js';
-import { freshest } from './crdroid.js';
-import { dateOf, namesOf, typeOfName } from './evolutionx.js';
 
 const OTA = 'VoltageOS/android_vendor_voltageota';
 const API = `https://api.github.com/repos/${OTA}`;
@@ -9,13 +9,6 @@ const RAW = `https://raw.githubusercontent.com/${OTA}`;
 // The list the site's devices page reads, one codename:signing-key per line
 const OFFICIAL = 'https://raw.githubusercontent.com/VoltageOS/vendor_voltage';
 const SITE = 'https://www.voltageos.com/devices/download';
-const DAY = 24 * 60 * 60 * 1000;
-
-/** Branches are Android versions, newest first, with 16.2, 15-qpr2 and 12l above their own */
-export const newestFirst = (branches) =>
-  branches
-    .filter((branch) => /^\d/.test(branch))
-    .toSorted((a, b) => b.localeCompare(a, 'en', { numeric: true }));
 
 /** Codenames in a voltage.devices file, skipping blanks and comments like the site does */
 export const officialOf = (text) =>
@@ -48,7 +41,7 @@ export function parse(json, { codename, branch, listed }, now = Date.now()) {
   const brand = maker && brandKey(maker) === 'xiaomi' ? 'Xiaomi' : maker;
   const { name } = namesOf(build.device ?? '', brand ?? '');
   const type = typeOfName(build.device ?? '');
-  const fresh = now - build.timestamp * 1000 < 180 * DAY;
+  const fresh = isFresh(build.timestamp, now);
   const ended = /-EOL-/i.test(build.filename ?? '');
   const row = {
     status: listed && build.maintainer && fresh && !ended ? 'active' : 'discontinued',

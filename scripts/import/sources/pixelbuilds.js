@@ -1,13 +1,12 @@
 import { parse as parseYaml } from 'yaml';
+import { dateOf, isFresh } from '../builds.js';
 import { androidOf, fetchJson, fetchMetadata, fetchText, mapLimit, patchOf } from '../fetch.js';
 import { brandKey, known, rowsFor, upsertDevice } from '../store.js';
-import { dateOf } from './evolutionx.js';
 
 const OTA = 'PixelBuildsROM/android_ota';
 const FEEDS = `https://raw.githubusercontent.com/${OTA}/main`;
 const LIST = 'https://raw.githubusercontent.com/PixelBuildsROM/pixelbuilds_devices/main';
 const SITE = 'https://pixelbuilds.org';
-const DAY = 24 * 60 * 60 * 1000;
 
 /** Each codename's feeds by branch, skipping the empty ones of phones with no build yet */
 export function feedsOf(tree) {
@@ -32,7 +31,7 @@ export function parse({ build, branch, metadata }, phone, now = Date.now()) {
   const android = androidOf(metadata);
   const patch = patchOf(metadata);
   return {
-    status: now - build.datetime * 1000 < 180 * DAY ? 'active' : 'discontinued',
+    status: isFresh(build.datetime, now) ? 'active' : 'discontinued',
     ...(android && { android }),
     ...(maintainer && { maintainer }),
     relock: relockable ? 'yes' : 'no',

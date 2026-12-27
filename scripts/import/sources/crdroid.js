@@ -1,10 +1,9 @@
+import { dateOf, freshest, isFresh } from '../builds.js';
 import { fetchJson, fetchPatchLevel, mapLimit } from '../fetch.js';
 import { brandKey, rowsFor, upsertDevice, withoutBrand } from '../store.js';
-import { isoDate } from '../../../src/lib/dates.js';
 
 const REPO = 'crdroidandroid/android_vendor_crDroidOTA';
 const API = `https://api.github.com/repos/${REPO}`;
-const DAY = 24 * 60 * 60 * 1000;
 
 /** Lowercase codename -> its upstream spelling and the newest branch that has it */
 export function newestBranches(trees) {
@@ -33,30 +32,21 @@ export function parse(json, { codename, branch }, now = Date.now()) {
   const [name, ...aliases] = build.device
     .split(/\s+[/&]\s+/)
     .map((part) => withoutBrand(part, brand));
-  const released = build.timestamp * 1000;
   const patch = patchOf(build.os_patch_level);
   const row = {
-    status: build.maintainer && now - released < 180 * DAY ? 'active' : 'discontinued',
+    status: build.maintainer && isFresh(build.timestamp, now) ? 'active' : 'discontinued',
     channel: /alpha|beta|nightly/i.test(build.buildtype) ? 'beta' : 'stable',
     android: parseInt(branch),
     ...(build.maintainer && { maintainer: build.maintainer }),
     latest: {
       ...(build.version && { version: String(build.version) }),
-      date: isoDate(released),
+      date: dateOf(build.timestamp),
       ...(patch && { patch }),
     },
     source: `https://github.com/${REPO}/blob/${branch}/${codename}.json`,
     ...(build.forum?.startsWith('http') && { install: build.forum }),
   };
   return { brand, device: { name, codenames: [codename.toLowerCase()], aliases }, row };
-}
-
-/** Of two builds that turn out to be one phone, the live one, or else the newer */
-export function freshest(a, b) {
-  if (!a) return b;
-  const live = (row) => row.status === 'active';
-  if (live(a) !== live(b)) return live(a) ? a : b;
-  return b.latest.date > a.latest.date ? b : a;
 }
 
 export default async function crdroid({ previous }) {

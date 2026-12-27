@@ -1,7 +1,7 @@
+import { dateOf, isFresh, newestFirst } from '../builds.js';
 import { fetchJson, fetchText, mapLimit } from '../fetch.js';
+import { namesOf, typeOfName } from '../names.js';
 import { brandKey, known, rowsFor, upsertDevice } from '../store.js';
-import { dateOf, namesOf, typeOfName } from './evolutionx.js';
-import { newestFirst } from './voltageos.js';
 
 const GITHUB = 'https://api.github.com/repos/halcyonproject';
 const WIKI = 'halcyonproject/wiki';
@@ -9,7 +9,6 @@ const PAGES = /^docs\/official_devices\/(?!deprecated\/)([^/]+)\/([^/]+)\.md$/;
 const SITE = 'https://wiki.hlcyn.org/devices';
 // The same feed the phone's own updater reads, which only covers 16.2 and up
 const OTA = 'https://canna.hlcyn.org/api/v2/ota/release';
-const DAY = 24 * 60 * 60 * 1000;
 
 /** Release branches the update feed covers, newest first */
 export const versionsOf = (branches) =>
@@ -26,7 +25,7 @@ export function parsePage(text) {
 /** A row from a phone's newest build and its wiki page */
 export function parse(build, { codename, path, maintainer }, now = Date.now()) {
   return {
-    status: now - build.datetime * 1000 < 180 * DAY ? 'active' : 'discontinued',
+    status: isFresh(build.datetime, now) ? 'active' : 'discontinued',
     ...(build.type === 'Beta' && { channel: 'beta' }),
     android: Math.floor(Number(build.version)),
     ...(maintainer && { maintainer }),

@@ -1,6 +1,7 @@
+import { withPatch } from '../builds.js';
 import { fetchJson, fetchPatchLevel, mapLimit } from '../fetch.js';
+import { namesOf, typeOfName } from '../names.js';
 import { upsertDevice } from '../store.js';
-import { namesOf, typeOfName } from './evolutionx.js';
 
 const REPO = 'PixelOS-AOSP/official_devices';
 const API = `https://raw.githubusercontent.com/${REPO}/HEAD/API`;
@@ -59,9 +60,6 @@ export function parse(files, team) {
       return { codename: entry.codename, brand: entry.vendor, device, row, zip };
     });
 }
-
-export const withPatch = (row, patch) =>
-  patch ? { ...row, latest: { ...row.latest, patch } } : row;
 
 export default async function pixelos({ previous }) {
   const listing = await fetchJson(LISTING);

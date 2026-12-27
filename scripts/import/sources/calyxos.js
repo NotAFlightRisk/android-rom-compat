@@ -1,7 +1,7 @@
 import { parse as parseYaml } from 'yaml';
+import { withPatch } from '../builds.js';
 import { fetchPatchLevel, fetchText, mapLimit } from '../fetch.js';
 import { upsertDevice, withoutBrand } from '../store.js';
-import { withPatch } from './pixelos.js';
 
 export const DATA = 'https://raw.githubusercontent.com/CalyxOS/calyxos.org/main/pages/_data';
 const SIM_SUPPORT = 'https://calyxos.org/features/list/#sim-support';

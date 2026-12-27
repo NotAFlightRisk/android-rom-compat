@@ -1,26 +1,17 @@
+import { dateOf, freshest, isFresh } from '../builds.js';
 import { fetchJson, fetchPatchLevel, mapLimit } from '../fetch.js';
+import { namesOf, typeOfName, vendorOf } from '../names.js';
 import { rowsFor, upsertDevice } from '../store.js';
 import { withoutGoogle } from '../vanilla.js';
-import { freshest } from './crdroid.js';
-import { dateOf, namesOf, typeOfName } from './evolutionx.js';
 
 const REPO = 'ProjectInfinity-X/official_devices';
 const API = `https://api.github.com/repos/${REPO}`;
 const RAW = `https://raw.githubusercontent.com/${REPO}`;
 // The mirror behind the site's own download buttons
 const MIRROR = 'https://mirror.tejas101k.workers.dev/0:';
-const DAY = 24 * 60 * 60 * 1000;
 
 /** Branches are Android versions, bar master, which holds the Android 15 builds */
 export const androidOf = (branch) => (branch === 'master' ? 15 : Number(branch) || undefined);
-
-const makers = { pixel: 'Google', redmi: 'Xiaomi', poco: 'Xiaomi', mi: 'Xiaomi' };
-
-/** The maker a model name opens with, since "Pixel 9" and "Redmi Note 8" leave it out */
-export const vendorOf = (model) => {
-  const [first] = model.trim().split(/\s+/);
-  return makers[first.toLowerCase()] ?? first;
-};
 
 /** The newest build across a phone's gapps and vanilla feeds */
 export const newestBuild = (feeds) =>
@@ -39,7 +30,7 @@ export function parse(info, build, { codename, branch, paths }, now = Date.now()
   const { name } = namesOf(info.devicemodel, vendor);
   const type = typeOfName(info.devicemodel);
   const built = build && builtOn(build, now);
-  const fresh = built && now - Date.parse(built) < 180 * DAY;
+  const fresh = built && isFresh(Date.parse(built) / 1000, now);
   const guide = `flashguide/${codename}.txt`;
   const vanilla = `vanilla/${codename}.json`;
   const google = paths.has(`gapps/${codename}.json`);

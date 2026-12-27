@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { namesOf, newestBranches, parse, patchOf } from '../../scripts/import/sources/evolutionx.js';
+import { newestBranches, parse, patchOf } from '../../scripts/import/sources/evolutionx.js';
 
 const fixture = (name) =>
   JSON.parse(readFileSync(new URL(`../fixtures/feeds/${name}`, import.meta.url), 'utf8'));
@@ -61,18 +61,6 @@ test('tablets are spotted from the name', () => {
     branch: 'bka',
   });
   assert.equal(device.type, 'tablet');
-});
-
-test('names split into aliases, minus bare suffixes and bracketed lists', () => {
-  assert.deepEqual(namesOf('Moto G10 & G10 Power / Lenovo K13 Note', 'Motorola'), {
-    name: 'Moto G10',
-    aliases: ['G10 Power', 'Lenovo K13 Note'],
-  });
-  assert.deepEqual(namesOf('realme 6/6i(Indian)/6s/Narzo', 'Realme'), { name: '6', aliases: [] });
-  assert.deepEqual(namesOf('POCO M2 Pro / Redmi Note (9S / 9 Pro)', 'Xiaomi'), {
-    name: 'POCO M2 Pro',
-    aliases: [],
-  });
 });
 
 test("the patch month is the changelog's, unless it's newer than the build", () => {
