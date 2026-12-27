@@ -186,6 +186,8 @@ test("a phone's whole name or alias finds it first, with or without 4G or 5G on 
       device('Samsung Galaxy S4', { brand: 'samsung', hardware: ['cellular'] }),
       device('Xiaomi Redmi 12 5G', { hardware }),
       device('Xiaomi Note 12/Poco X5', { aliases: ['Redmi Note 12'], hardware }),
+      device('Xiaomi Redmi 17 5G', { aliases: ['POCO M8x 5G'], hardware }),
+      device('Xiaomi Redmi Note 15 5G', { aliases: ['POCO M8 5G'], hardware }),
     ],
   });
   const first = (query) => search(phones, query).devices[0].name;
@@ -196,6 +198,8 @@ test("a phone's whole name or alias finds it first, with or without 4G or 5G on 
   assert.equal(first('galaxy s4'), 'Samsung Galaxy S4');
   assert.equal(first('redmi note 12'), 'Xiaomi Note 12/Poco X5');
   assert.equal(first('redmi note 12 5g'), 'Xiaomi Note 12/Poco X5');
+  assert.equal(first('pixel 4a'), 'Google Pixel 4a');
+  assert.equal(first('poco m8'), 'Xiaomi Redmi Note 15 5G');
 });
 
 test('a phone name that happens to hold one of those words still counts', () => {

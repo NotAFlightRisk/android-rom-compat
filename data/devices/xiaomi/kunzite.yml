@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Redmi Note 15 5G
 codenames: [kunzite]
-aliases: [Redmi Note 15 SE 5G, 25098RA98G, 25098RA98E, 25098RA98I, 25098RA98C, 25098RA98T, 26022PCACI]
+aliases: [Redmi Note 15 SE 5G, POCO M8 5G, 25098RA98G, 25098RA98E, 25098RA98I, 25098RA98C, 25098RA98T, 26022PCACI, 25118PC98G, 25118PC98I]
 released: 2025
 soc: Qualcomm SM6475-AB Snapdragon 6 Gen 3
 hardware: [5g, cellular, fingerprint, nfc]

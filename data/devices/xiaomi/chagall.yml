@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: 17T
 codenames: [chagall]
-aliases: [2602DPT53G, 2602DPT53I]
+aliases: [2602DPT53G, 2602DPT53I, M531DA]
 released: 2026
 soc: MediaTek Dimensity 8500 Ultra
 hardware: [5g, cellular, esim, fingerprint, nfc]
