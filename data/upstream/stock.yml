@@ -203,6 +203,7 @@ devices:
   samsung/a15x: { updates_until: 2027-12-11, security_until: 2028-12-11, source: https://endoflife.date/samsung-mobile }
   samsung/a16: { updates_until: 2030-11-20, security_until: 2030-11-20, source: https://endoflife.date/samsung-mobile }
   samsung/a16x: { updates_until: 2030-10-25, security_until: 2030-10-25, source: https://endoflife.date/samsung-mobile }
+  samsung/a16xm: { updates_until: 2030-10-25, security_until: 2030-10-25, source: https://endoflife.date/samsung-mobile }
   samsung/a17: { updates_until: 2031-08-27, security_until: 2031-08-27, source: https://endoflife.date/samsung-mobile }
   samsung/a17x: { updates_until: 2031-08-27, security_until: 2031-08-27, source: https://endoflife.date/samsung-mobile }
   samsung/a20: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-mobile }

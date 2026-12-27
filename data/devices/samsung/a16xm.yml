@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A16 5G (Dimensity)
+codenames: [a16xm]
+aliases: [SM-A166P, SM-A166P/DS]
+released: 2024
+soc: MediaTek Dimensity 6300
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
