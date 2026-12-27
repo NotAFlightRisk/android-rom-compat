@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S22 Ultra (Snapdragon)
+codenames: [b0q]
+aliases: [SM-S908E, SM-S908E/DS, SM-S908N, SM-S9080, SM-S908U, SM-S908U1, SM-S908W, SC-52C, SCG14]
+released: 2022
+soc: Qualcomm SM8450 Snapdragon 8 Gen1
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

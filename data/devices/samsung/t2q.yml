@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S21+ 5G (Snapdragon)
+codenames: [t2q]
+aliases: [Galaxy S21 Plus (Snapdragon), SM-G9960, SM-G996U, SM-G996U1, SM-G996W, SCG10]
+released: 2021
+soc: Qualcomm SM8350 Snapdragon 888
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

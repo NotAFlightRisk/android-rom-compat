@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Z Fold2 5G
+codenames: [f2q]
+aliases: [SM-F916B, SM-F916N, SM-F9160, SM-F916Q, SM-F916U, SM-F916U1, SM-F916W, SCG05]
+released: 2020
+soc: Qualcomm SM8250-AB Snapdragon 865+
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S23 FE (Exynos)
+codenames: [r11s]
+aliases: [SM-S711B, SM-S711B/DS, SM-S711N]
+released: 2023
+soc: Samsung Exynos 2200
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

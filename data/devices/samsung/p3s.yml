@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S21 Ultra 5G (Exynos)
+codenames: [p3s]
+aliases: [SM-G998B, SM-G998B/DS, SM-G998N]
+released: 2021
+soc: Samsung Exynos 2100
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A32 5G
+codenames: [a32x]
+aliases: [SM-A326B, SM-A326B/DS, SM-M326B, SM-A326BR, SM-A326BR/DS, SM-A326K, SM-A326U, SM-A326U1, SM-A326W, SM-S326DL, Galaxy M32 5G, SCG08]
+released: 2021
+soc: MediaTek Dimensity 720
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

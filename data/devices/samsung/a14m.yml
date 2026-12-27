@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A14 (Helio)
+codenames: [a14m]
+aliases: [SM-A145P, SM-A145R]
+released: 2023
+soc: MediaTek Helio G80
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Note20 Ultra 5G (Snapdragon)
+codenames: [c2q]
+aliases: [SM-N986N, SM-N9860, SM-N986U, SM-N986U1, SM-N986W, SC-53A, SCG06]
+released: 2020
+soc: Qualcomm SM8250-AB Snapdragon 865+
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

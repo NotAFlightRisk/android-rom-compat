@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A05s
+codenames: [a05s]
+aliases: [SM-A057F, SM-A057F/DS, SM-E145F, SM-M145F, SM-A057G, SM-A057M, SM-A057M/DS, Galaxy M14]
+released: 2023
+soc: Qualcomm SM6225 Snapdragon 680
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

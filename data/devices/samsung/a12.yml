@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A12 (Helio)
+codenames: [a12]
+aliases: [SM-A125F, SM-A125F/DS, SM-A125N, SM-A125M]
+released: 2020
+soc: MediaTek Helio P35
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

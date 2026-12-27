@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A14 (Exynos)
+codenames: [a14]
+aliases: [SM-A145FB, SM-A145MB, SM-A145F, SM-A145M, SM-A145M/DS]
+released: 2023
+soc: Samsung Exynos 850
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

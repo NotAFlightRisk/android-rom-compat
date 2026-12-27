@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A12 (Exynos)
+codenames: [a12s]
+aliases: [SM-A127F, SM-A127F/DS, SM-A127M, Galaxy A12 Nacho]
+released: 2021
+soc: Samsung Exynos 850
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

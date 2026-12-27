@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy S21 5G (Snapdragon)
+codenames: [o1q]
+aliases: [SM-G9910, SM-G991Q, SM-G991U, SM-G991U1, SM-G991W, SC-51B, SCG09]
+released: 2021
+soc: Qualcomm SM8350 Snapdragon 888
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

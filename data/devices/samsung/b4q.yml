@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Z Flip4
+codenames: [b4q]
+aliases: [SM-F721B, SM-F721B/DS, SM-F721N, SM-F7210, SM-F721C, SM-F721U, SM-F721U1, SM-F721W, SC-54C, SCG17]
+released: 2022
+soc: Qualcomm SM8475 Snapdragon 8+ Gen1
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A32
+codenames: [a32]
+aliases: [SM-A325F, SM-A325F/DS, SM-A325N, SM-A325M]
+released: 2021
+soc: MediaTek Helio G80
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
