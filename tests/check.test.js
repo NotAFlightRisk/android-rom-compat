@@ -103,6 +103,10 @@ test('reports dataset files with the wrong YAML extension', () => {
   expectProblem(/devices\/acme\/ignored\.yaml data files must end in \.yml/);
 });
 
+test('reports a dataset file sitting outside the folders anything reads', () => {
+  expectProblem(/^stray\.yml isn't part of the dataset, so nothing reads it$/);
+});
+
 test('a feature answer with a mistake in it names the mistake', () => {
   const data = loadData('tests/fixtures/good');
   const support = data.support.find((entry) => entry.file.endsWith('/handmadeos.yml'));
