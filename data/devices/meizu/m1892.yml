@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: 16th Plus
+codenames: [m1892]
+aliases: [M892Q]
+released: 2018
+soc: Qualcomm SDM845 Snapdragon 845
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: no
+  notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.
+  source: https://wiki.lineageos.org/devices/m1892/

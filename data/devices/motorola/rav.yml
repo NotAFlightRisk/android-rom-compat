@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g8
+codenames: [rav]
+aliases: [XT2045-1, XT2045-2, XT2045-3, XT2045-5, XT2045-6]
+released: 2020
+soc: Qualcomm SM6125 Snapdragon 665
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown
