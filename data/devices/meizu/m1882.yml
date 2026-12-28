@@ -2,5 +2,10 @@
 name: 16th
 codenames: [m1882]
 aliases: [M882H, M882Q]
+released: 2018
+soc: Qualcomm SDM845 Snapdragon 845
+hardware: [cellular, fingerprint]
 bootloader:
-  unlock: unknown
+  unlock: no
+  notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.
+  source: https://wiki.lineageos.org/devices/m1882/
