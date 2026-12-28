@@ -21,9 +21,20 @@ export const getData = () => (cached ??= loadData());
 /** Reads every data file, keeping YAML that won't parse as an error rather than a crash */
 export function loadData(root = 'data') {
   const files = yamlFiles(root);
-  const errors = files
-    .filter((file) => file.endsWith('.yaml'))
-    .map((file) => ({ file, path: '', message: 'data files must end in .yml; rename this file' }));
+  // Anything else under data/ is read by nobody, so it would pass validation and never show up
+  const isDatasetFile = (file) => {
+    const [first, ...rest] = relative(root, file).split(sep);
+    return rest.length
+      ? ['roms', 'devices', 'upstream', 'support'].includes(first)
+      : ['brands.yml', 'features.yml'].includes(first);
+  };
+  const errors = files.flatMap((file) => {
+    if (file.endsWith('.yaml'))
+      return [{ file, path: '', message: 'data files must end in .yml; rename this file' }];
+    return isDatasetFile(file)
+      ? []
+      : [{ file, path: '', message: "isn't part of the dataset, so nothing reads it" }];
+  });
   const read = (file) => {
     try {
       const value = parse(readFileSync(file, 'utf8'));
