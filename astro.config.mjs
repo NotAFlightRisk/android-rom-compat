@@ -7,6 +7,7 @@ import { getData } from './src/lib/data/load.js';
 import { changedOn, readChangelog } from './src/lib/data/changes.js';
 import { lastChangedPages } from './src/lib/lastmod.js';
 import { site } from './src/lib/site.js';
+import { codenameRedirects } from './src/lib/redirects.js';
 
 const uploadMaps = Boolean(process.env.SENTRY_AUTH_TOKEN && process.env.SENTRY_URL);
 const data = getData();
@@ -16,11 +17,7 @@ const imported = new Map(data.upstream.map((file) => [file.name, file.data.impor
 const changed = changedOn(readChangelog().entries);
 const lastChanged = lastChangedPages(model, changed, imported);
 
-const codenameRedirects = Object.fromEntries(
-  devices.flatMap((device) =>
-    device.codenames.map((codename) => [`/devices/${codename}/`, device.url]),
-  ),
-);
+const redirects = codenameRedirects(devices);
 
 const redirectsFile = {
   name: 'codename-redirects-file',
@@ -28,7 +25,7 @@ const redirectsFile = {
     'astro:build:done': ({ dir }) =>
       writeFile(
         new URL('_redirects', dir),
-        Object.entries(codenameRedirects)
+        Object.entries(redirects)
           .map(([from, to]) => `${from} ${to} 301\n`)
           .concat('/search/:term /search/ 200\n/search/:term/ /search/ 200\n')
           .concat('/api /about/#api 301\n/api/ /about/#api 301\n')
@@ -40,7 +37,7 @@ const redirectsFile = {
 export default defineConfig({
   site: site.url,
   trailingSlash: 'always',
-  redirects: codenameRedirects,
+  redirects,
   vite: {
     build: { assetsInlineLimit: 0, sourcemap: uploadMaps && 'hidden' },
     plugins: [
