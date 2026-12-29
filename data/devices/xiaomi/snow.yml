@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi A1+
+codenames: [snow]
+aliases: [POCO C50, 220733SFG, 220743FI, 220733SPI, 220733SFH, 220733SPH]
+released: 2022
+soc: MediaTek MT6761 Helio A22
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

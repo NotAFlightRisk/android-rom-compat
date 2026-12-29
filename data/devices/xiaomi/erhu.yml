@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Pad 2 9.7 4G
+codenames: [erhu]
+aliases: [Redmi Pad 2 SE 4G, 2604ERP4DG, 2604ERP4DC]
+released: 2026
+soc: Qualcomm Snapdragon 6s 4G Gen 2
+type: tablet
+hardware: [cellular]
+bootloader:
+  unlock: unknown

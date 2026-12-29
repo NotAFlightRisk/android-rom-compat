@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Pad 2 Pro
+codenames: [flute]
+aliases: [POCO Pad M1, 25099RP13G, 25099RP13I, 25099RP13C, 2509ARPBDG]
+released: 2025
+soc: Qualcomm SM7635-AC Snapdragon 7s Gen 4
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

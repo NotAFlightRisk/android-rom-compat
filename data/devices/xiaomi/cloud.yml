@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi A2
+codenames: [cloud]
+aliases: [23028RN4DG, 23026RN54G, 23028RN4DH, 23028RN4DI]
+released: 2023
+soc: MediaTek Helio G36
+hardware: [cellular]
+bootloader:
+  unlock: unknown

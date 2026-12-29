@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Note 4 (MediaTek)
+codenames: [nikel]
+aliases: ["2016050", "2016051", MBE6A5, MBT6A5]
+released: 2016
+soc: MediaTek MT6797 Helio X20
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi A1
+codenames: [ice]
+aliases: [220733SG, 220733SI, 220733SL, 220733SH]
+released: 2022
+soc: MediaTek MT6761 Helio A22
+hardware: [cellular]
+bootloader:
+  unlock: unknown

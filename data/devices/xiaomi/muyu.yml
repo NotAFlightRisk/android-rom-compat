@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Pad 7 Pro
+codenames: [muyu]
+aliases: [24091RPADG, 24091RPADC]
+released: 2024
+soc: Qualcomm SM8635 Snapdragon 8s Gen 3
+type: tablet
+hardware: [fingerprint]
+bootloader:
+  unlock: unknown

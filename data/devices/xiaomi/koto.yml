@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Pad 2 4G
+codenames: [koto]
+aliases: [2505DRP06G, 2505DRP06E, 2505DRP06I]
+released: 2025
+soc: MediaTek Helio G100-Ultra
+type: tablet
+hardware: [cellular]
+bootloader:
+  unlock: unknown

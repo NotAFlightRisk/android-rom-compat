@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Pad SE 8.7 4G
+codenames: [spark]
+aliases: [Redmi Pad SE 4G, 24076RP19G, 24076RP19I]
+released: 2024
+soc: MediaTek Helio G85
+type: tablet
+hardware: [cellular]
+bootloader:
+  unlock: unknown

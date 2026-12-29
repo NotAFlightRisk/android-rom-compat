@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Pad Pro 5G
+codenames: [ruan]
+aliases: [POCO Pad 5G, 24074RPD2G, 24074RPD2C, 24074RPD2I, 24074PCD2I]
+released: 2024
+soc: Qualcomm SM7435-AB Snapdragon 7s Gen 2
+type: tablet
+hardware: [5g, cellular]
+bootloader:
+  unlock: unknown

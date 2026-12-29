@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi A7 Pro 5G
+codenames: [somalia]
+aliases: [POCO C85x 5G, Redmi 15A 5G, Redmi 17 5G, Redmi R70 5G, 26020RN1AI, 26020PC1AI, 2602BRNA4I, 26020RN1AC, 2602BRNA4C]
+released: 2026
+soc: Unisoc T8300
+hardware: [5g, cellular, fingerprint]
+bootloader:
+  unlock: unknown

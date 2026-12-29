@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Pad 6S Pro 12.4
+codenames: [sheng]
+aliases: [24018RPACG, 24018RPACC]
+released: 2024
+soc: Qualcomm SM8550-AB Snapdragon 8 Gen 2
+type: tablet
+hardware: [fingerprint, nfc]
+bootloader:
+  unlock: unknown

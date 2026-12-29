@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Note 11 Pro
+codenames: [viva, vida]
+aliases: [2201116TG, 2201116TI]
+released: 2022
+soc: MediaTek Helio G96
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

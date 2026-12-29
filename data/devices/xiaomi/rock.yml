@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: POCO M5
+codenames: [rock]
+aliases: [Redmi 11 Prime, 22071219CG, 22071219CI, 22071219AI]
+released: 2022
+soc: MediaTek Helio G99
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

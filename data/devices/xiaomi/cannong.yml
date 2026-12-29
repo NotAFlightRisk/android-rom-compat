@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Note 9T
+codenames: [cannong, cannon]
+aliases: [Redmi Note 9 5G, M2007J22G, M2007J22C, A001XM, M2007J22R]
+released: 2021
+soc: MediaTek Dimensity 800U
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

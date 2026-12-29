@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Pad SE 8.7
+codenames: [flare]
+aliases: [24075RP89G]
+released: 2024
+soc: MediaTek Helio G85
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown
