@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { parse } from 'yaml';
 import { clone, fetchJson, fetchPatchLevel, mapLimit } from '../fetch.js';
 import { hardwareOf, typeOf } from '../hardware.js';
+import { fromRules, officialBuilds, wikiTexts } from '../lineage.js';
 import { upsertDevice, withoutBrand } from '../store.js';
 import { isoDate } from '../../../src/lib/dates.js';
 
@@ -127,11 +128,13 @@ export default async function eos({ previous }) {
       return key ? [{ key, ...entry }] : [];
     });
 
+  const builds = officialBuilds(wikiTexts());
   const failures = [];
   const devices = {};
   await mapLimit(found, 6, async ({ key, codename, row }) => {
     const feed = row.channel === 'stable' ? 'stable' : 'dev';
-    let build = previous[key]?.latest && { latest: previous[key].latest };
+    const { android: lastAndroid, latest } = previous[key] ?? {};
+    let build = latest && { android: lastAndroid, latest };
     try {
       build = latestBuild(await fetchJson(`${OTA}/${codename}/${feed}/x`), patches);
       const patch = build?.zip && (await fetchPatchLevel(build.zip).catch(() => undefined));
@@ -139,14 +142,16 @@ export default async function eos({ previous }) {
     } catch (error) {
       failures.push(error.message);
     }
-    const { source, install, features, ...head } = row;
+    const { source, install, features: documented, ...head } = row;
+    const android = build?.android ?? head.android;
+    const features = { ...fromRules(builds, codename, android), ...documented };
     devices[key] = {
       ...head,
-      ...(build?.android && { android: build.android }),
+      ...(android && { android }),
       ...(build && { latest: build.latest }),
       source,
       install,
-      ...(features && { features }),
+      ...(Object.keys(features).length && { features }),
     };
   });
 

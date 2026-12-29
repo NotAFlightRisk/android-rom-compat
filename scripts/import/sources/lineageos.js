@@ -1,8 +1,7 @@
-import { readFileSync, readdirSync } from 'node:fs';
-import { join } from 'node:path';
 import { parse } from 'yaml';
-import { clone, fetchJson, mapLimit } from '../fetch.js';
+import { fetchJson, mapLimit } from '../fetch.js';
 import { hardwareOf, typeOf } from '../hardware.js';
+import { androidOf, wikiTexts } from '../lineage.js';
 import { upsertDevice } from '../store.js';
 
 const WIKI = 'https://wiki.lineageos.org/devices';
@@ -36,8 +35,6 @@ const locked =
 
 /** On Samsung the flag means One UI 8, which its brand policy covers */
 const notUnlockable = (file) => file.is_unlockable === false && file.vendor !== 'Samsung';
-
-const androidOf = (version) => Math.floor(Number.parseFloat(version)) - 7;
 
 /** One entry per codename from the wiki's device files, variants folded into the first */
 export function parseWiki(texts) {
@@ -112,18 +109,26 @@ export const withBuild = ({ source, install, features, ...head }, latest) => ({
   ...(features && { features }),
 });
 
-export default async function lineageos({ previous }) {
-  const wiki = clone('https://github.com/LineageOS/lineage_wiki', ['_data/devices']);
-  const dir = join(wiki, '_data/devices');
-  const texts = readdirSync(dir)
-    .filter((file) => file.endsWith('.yml'))
-    .map((file) => readFileSync(join(dir, file), 'utf8'));
+/** 5G where iodéOS, which builds LineageOS's code, lists it as working on the same Android */
+export function withFiveG(row, iode) {
+  const works = iode?.status === 'active' && iode.features?.['5g'] === 'working';
+  if (!works || iode.android !== row.android) return row;
+  const fiveG = {
+    status: 'working',
+    inferred: true,
+    note: 'iodéOS is built from the same code, and lists it as working',
+    source: iode.source,
+  };
+  return { ...row, features: { '5g': fiveG, ...row.features } };
+}
 
-  const found = parseWiki(texts).flatMap(({ vendor, device, row }) => {
+export default async function lineageos({ previous, rowsOf }) {
+  const found = parseWiki(wikiTexts()).flatMap(({ vendor, device, row }) => {
     const key = upsertDevice(vendor, device);
     return key ? [{ key, row }] : [];
   });
 
+  const iode = rowsOf('iodeos');
   const failures = [];
   const devices = {};
   await mapLimit(found, 6, async ({ key, row }) => {
@@ -135,7 +140,7 @@ export default async function lineageos({ previous }) {
         failures.push(error.message);
       }
     }
-    devices[key] = withBuild(row, latest);
+    devices[key] = withFiveG(withBuild(row, latest), iode[key]);
   });
 
   const note = failures.length && `builds feed failed ${failures.length} times (${failures[0]})`;
