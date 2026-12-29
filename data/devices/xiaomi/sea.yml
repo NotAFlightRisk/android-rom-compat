@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Note 12S
+codenames: [sea, ocean]
+aliases: [23030RAC7Y, 2303CRA44A, 2303ERA42L]
+released: 2023
+soc: MediaTek Helio G96
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: POCO F4 GT
+codenames: [ingres]
+aliases: [Redmi K50G, 21121210G, 21121210C]
+released: 2022
+soc: Qualcomm SM8450 Snapdragon 8 Gen 1
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

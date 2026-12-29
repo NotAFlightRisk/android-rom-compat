@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: POCO F3 GT
+codenames: [ares, aresin]
+aliases: [Redmi K40 Gaming, M2104K10I, M2012K10C]
+released: 2021
+soc: MediaTek Dimensity 1200
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

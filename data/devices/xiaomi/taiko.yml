@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Pad 2
+codenames: [taiko]
+aliases: [25040RP0AG, 25040RP0AE, 25040RP0AI, 25040RP0AL, 25040RP0AC]
+released: 2025
+soc: MediaTek Helio G100-Ultra
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

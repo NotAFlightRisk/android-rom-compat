@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Pad
+codenames: [yunluo]
+aliases: [22081283G, 22081283C]
+released: 2022
+soc: MediaTek Helio G99
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi A3x
+codenames: [klein]
+aliases: [24048RN6CG, 24048RN6CI, 24044RN32L]
+released: 2024
+soc: Unisoc T603
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

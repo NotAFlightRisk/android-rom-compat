@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Note 8 (2021)
+codenames: [biloba]
+aliases: [M1908C3JGG]
+released: 2021
+soc: MediaTek Helio G85
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

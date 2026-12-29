@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: POCO X3 GT
+codenames: [chopin]
+aliases: [Redmi Note 10 Pro 5G, 21061110AG, M2104K10AC]
+released: 2021
+soc: MediaTek Dimensity 1100
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

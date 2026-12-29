@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: 14 Civi
+codenames: [chenfeng]
+aliases: [Civi 4 Pro, 24053PY09I, 24053PY09C]
+released: 2024
+soc: Qualcomm SM8635 Snapdragon 8s Gen 3
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

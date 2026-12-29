@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Pad Mini
+codenames: [turner]
+aliases: [Redmi K Pad, 25079RPDCG, 25079RPDCC]
+released: 2025
+soc: MediaTek Dimensity 9400+
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

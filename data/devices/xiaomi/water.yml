@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi A2+
+codenames: [water]
+aliases: [POCO C51, 23028RNCAG, 2302EPCC4H, 2305EPCC4G, 23028RNCAH, 23028RNCAI, 2302EPCC4I]
+released: 2023
+soc: MediaTek Helio G36
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi 10 5G
+codenames: [light, thunder]
+aliases: [POCO M4 5G, Redmi 11 Prime 5G, Redmi Note 11E, 22041219G, 22041219NY, 22041219PG, 22041219PI, 22041219I, 22041219C]
+released: 2022
+soc: MediaTek Dimensity 700
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

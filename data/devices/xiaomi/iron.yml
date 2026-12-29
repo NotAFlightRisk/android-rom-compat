@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Redmi Note 13 5G
-codenames: [iron]
-aliases: [2312DRAABG]
+codenames: [iron, gold]
+aliases: [Redmi Note 13R Pro, 2312DRAABG, 2312DRAABI, 2312DRAABC, 2311FRAFDC]
 released: 2024
 soc: MediaTek Dimensity 6080
 hardware: [5g, cellular, fingerprint, nfc]

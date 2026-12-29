@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Note 11 Pro+ 5G
+codenames: [pissarropro, pissarro, pissarroin, pissarroinpro]
+aliases: [Xiaomi 11i, Xiaomi 11i HyperCharge, 21091116UG, 21091116UC, 21091116C, 21091116I, 21091116UI]
+released: 2021
+soc: MediaTek Dimensity 920
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

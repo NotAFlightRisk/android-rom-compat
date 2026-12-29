@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi 13 5G
+codenames: [breeze]
+aliases: [POCO M6 Plus 5G, Redmi Note 13R, 2406ERN9CI, 24066PC95I, 2406ERN9CC]
+released: 2024
+soc: Qualcomm SM4450 Snapdragon 4 Gen 2 AE
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

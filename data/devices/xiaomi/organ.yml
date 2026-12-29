@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Pad 2 Pro 5G
+codenames: [organ]
+aliases: [2509BRP2DG, 2509BRP2DI, 2509BRP2DC]
+released: 2025
+soc: Qualcomm SM7635-AC Snapdragon 7s Gen 4
+type: tablet
+hardware: [5g, cellular, esim]
+bootloader:
+  unlock: unknown

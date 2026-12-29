@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Redmi Pad 2 9.7
+codenames: [guitar]
+aliases: [POCO Pad C1, Redmi Pad 2 SE, 2603ARP14G, 2603ARP14C, 2603APC14G]
+released: 2026
+soc: Qualcomm Snapdragon 6s 4G Gen 2
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown
