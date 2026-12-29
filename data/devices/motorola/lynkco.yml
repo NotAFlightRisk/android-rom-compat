@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: razr 40
+codenames: [lynkco]
+aliases: [razr 40s, razr 2023, XT2323-2, XT2323-3]
+released: 2023
+soc: Qualcomm SM7450-AB Snapdragon 7 Gen 1
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

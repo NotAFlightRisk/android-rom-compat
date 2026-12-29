@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g31
+codenames: [coful, cofud]
+aliases: [Lenovo K14 Note, XT2173-3]
+released: 2021
+soc: MediaTek MT6769Z Helio G85
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

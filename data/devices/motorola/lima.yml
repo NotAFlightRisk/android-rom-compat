@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g8 play
+codenames: [lima]
+aliases: [moto g(8) play, one macro, XT2015-2]
+released: 2019
+soc: MediaTek MT6771 Helio P70M
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

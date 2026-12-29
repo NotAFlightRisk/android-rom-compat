@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g8 power lite
+codenames: [blackjack]
+aliases: [moto g(8) power lite, Lenovo K11 Power, XT2055-2]
+released: 2020
+soc: MediaTek MT6765 Helio P35
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

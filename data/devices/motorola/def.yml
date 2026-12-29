@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: one hyper
+codenames: [def]
+aliases: [XT2027-1]
+released: 2020
+soc: Qualcomm SDM675 Snapdragon 675
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

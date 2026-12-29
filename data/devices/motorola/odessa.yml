@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g9 plus
+codenames: [odessa]
+aliases: [moto g(9) plus, XT2087-1]
+released: 2020
+soc: Qualcomm SDM730 Snapdragon 730G
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

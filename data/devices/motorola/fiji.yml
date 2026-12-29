@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto e6s
+codenames: [fiji]
+aliases: [Lenovo K11, XT2053-2]
+released: 2020
+soc: MediaTek MT6762 Helio P22
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

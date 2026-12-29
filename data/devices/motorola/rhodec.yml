@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g62 5G
+codenames: [rhodec]
+released: 2022
+soc: Qualcomm SM4350-AC Snapdragon 480+ 5G
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

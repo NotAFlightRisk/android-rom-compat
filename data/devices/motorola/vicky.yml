@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g72
+codenames: [vicky]
+aliases: [XT2255-1]
+released: 2022
+soc: MediaTek Helio G99
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

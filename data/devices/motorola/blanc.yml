@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: razr fold
+codenames: [blanc]
+aliases: [razr fold 2026]
+released: 2026
+soc: Qualcomm Snapdragon 8 Gen 5
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

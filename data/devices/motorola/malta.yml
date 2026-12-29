@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto e7
+codenames: [malta]
+aliases: [moto e(7), moto e7 power]
+released: 2020
+soc: MediaTek MT6762G Helio G25
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto e32
+codenames: [hawaii]
+aliases: [Lenovo K15]
+released: 2022
+soc: Unisoc T606
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

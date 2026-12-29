@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: edge 2023
+codenames: [aion]
+released: 2023
+soc: MediaTek Dimensity 7030
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

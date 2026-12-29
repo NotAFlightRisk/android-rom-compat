@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g41
+codenames: [corfu]
+aliases: [XT2167-2]
+released: 2022
+soc: MediaTek MT6769Z Helio G85
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

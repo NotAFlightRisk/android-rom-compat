@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto e30
+codenames: [cyprus]
+aliases: [XT2158-6]
+released: 2021
+soc: Unisoc T700
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

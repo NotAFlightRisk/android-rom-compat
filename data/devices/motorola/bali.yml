@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto e6 play
+codenames: [bali]
+aliases: [XT2029-1]
+released: 2019
+soc: MediaTek MT6739
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown
