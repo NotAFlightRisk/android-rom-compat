@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S7 FE (Wi-Fi)
+codenames: [gts7fewifi]
+aliases: [SM-T733]
+released: 2021
+soc: Qualcomm SM7325 Snapdragon 778G 5G
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S10 Lite (LTE/5G)
+codenames: [gts10lite]
+aliases: [SM-X406B, SM-X406N]
+released: 2025
+soc: Samsung Exynos 1380
+type: tablet
+hardware: [5g, cellular]
+bootloader:
+  unlock: unknown

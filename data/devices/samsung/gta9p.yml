@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A9+ (LTE/5G)
+codenames: [gta9p]
+aliases: [SM-X216B, SM-X216C, SM-X216N, SM-X216R, SM-X218B, SM-X218U]
+released: 2023
+soc: Qualcomm SM6375 Snapdragon 695
+type: tablet
+hardware: [5g, cellular]
+bootloader:
+  unlock: unknown

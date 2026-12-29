@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S10 Lite (Wi-Fi)
+codenames: [gts10litewifi]
+aliases: [SM-X400]
+released: 2025
+soc: Samsung Exynos 1380
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

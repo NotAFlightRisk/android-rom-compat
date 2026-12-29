@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S6 Lite 2022 (LTE)
+codenames: [gta4xlve]
+aliases: [SM-P619, SM-P619N]
+released: 2022
+soc: Qualcomm SM7125 Snapdragon 720G
+type: tablet
+hardware: [cellular]
+bootloader:
+  unlock: unknown

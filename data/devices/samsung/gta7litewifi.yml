@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A7 Lite (Wi-Fi)
+codenames: [gta7litewifi]
+aliases: [SM-T220]
+released: 2021
+soc: MediaTek MT8768T Helio P22T
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

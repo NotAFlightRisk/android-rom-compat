@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S6 Lite 2024 (LTE)
+codenames: [gta4xls]
+aliases: [SM-P625]
+released: 2024
+soc: Samsung Exynos 1280
+type: tablet
+hardware: [cellular]
+bootloader:
+  unlock: unknown

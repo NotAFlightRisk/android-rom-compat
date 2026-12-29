@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S7 FE (LTE/5G)
+codenames: [gts7xllite]
+aliases: [SM-T735, SM-T735C, SM-T735N, SM-T737, SM-T736B, SM-T736N, SM-T738U]
+released: 2021
+soc: Qualcomm SM7225 Snapdragon 750G 5G
+type: tablet
+hardware: [5g, cellular]
+bootloader:
+  unlock: unknown

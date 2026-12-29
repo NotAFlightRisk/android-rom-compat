@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A9+ (Wi-Fi)
+codenames: [gta9pwifi]
+aliases: [SM-X210, SM-X210R]
+released: 2023
+soc: Qualcomm SM6375 Snapdragon 695
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

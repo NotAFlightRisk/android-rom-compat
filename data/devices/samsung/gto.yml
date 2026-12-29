@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A 8.0 (2019) (LTE)
+codenames: [gto]
+aliases: [SM-T295, SM-T295C, SM-T295N, SM-T297]
+released: 2019
+soc: Qualcomm SDM429 Snapdragon 429
+type: tablet
+hardware: [cellular]
+bootloader:
+  unlock: unknown

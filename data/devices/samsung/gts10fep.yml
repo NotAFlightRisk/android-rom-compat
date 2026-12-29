@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S10 FE+ (LTE/5G)
+codenames: [gts10fep]
+aliases: [SM-X626B, SM-X626C, SM-X626N]
+released: 2025
+soc: Samsung Exynos 1580
+type: tablet
+hardware: [5g, cellular, esim, fingerprint]
+bootloader:
+  unlock: unknown

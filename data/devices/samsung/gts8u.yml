@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S8 Ultra (LTE/5G)
+codenames: [gts8u]
+aliases: [SM-X906B, SM-X906C, SM-X906N]
+released: 2022
+soc: Qualcomm SM8450 Snapdragon 8 Gen 1
+type: tablet
+hardware: [5g, cellular, fingerprint]
+bootloader:
+  unlock: unknown

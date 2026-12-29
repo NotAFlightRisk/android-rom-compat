@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A 10.1 (2019) (Wi-Fi)
+codenames: [gta3xlwifi]
+aliases: [SM-T510]
+released: 2019
+soc: Samsung Exynos 7904
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

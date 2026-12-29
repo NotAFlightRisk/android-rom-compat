@@ -346,25 +346,81 @@ devices:
   samsung/f62: { updates_until: 2024-02-22, security_until: 2024-02-22, source: https://endoflife.date/samsung-mobile }
   samsung/g0q: { updates_until: 2026-02-25, security_until: 2027-02-25, source: https://endoflife.date/samsung-mobile }
   samsung/g0s: { updates_until: 2026-02-25, security_until: 2027-02-25, source: https://endoflife.date/samsung-mobile }
+  samsung/gta11: { updates_until: 2032-09-29, security_until: 2032-09-29, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta11p: { updates_until: 2031-12-30, security_until: 2031-12-30, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta11pwifi: { updates_until: 2031-12-30, security_until: 2031-12-30, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta11wifi: { updates_until: 2032-09-29, security_until: 2032-09-29, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta3xl: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta3xlwifi: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gta4l: { updates_until: 2022-08-10, security_until: 2024-08-10, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gta4lwifi: { updates_until: 2022-08-10, security_until: 2024-08-10, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gta4xl: { updates_until: 2025-05-25, security_until: 2025-06-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta4xls: { updates_until: 2027-03-28, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gta4xlswifi: { updates_until: 2027-03-28, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta4xlve: { updates_until: 2025-05-25, security_until: 2025-06-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta4xlvewifi: { updates_until: 2025-05-25, security_until: 2025-06-04, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gta4xlwifi: { updates_until: 2025-05-25, security_until: 2025-06-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta7lite: { updates_until: 2024-05-27, security_until: 2025-06-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta7litewifi: { updates_until: 2024-05-27, security_until: 2025-06-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta8: { updates_until: 2025-01-17, security_until: 2026-02-21, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta8wifi: { updates_until: 2025-01-17, security_until: 2026-02-21, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta9: { updates_until: 2026-10-23, security_until: 2027-10-23, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta9p: { updates_until: 2026-10-23, security_until: 2027-10-23, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta9pwifi: { updates_until: 2026-10-23, security_until: 2027-10-23, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gta9wifi: { updates_until: 2026-10-23, security_until: 2027-10-23, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gtaxlwifi: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gtelwifiue: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gtesqltespr: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gto: { updates_until: ended, security_until: 2023-07-01, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gtowifi: { updates_until: ended, security_until: 2023-07-01, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts10fe: { updates_until: 2032-04-03, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts10fep: { updates_until: 2032-04-03, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts10fepwifi: { updates_until: 2032-04-03, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts10fewifi: { updates_until: 2032-04-03, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts10lite: { updates_until: 2032-09-04, security_until: 2032-09-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts10litewifi: { updates_until: 2032-09-04, security_until: 2032-09-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts10p: { updates_until: 2031-10-03, security_until: 2031-10-03, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts10pwifi: { updates_until: 2031-10-03, security_until: 2031-10-03, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts10u: { updates_until: 2031-10-03, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts10uwifi: { updates_until: 2031-10-03, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts11: { updates_until: 2032-09-04, security_until: 2032-09-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts11u: { updates_until: 2032-09-04, security_until: 2032-09-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts11uwifi: { updates_until: 2032-09-04, security_until: 2032-09-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts11wifi: { updates_until: 2032-09-04, security_until: 2032-09-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts12p: { updates_until: 2033-09-30, security_until: 2033-09-30, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts12pwifi: { updates_until: 2033-09-30, security_until: 2033-09-30, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts12u: { updates_until: 2033-09-30, security_until: 2033-09-30, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts12uwifi: { updates_until: 2033-09-30, security_until: 2033-09-30, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gts210ltexx: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gts210vewifi: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gts210wifi: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gts28vewifi: { updates_until: ended, security_until: ended, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gts4lv: { updates_until: 2021-04-01, security_until: 2023-04-01, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gts4lvwifi: { updates_until: 2021-04-01, security_until: 2023-04-01, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts6l: { updates_until: 2022-07-31, security_until: 2023-07-31, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts6lwifi: { updates_until: 2022-07-31, security_until: 2023-07-31, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts7fewifi: { updates_until: 2024-05-27, security_until: 2025-07-08, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gts7l: { updates_until: 2023-08-05, security_until: 2024-08-05, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gts7lwifi: { updates_until: 2023-08-05, security_until: 2024-08-05, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gts7xl: { updates_until: 2023-08-05, security_until: 2024-08-05, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts7xllite: { updates_until: 2024-05-27, security_until: 2025-07-08, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/gts7xlwifi: { updates_until: 2023-08-05, security_until: 2024-08-05, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts8: { updates_until: 2026-03-22, security_until: 2027-03-22, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts8p: { updates_until: 2026-04-14, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts8pwifi: { updates_until: 2026-04-14, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts8u: { updates_until: 2026-04-30, security_until: 2027-04-30, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts8uwifi: { updates_until: 2026-04-30, security_until: 2027-04-30, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts8wifi: { updates_until: 2026-03-22, security_until: 2027-03-22, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts9: { updates_until: 2027-08-11, security_until: 2028-08-11, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts9fe: { updates_until: 2027-10-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts9fep: { updates_until: 2027-10-04, security_until: 2028-10-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts9fepwifi: { updates_until: 2027-10-04, security_until: 2028-10-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts9fewifi: { updates_until: 2027-10-04, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts9p: { updates_until: 2027-08-11, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts9pwifi: { updates_until: 2027-08-11, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts9u: { updates_until: 2027-08-11, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts9uwifi: { updates_until: 2027-08-11, source: https://endoflife.date/samsung-galaxy-tab }
+  samsung/gts9wifi: { updates_until: 2027-08-11, security_until: 2028-08-11, source: https://endoflife.date/samsung-galaxy-tab }
   samsung/h8q: { updates_until: 2033-08-07, security_until: 2033-08-07, source: https://endoflife.date/samsung-mobile }
   samsung/hero2lte: { updates_until: ended, security_until: 2019-03-01, source: https://endoflife.date/samsung-mobile }
   samsung/herolte: { updates_until: ended, security_until: 2019-06-01, source: https://endoflife.date/samsung-mobile }
