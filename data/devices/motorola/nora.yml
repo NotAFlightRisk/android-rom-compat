@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto e5
+codenames: [nora, nora_8917, nora_8917_n]
+aliases: [moto e(5), XT1920DL]
+released: 2018
+soc: Qualcomm MSM8917 Snapdragon 425
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

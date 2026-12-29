@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g (2025)
+codenames: [kansas]
+aliases: [moto g 2025, XT2513V]
+released: 2025
+soc: MediaTek Dimensity 6300
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

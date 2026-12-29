@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g 5G (2022)
+codenames: [austin]
+released: 2022
+soc: MediaTek Dimensity 700
+hardware: [5g, cellular, fingerprint]
+bootloader:
+  unlock: unknown

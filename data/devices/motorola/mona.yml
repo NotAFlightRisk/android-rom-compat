@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g stylus 5G (2025)
+codenames: [mona]
+aliases: [moto g stylus (2025)]
+released: 2025
+soc: Qualcomm Snapdragon 6 Gen 3
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g stylus (2022)
+codenames: [milan]
+released: 2022
+soc: MediaTek MT6769H Helio G88
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

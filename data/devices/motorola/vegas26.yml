@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g power (2026)
+codenames: [vegas26]
+released: 2026
+soc: MediaTek Dimensity 6300
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

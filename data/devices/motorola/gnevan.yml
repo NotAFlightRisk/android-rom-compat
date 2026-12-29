@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g stylus (2023)
+codenames: [gnevan]
+released: 2023
+soc: MediaTek MT6769 Helio G85
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g power (2025)
+codenames: [vegas]
+aliases: [moto g power 5G (2025), XT2515-1]
+released: 2025
+soc: MediaTek Dimensity 6300
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown
