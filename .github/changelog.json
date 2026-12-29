@@ -1,6 +1,7 @@
 {
-  "commit": "3df3ce915bb2332a881f82a0d51a76ea97e5b3a5",
+  "commit": "4cd0b2a6efb5ab4c563b0290dce6432d3851e40e",
   "entries": [
+    {"date":"2026-12-29","commit":"4cd0b2a","pr":377,"type":"support","id":"motorola/rav","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-29","commit":"3df3ce9","pr":376,"type":"support","id":"google/blazer","rom":"derpfest","kind":"updated","fields":["status"],"status":"discontinued"},
     {"date":"2026-12-29","commit":"3df3ce9","pr":376,"type":"support","id":"google/frankel","rom":"derpfest","kind":"updated","fields":["status"],"status":"discontinued"},
     {"date":"2026-12-29","commit":"3df3ce9","pr":376,"type":"support","id":"google/mustang","rom":"derpfest","kind":"updated","fields":["status"],"status":"discontinued"},
