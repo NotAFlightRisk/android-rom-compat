@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S12+ (LTE/5G)
+codenames: [gts12p]
+aliases: [SM-X846B, SM-X846E, SM-X846N, SM-X848U]
+released: 2026
+soc: MediaTek Dimensity 9500
+type: tablet
+hardware: [5g, cellular, esim, fingerprint]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 9, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

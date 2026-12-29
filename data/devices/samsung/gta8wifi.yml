@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A8 (Wi-Fi)
+codenames: [gta8wifi]
+aliases: [SM-X200]
+released: 2021
+soc: Unisoc Tiger T618
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

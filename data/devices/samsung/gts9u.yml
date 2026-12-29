@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S9 Ultra (LTE/5G)
+codenames: [gts9u]
+aliases: [SM-X916B, SM-X916C, SM-X916N]
+released: 2023
+soc: Qualcomm SM8550-AC Snapdragon 8 Gen 2
+type: tablet
+hardware: [5g, cellular, esim, fingerprint]
+bootloader:
+  unlock: unknown

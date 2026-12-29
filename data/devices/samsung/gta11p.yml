@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A11+ (LTE/5G)
+codenames: [gta11p]
+aliases: [SM-X236B, SM-X236C, SM-X236N, SM-X238Q, SM-X238U, SM-X238U1]
+released: 2025
+soc: MediaTek Dimensity 7300
+type: tablet
+hardware: [5g, cellular, esim]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 8, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

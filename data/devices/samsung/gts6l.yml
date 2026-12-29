@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S6 (LTE)
+codenames: [gts6l]
+aliases: [SM-T865, SM-T865N, SM-T867, SM-T867R4, SM-T867U, SM-T867V]
+released: 2019
+soc: Qualcomm SM8150 Snapdragon 855
+type: tablet
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A11 (Wi-Fi)
+codenames: [gta11wifi]
+aliases: [SM-X130, SM-X133]
+released: 2025
+soc: MediaTek Helio G99
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

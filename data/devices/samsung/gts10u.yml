@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S10 Ultra (LTE/5G)
+codenames: [gts10u]
+aliases: [SM-X926B, SM-X926C, SM-X926N]
+released: 2024
+soc: MediaTek Dimensity 9300+
+type: tablet
+hardware: [5g, cellular, esim, fingerprint]
+bootloader:
+  unlock: unknown

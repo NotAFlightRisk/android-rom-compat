@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A8 (LTE)
+codenames: [gta8]
+aliases: [SM-X205, SM-X205C, SM-X205N, SM-X207]
+released: 2021
+soc: Unisoc Tiger T618
+type: tablet
+hardware: [cellular]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A 10.1 (2019) (LTE)
+codenames: [gta3xl]
+aliases: [SM-T515, SM-T515N, SM-T517, SM-T517P]
+released: 2019
+soc: Samsung Exynos 7904
+type: tablet
+hardware: [cellular]
+bootloader:
+  unlock: unknown

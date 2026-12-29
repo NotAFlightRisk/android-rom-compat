@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A11 (LTE)
+codenames: [gta11]
+aliases: [SM-X135F, SM-X135G, SM-X135N]
+released: 2025
+soc: MediaTek Helio G99
+type: tablet
+hardware: [cellular]
+bootloader:
+  unlock: unknown

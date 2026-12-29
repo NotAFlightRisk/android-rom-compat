@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S9 (LTE/5G)
+codenames: [gts9]
+aliases: [SM-X716B, SM-X716N]
+released: 2023
+soc: Qualcomm SM8550-AC Snapdragon 8 Gen 2
+type: tablet
+hardware: [5g, cellular, esim, fingerprint]
+bootloader:
+  unlock: unknown

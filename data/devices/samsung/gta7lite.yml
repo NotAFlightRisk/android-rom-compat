@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A7 Lite (LTE)
+codenames: [gta7lite]
+aliases: [SM-T225, SM-T225C, SM-T225N, SM-T227, SM-T227U]
+released: 2021
+soc: MediaTek MT8768T Helio P22T
+type: tablet
+hardware: [cellular]
+bootloader:
+  unlock: unknown

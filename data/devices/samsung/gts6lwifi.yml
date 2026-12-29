@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S6 (Wi-Fi)
+codenames: [gts6lwifi]
+aliases: [SM-T860]
+released: 2019
+soc: Qualcomm SM8150 Snapdragon 855
+type: tablet
+hardware: [fingerprint]
+bootloader:
+  unlock: unknown

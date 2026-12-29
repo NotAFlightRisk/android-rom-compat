@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S11 (Wi-Fi)
+codenames: [gts11wifi]
+aliases: [SM-X730]
+released: 2025
+soc: MediaTek Dimensity 9400+
+type: tablet
+hardware: [fingerprint]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 8, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

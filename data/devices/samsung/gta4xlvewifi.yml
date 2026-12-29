@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S6 Lite 2022 (Wi-Fi)
+codenames: [gta4xlvewifi]
+aliases: [SM-P613]
+released: 2022
+soc: Qualcomm SM7125 Snapdragon 720G
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

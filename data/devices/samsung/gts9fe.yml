@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S9 FE (LTE/5G)
+codenames: [gts9fe]
+aliases: [SM-X516B, SM-X516C, SM-X516N, SM-X518U]
+released: 2023
+soc: Samsung Exynos 1380
+type: tablet
+hardware: [5g, cellular, esim, fingerprint]
+bootloader:
+  unlock: unknown

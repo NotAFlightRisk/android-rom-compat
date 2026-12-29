@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S12+ (Wi-Fi)
+codenames: [gts12pwifi]
+aliases: [SM-X840]
+released: 2026
+soc: MediaTek Dimensity 9500
+type: tablet
+hardware: [fingerprint]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 9, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S10 Ultra (Wi-Fi)
+codenames: [gts10uwifi]
+aliases: [SM-X920]
+released: 2024
+soc: MediaTek Dimensity 9300+
+type: tablet
+hardware: [fingerprint]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A9 (LTE)
+codenames: [gta9]
+aliases: [SM-X115, SM-X115N, SM-X117, SM-X117U]
+released: 2023
+soc: MediaTek Helio G99
+type: tablet
+hardware: [cellular]
+bootloader:
+  unlock: unknown

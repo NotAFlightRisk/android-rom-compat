@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab A9 (Wi-Fi)
+codenames: [gta9wifi]
+aliases: [SM-X110]
+released: 2023
+soc: MediaTek Helio G99
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

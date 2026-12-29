@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Tab S9 FE (Wi-Fi)
+codenames: [gts9fewifi]
+aliases: [SM-X510]
+released: 2023
+soc: Samsung Exynos 1380
+type: tablet
+hardware: [fingerprint]
+bootloader:
+  unlock: unknown
