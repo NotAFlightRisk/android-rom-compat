@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Redmi 7
-codenames: [onclite]
+codenames: [onclite, onc]
 aliases: [Redmi Y3, M1810F6LG, M1810F6LH, M1810F6LI, M1810F6LE, M1810F6LT]
 released: 2019
 soc: Qualcomm SDM632 Snapdragon 632

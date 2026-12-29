@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: POCO X4 GT
-codenames: [xaga]
+codenames: [xaga, xagain, xagapro]
 aliases: [Redmi Note 11T Pro, Redmi Note 11T Pro+, Redmi K50i, 22041216G, 22041216C, 22041216UC, 22041216I]
 released: 2022
 soc: MediaTek Dimensity 8100
