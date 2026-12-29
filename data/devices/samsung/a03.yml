@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A03
+codenames: [a03]
+aliases: [SM-A035F, SM-A035G, SM-A035M]
+released: 2022
+soc: Unisoc T606
+hardware: [cellular]
+bootloader:
+  unlock: unknown

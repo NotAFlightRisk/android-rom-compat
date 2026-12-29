@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A03s
+codenames: [a03s]
+aliases: [SM-A037F, SM-A037G, SM-A037M]
+released: 2021
+soc: MediaTek Helio P35
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

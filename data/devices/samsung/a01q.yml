@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A01
+codenames: [a01q]
+aliases: [SM-A015F, SM-A015G, SM-A015M, SM-A015U, SM-A015U1]
+released: 2019
+soc: Qualcomm Snapdragon 439
+hardware: [cellular]
+bootloader:
+  unlock: unknown

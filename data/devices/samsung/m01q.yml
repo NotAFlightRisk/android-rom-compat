@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M01
+codenames: [m01q]
+aliases: [SM-M015F, SM-M015G]
+released: 2020
+soc: Qualcomm Snapdragon 439
+hardware: [cellular]
+bootloader:
+  unlock: unknown

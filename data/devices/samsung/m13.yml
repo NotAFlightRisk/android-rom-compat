@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M13
+codenames: [m13]
+aliases: [Galaxy F13, SM-M135F, SM-M135FU, SM-M135M, SM-E135F]
+released: 2022
+soc: Samsung Exynos 850
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

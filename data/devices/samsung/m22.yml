@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M22
+codenames: [m22]
+aliases: [SM-M225FV]
+released: 2021
+soc: MediaTek Helio G80
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

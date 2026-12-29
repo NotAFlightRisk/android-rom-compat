@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy F12
+codenames: [f12]
+aliases: [SM-F127G]
+released: 2021
+soc: Samsung Exynos 850
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

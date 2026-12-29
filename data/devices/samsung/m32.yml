@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M32
+codenames: [m32]
+aliases: [SM-M325F, SM-M325FV]
+released: 2021
+soc: MediaTek Helio G80
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

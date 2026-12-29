@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A03 Core
+codenames: [a3core]
+aliases: [SM-A032F, SM-A032M]
+released: 2021
+soc: Unisoc SC9863A
+hardware: [cellular]
+bootloader:
+  unlock: unknown

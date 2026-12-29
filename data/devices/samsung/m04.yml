@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M04
+codenames: [m04]
+aliases: [Galaxy F04, SM-M045F, SM-E045F]
+released: 2022
+soc: MediaTek Helio P35
+hardware: [cellular]
+bootloader:
+  unlock: unknown
