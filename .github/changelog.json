@@ -1,6 +1,10 @@
 {
-  "commit": "a5aea648dca44914607af8c2ac5cb10153ca695b",
+  "commit": "4f4d6de22487a1fe9a269a927dc3876ac44141f0",
   "entries": [
+    {"date":"2026-12-29","commit":"4f4d6de","pr":367,"type":"device","id":"fairphone/fp3","name":"3","kind":"updated","fields":["relock"]},
+    {"date":"2026-12-29","commit":"4f4d6de","pr":367,"type":"device","id":"fairphone/fp4","name":"4","kind":"updated","fields":["relock"]},
+    {"date":"2026-12-29","commit":"4f4d6de","pr":367,"type":"device","id":"fairphone/fp5","name":"5","kind":"updated","fields":["relock"]},
+    {"date":"2026-12-29","commit":"4f4d6de","pr":367,"type":"device","id":"fairphone/fp6","name":"Fairphone (Gen. 6)","kind":"updated","fields":["relock"]},
     {"date":"2026-12-29","commit":"a5aea64","pr":366,"type":"device","id":"samsung/a23xq","name":"Galaxy A23 5G","kind":"updated","fields":["hardware"]},
     {"date":"2026-12-29","commit":"a5aea64","pr":366,"type":"device","id":"samsung/gta11","name":"Galaxy Tab A11 (LTE)","kind":"added"},
     {"date":"2026-12-29","commit":"a5aea64","pr":366,"type":"device","id":"samsung/gta11p","name":"Galaxy Tab A11+ (LTE/5G)","kind":"added"},
