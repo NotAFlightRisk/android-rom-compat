@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g20
+codenames: [java]
+aliases: [moto g(20), XT2128-1, XT2128-2]
+released: 2021
+soc: Unisoc T700
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

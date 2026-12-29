@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g60s
+codenames: [lisbon]
+aliases: [moto g(60)s, XT2133-1, XT2133-2]
+released: 2021
+soc: MediaTek MT6785V/CD Helio G95
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

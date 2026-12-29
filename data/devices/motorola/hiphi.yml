@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: edge 30 pro
+codenames: [hiphi]
+aliases: [edge plus (2022), edge plus 5G UW (2022), XT2201-1]
+released: 2022
+soc: Qualcomm SM8450 Snapdragon 8 Gen 1
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

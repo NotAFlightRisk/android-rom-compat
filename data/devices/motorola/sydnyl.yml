@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g37
+codenames: [sydnyl]
+aliases: [moto g37 power, moto g47]
+released: 2026
+soc: MediaTek Dimensity 6300
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

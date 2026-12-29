@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto e13
+codenames: [sabahl]
+released: 2023
+soc: Unisoc T606
+hardware: [cellular]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: edge 2026
+codenames: [masera]
+released: 2026
+soc: MediaTek Dimensity 7450
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

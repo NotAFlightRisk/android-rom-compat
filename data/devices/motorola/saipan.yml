@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g50 5G
+codenames: [saipan]
+aliases: [moto g(50) 5G, XT2149-1]
+released: 2021
+soc: MediaTek Dimensity 700
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g67 power 5G
+codenames: [portov]
+aliases: [XT2533-4]
+released: 2025
+soc: Qualcomm Snapdragon 7s Gen 2
+hardware: [5g, cellular, fingerprint]
+bootloader:
+  unlock: unknown

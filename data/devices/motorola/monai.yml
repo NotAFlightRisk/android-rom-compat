@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: edge 60 stylus
+codenames: [monai]
+released: 2025
+soc: Qualcomm Snapdragon 7s Gen 2
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

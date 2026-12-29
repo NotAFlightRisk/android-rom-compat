@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: edge plus (2020)
+codenames: [burton]
+aliases: [XT2061-3]
+released: 2020
+soc: Qualcomm SM8250 Snapdragon 865
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

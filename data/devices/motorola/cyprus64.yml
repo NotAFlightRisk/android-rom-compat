@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto e40
+codenames: [cyprus64]
+aliases: [Lenovo K14 Plus]
+released: 2021
+soc: Unisoc T700
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

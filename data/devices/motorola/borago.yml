@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto e22i
+codenames: [borago]
+released: 2022
+soc: MediaTek MT6765V/CB Helio G37
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

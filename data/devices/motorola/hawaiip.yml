@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g22
+codenames: [hawaiip]
+aliases: [Lenovo K15 Plus, XT2231-1, XT2231-2, XT2231-5]
+released: 2022
+soc: MediaTek MT6765V/CB Helio G37
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

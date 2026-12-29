@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: edge 20 lite
+codenames: [kyoto]
+aliases: [edge 20 fusion, XT2139-1]
+released: 2021
+soc: MediaTek Dimensity 720 / MediaTek Dimensity 800U
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

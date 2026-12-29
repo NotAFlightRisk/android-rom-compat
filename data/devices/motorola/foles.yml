@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto z4
+codenames: [foles]
+released: 2019
+soc: Qualcomm SDM675 Snapdragon 675
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

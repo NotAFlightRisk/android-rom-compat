@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: razr 5G
+codenames: [smith]
+aliases: [razr (2020), XT2071-3, XT2071-4]
+released: 2020
+soc: Qualcomm SM7250 Snapdragon 765G 5G
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto e20
+codenames: [aruba]
+aliases: [Lenovo K14, XT2155-1, XT2155-3, XT2155-6]
+released: 2021
+soc: Unisoc T606
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

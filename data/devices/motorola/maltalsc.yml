@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto e7i power
+codenames: [maltalsc]
+aliases: [moto e(7i) power, Lenovo K13, XT2097-13]
+released: 2021
+soc: Unisoc SC9863A
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

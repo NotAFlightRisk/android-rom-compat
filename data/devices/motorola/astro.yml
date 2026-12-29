@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: one fusion
+codenames: [astro]
+aliases: [XT2073-2]
+released: 2020
+soc: Qualcomm SDM710 Snapdragon 710
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

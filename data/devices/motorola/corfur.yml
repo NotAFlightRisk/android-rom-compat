@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g71 5G
+codenames: [corfur]
+aliases: [XT2169-1, XT2169-2]
+released: 2022
+soc: Qualcomm SM6375 Snapdragon 695 5G
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

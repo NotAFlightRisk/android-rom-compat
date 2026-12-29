@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g8 power
+codenames: [sofiar]
+aliases: [moto g(8) power, XT2041-1, XT2041-3]
+released: 2020
+soc: Qualcomm SDM665 Snapdragon 665
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

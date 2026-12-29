@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g8 plus
+codenames: [doha, doha_n]
+aliases: [moto g(8) plus, one vision plus, XT2019-2]
+released: 2019
+soc: Qualcomm SDM665 Snapdragon 665
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
