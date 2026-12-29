@@ -19,6 +19,7 @@ links:
 features:
   wallet: { status: broken, inferred: true, note: "Google says tap-to-pay doesn't run on custom ROMs or unlocked bootloaders", source: https://support.google.com/wallet/answer/12200245 }
   push: { status: partial, inferred: true, note: 'Official builds ship without Google apps, add them yourself', source: https://github.com/crdroidandroid/rules-and-guidelines#software }
+  android_auto: { status: partial, inferred: true, note: "Needs Google apps added yourself, and the package crDroid hosts has it", source: https://github.com/nikgapps/config/blob/e1afb64f80aed3d7e701e18824a33dc5864d44b0/elite/16/crdroid-official/crdroid-official.config#L119 }
   integrity: { status: fails, note: "Doesn't pass by itself, you'd have to find a fingerprint and keybox for its built-in spoofing", source: https://github.com/crdroidandroid/issue_tracker/issues/1200#issuecomment-6548054987 }
   fingerprint: { status: working, inferred: true, note: Official builds have to support it, source: https://github.com/crdroidandroid/rules-and-guidelines#fingerprint }
   bluetooth_audio: { status: working, inferred: true, note: Official builds have to support every audio output stock did, source: https://github.com/crdroidandroid/rules-and-guidelines#audio }
