@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { latestBuild, parseWiki, withBuild } from '../../scripts/import/sources/lineageos.js';
+import { latestBuild, parseWiki, withBuild, withFiveG } from '../../scripts/import/sources/lineageos.js';
 
 const dir = 'tests/fixtures/feeds/lineageos-wiki';
 const entries = parseWiki(readdirSync(dir).map((file) => readFileSync(`${dir}/${file}`, 'utf8')));
@@ -105,4 +105,18 @@ test("a build's own Android beats the branch the wiki has moved to", () => {
   const latest = { version: '23.2', date: '2026-12-06' };
   assert.deepEqual(withBuild(row, latest), { ...row, android: 16, latest });
   assert.deepEqual(withBuild(row), row);
+});
+
+test("5G comes from iodéOS's table, but only on the same Android and only when it works", () => {
+  const row = { status: 'active', android: 17, features: { esim: 'working' } };
+  const iode = { status: 'active', android: 17, source: 'https://iode', features: { '5g': 'working' } };
+  const { features } = withFiveG(row, iode);
+  assert.equal(features.esim, 'working');
+  assert.equal(features['5g'].status, 'working');
+  assert.equal(features['5g'].inferred, true);
+  assert.equal(features['5g'].source, 'https://iode');
+  assert.equal(withFiveG(row, { ...iode, android: 16 }), row);
+  assert.equal(withFiveG(row, { ...iode, status: 'discontinued' }), row);
+  assert.equal(withFiveG(row, { ...iode, features: { '5g': { status: 'broken' } } }), row);
+  assert.equal(withFiveG(row, undefined), row);
 });

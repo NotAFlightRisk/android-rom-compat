@@ -1,4 +1,5 @@
 import { BROWSER_UA, androidOf, fetchMetadata, fetchText, mapLimit, patchOf } from '../fetch.js';
+import { fromRules, officialBuilds, wikiTexts } from '../lineage.js';
 import { upsertDevice, withoutBrand } from '../store.js';
 
 const SOURCE = 'https://iode.tech/iodeos-official-supported-devices/';
@@ -163,12 +164,13 @@ export default async function iodeos({ previous }) {
   );
   const found = entries.flatMap(({ brand, device, row, feed }) => {
     const key = upsertDevice(brand, device);
-    return key ? [{ key, row, feed }] : [];
+    return key ? [{ key, codename: device.codenames[0], row, feed }] : [];
   });
 
+  const builds = officialBuilds(wikiTexts());
   const failures = [];
   const devices = {};
-  await mapLimit(found, 6, async ({ key, row, feed }) => {
+  await mapLimit(found, 6, async ({ key, codename, row, feed }) => {
     let { latest, android } = previous[key] ?? {};
     try {
       const newest = feed && (await fetchLatest(feed));
@@ -180,14 +182,15 @@ export default async function iodeos({ previous }) {
     } catch (error) {
       failures.push(error.message);
     }
-    const { source, install, features, ...head } = row;
+    const { source, install, features: listed, ...head } = row;
+    const features = { ...fromRules(builds, codename, android), ...listed };
     devices[key] = {
       ...head,
       ...(android && { android }),
       ...(latest && { latest }),
       source,
       install,
-      ...(features && { features }),
+      ...(Object.keys(features).length && { features }),
     };
   });
 
