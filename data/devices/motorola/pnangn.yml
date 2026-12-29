@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g 5G (2023)
+codenames: [pnangn]
+released: 2023
+soc: Qualcomm Snapdragon 480+ 5G
+hardware: [5g, cellular, fingerprint]
+bootloader:
+  unlock: unknown

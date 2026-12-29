@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g stylus (2021)
+codenames: [minsk]
+aliases: [XT2115-1, XT2115DL]
+released: 2021
+soc: Qualcomm SDM678 Snapdragon 678
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

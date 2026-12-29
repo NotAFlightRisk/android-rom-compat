@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g stylus 5G (2024)
+codenames: [boston]
+aliases: [XT2419-1, XT2419-2]
+released: 2024
+soc: Qualcomm SM6450 Snapdragon 6 Gen 1
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

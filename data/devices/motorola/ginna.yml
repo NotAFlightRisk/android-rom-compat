@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto e (2020)
+codenames: [ginna]
+aliases: [XT2052DL]
+released: 2020
+soc: Qualcomm SDM632 Snapdragon 632
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

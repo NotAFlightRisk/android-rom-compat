@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g stylus
+codenames: [sofiap]
+aliases: [moto g stylus (2020), XT2043-4]
+released: 2020
+soc: Qualcomm SDM665 Snapdragon 665
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

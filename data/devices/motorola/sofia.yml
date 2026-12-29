@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g power
+codenames: [sofia]
+aliases: [moto g power (2020), XT2041DL]
+released: 2020
+soc: Qualcomm SDM665 Snapdragon 665
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

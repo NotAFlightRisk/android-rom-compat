@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: moto g power 5G (2024)
+codenames: [cancunn]
+aliases: [moto g power (2024)]
+released: 2024
+soc: MediaTek Dimensity 7020
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown
