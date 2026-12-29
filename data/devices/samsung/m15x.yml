@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M15 5G
+codenames: [m15x]
+aliases: [Galaxy F15 5G, Galaxy Wide7, SM-E156B, SM-M156B, SM-M156S, SM-M156B/DS]
+released: 2024
+soc: MediaTek Dimensity 6100+
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

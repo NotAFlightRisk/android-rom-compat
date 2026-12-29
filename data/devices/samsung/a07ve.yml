@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A07s
+codenames: [a07ve]
+aliases: [SM-A077F, SM-A077M, SM-A077F/DS, SM-A077M/DS]
+released: 2026
+soc: MediaTek Helio G99+
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 8 or newer, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

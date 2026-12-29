@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M56 5G
+codenames: [m56x]
+aliases: [Galaxy F56 5G, SM-E566B, SM-M566B]
+released: 2025
+soc: Samsung Exynos 1480
+hardware: [5g, cellular, fingerprint]
+bootloader:
+  unlock: unknown

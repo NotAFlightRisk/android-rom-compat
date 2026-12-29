@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M47 5G
+codenames: [m47xq]
+aliases: [Galaxy F70 Pro 5G, SM-E476B, SM-M476B, SM-M476B/DS]
+released: 2026
+soc: Qualcomm SM6475-AB Snapdragon 6 Gen 3
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 8.5, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

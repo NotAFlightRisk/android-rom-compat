@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M54 5G
+codenames: [m54x]
+aliases: [Galaxy F54 5G, SM-E546B, SM-M546B, SM-M546B/DS]
+released: 2023
+soc: Samsung Exynos 1380
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

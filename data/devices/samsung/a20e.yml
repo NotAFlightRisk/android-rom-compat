@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A20e
+codenames: [a20e]
+aliases: [Galaxy Jean2, SM-A202F, SM-A202K]
+released: 2019
+soc: Samsung Exynos 7884
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

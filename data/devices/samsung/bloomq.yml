@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Z Flip
+codenames: [bloomq]
+aliases: [SM-F7000, SM-F700F, SM-F700N, SM-F700U, SM-F700U1, SM-F700W, SM-F700F/DS, SM-F700U/DS, SM-F700U1/DS, SM-F700W/DS]
+released: 2020
+soc: Qualcomm SM8150-AC Snapdragon 855+
+hardware: [cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

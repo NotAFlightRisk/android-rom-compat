@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A06
+codenames: [a06]
+aliases: [SM-A065F, SM-A065M, SM-A065F/DS, SM-A065M/DS]
+released: 2024
+soc: MediaTek Helio G85
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

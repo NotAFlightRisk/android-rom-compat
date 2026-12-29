@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A07
+codenames: [a07]
+aliases: [Galaxy M07, Galaxy F07, SM-A075F, SM-A075M, SM-E075F, SM-M075F, SM-A075F/DS, SM-A075M/DS]
+released: 2025
+soc: MediaTek Helio G99
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

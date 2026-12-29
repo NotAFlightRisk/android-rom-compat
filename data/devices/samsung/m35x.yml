@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M35 5G
+codenames: [m35x]
+aliases: [SM-M356B, SM-M356B/DS]
+released: 2024
+soc: Samsung Exynos 1380
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

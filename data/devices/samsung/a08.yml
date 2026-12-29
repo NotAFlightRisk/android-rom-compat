@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A08
+codenames: [a08]
+aliases: [Galaxy M08, Galaxy F08, SM-A085F, SM-A085M, SM-E085F, SM-M085F, SM-A085F/DS]
+released: 2026
+soc: MediaTek Helio G99+
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 9, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

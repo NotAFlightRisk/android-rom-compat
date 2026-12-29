@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A11
+codenames: [a11q]
+aliases: [SM-A115A, SM-A115AP, SM-A115AZ, SM-A115F, SM-A115M, SM-A115U, SM-A115U1, SM-A115W, SM-S115DL, SM-A115F/DS, SM-A115M/DS]
+released: 2020
+soc: Qualcomm SDM450 Snapdragon 450
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

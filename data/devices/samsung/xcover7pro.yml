@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy XCover7 Pro
+codenames: [xcover7pro]
+aliases: [SM-G766B, SM-G766N, SM-G766U, SM-G766U1, SM-G766W, SM-G766B/DS]
+released: 2025
+soc: Qualcomm SM7635 Snapdragon 7s Gen 3
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M14 5G
+codenames: [m14x]
+aliases: [Galaxy F14 5G, SM-E146B, SM-M146B, SM-M146B/DS]
+released: 2023
+soc: Samsung Exynos 1330
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

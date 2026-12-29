@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A10s
+codenames: [a10s]
+aliases: [Galaxy M01s, SM-A107F, SM-A107M, SM-M017F]
+released: 2019
+soc: MediaTek MT6762 Helio P22
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

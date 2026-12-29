@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M16 5G
+codenames: [m16xm]
+aliases: [Galaxy F16 5G, SM-E166P, SM-M166P]
+released: 2025
+soc: MediaTek Dimensity 6300
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

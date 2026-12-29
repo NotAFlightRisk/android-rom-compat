@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A70s
+codenames: [a70s]
+aliases: [SM-A7070, SM-A707F]
+released: 2019
+soc: Qualcomm SM6150 Snapdragon 675
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
