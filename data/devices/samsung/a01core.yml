@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A01 Core
+codenames: [a01core]
+aliases: [Galaxy M01 Core, SM-A013F, SM-A013G, SM-A013M, SM-M013F]
+released: 2020
+soc: MediaTek MT6739
+hardware: [cellular]
+bootloader:
+  unlock: unknown

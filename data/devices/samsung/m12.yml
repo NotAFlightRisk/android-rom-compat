@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M12
+codenames: [m12]
+aliases: [SM-M127F, SM-M127G, SM-M127N]
+released: 2021
+soc: Samsung Exynos 850
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

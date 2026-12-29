@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A04e
+codenames: [a04e]
+aliases: [SM-A042F, SM-A042M]
+released: 2022
+soc: MediaTek Helio P35
+hardware: [cellular]
+bootloader:
+  unlock: unknown

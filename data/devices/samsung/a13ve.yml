@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A13 (SM-A137)
+codenames: [a13ve]
+aliases: [Galaxy A13 (Helio), SM-A137F]
+released: 2022
+soc: MediaTek Helio G80
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

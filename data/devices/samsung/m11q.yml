@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M11
+codenames: [m11q]
+aliases: [SM-M115F, SM-M115M]
+released: 2020
+soc: Qualcomm SDM450 Snapdragon 450
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
