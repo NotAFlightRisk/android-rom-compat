@@ -1,6 +1,7 @@
 {
-  "commit": "fa79ad0be22674cb0fbecffbe681021a95d6ef3d",
+  "commit": "1344d538f11c980f23163fbd1fc75ac919d26ed9",
   "entries": [
+    {"date":"2026-12-29","commit":"1344d53","pr":375,"type":"rom","id":"crdroid","name":"crDroid","kind":"updated","fields":["features.android_auto"]},
     {"date":"2026-12-29","commit":"fa79ad0","pr":374,"type":"support","id":"10-or/g","rom":"eos","kind":"updated","fields":["features.bluetooth_audio","features.fingerprint","features.nfc"]},
     {"date":"2026-12-29","commit":"fa79ad0","pr":374,"type":"support","id":"asus/sake","rom":"eos","kind":"updated","fields":["features.fingerprint","features.nfc","features.bluetooth_audio"]},
     {"date":"2026-12-29","commit":"fa79ad0","pr":374,"type":"support","id":"asus/x00td","rom":"eos","kind":"updated","fields":["features.bluetooth_audio","features.fingerprint","features.nfc"]},
