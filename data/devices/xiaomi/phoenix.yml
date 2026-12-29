@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Poco X2
-codenames: [phoenix]
+codenames: [phoenix, phoenixin]
 aliases: [Redmi K30]
 released: 2020
 soc: Qualcomm SM7150-AB Snapdragon 730G

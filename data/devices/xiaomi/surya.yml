@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: POCO X3 NFC
-codenames: [surya]
+codenames: [surya, karna]
 aliases: [M2007J20CG, M2007J20CI, M2007J20CT]
 released: 2020
 soc: Qualcomm SM7150-AC Snapdragon 732G
