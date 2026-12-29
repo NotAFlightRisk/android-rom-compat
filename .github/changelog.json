@@ -1,6 +1,15 @@
 {
-  "commit": "7f2c210d05a7cb553ad9897a10bcc374d0a16411",
+  "commit": "ef3ce09901ecdf5bcd6702df4803b231135ae68f",
   "entries": [
+    {"date":"2026-12-29","commit":"ef3ce09","pr":373,"type":"support","id":"samsung/beyond0lte","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-29","commit":"ef3ce09","pr":373,"type":"support","id":"samsung/beyond1lte","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-29","commit":"ef3ce09","pr":373,"type":"support","id":"samsung/beyond2lte","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-29","commit":"ef3ce09","pr":373,"type":"support","id":"samsung/beyondx","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-29","commit":"ef3ce09","pr":373,"type":"support","id":"samsung/d1","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-29","commit":"ef3ce09","pr":373,"type":"support","id":"samsung/d1x","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-29","commit":"ef3ce09","pr":373,"type":"support","id":"samsung/d2s","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-29","commit":"ef3ce09","pr":373,"type":"support","id":"samsung/d2x","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-29","commit":"ef3ce09","pr":373,"type":"support","id":"samsung/f62","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-29","commit":"7f2c210","pr":372,"type":"device","id":"samsung/a01core","name":"Galaxy A01 Core","kind":"added"},
     {"date":"2026-12-29","commit":"7f2c210","pr":372,"type":"device","id":"samsung/a01q","name":"Galaxy A01","kind":"added"},
     {"date":"2026-12-29","commit":"7f2c210","pr":372,"type":"device","id":"samsung/a02","name":"Galaxy A02","kind":"added"},
