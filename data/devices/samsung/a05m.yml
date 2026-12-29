@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A05
+codenames: [a05m]
+aliases: [Galaxy M05, Galaxy F05, SM-A055F, SM-A055M, SM-E055F, SM-M055F, SM-A055F/DS, SM-A055M/DS]
+released: 2023
+soc: MediaTek Helio G85
+hardware: [cellular]
+bootloader:
+  unlock: unknown

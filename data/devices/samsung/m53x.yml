@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M53 5G
+codenames: [m53x]
+aliases: [Galaxy Quantum3, SM-M536B, SM-M536S, SM-M536B/DS]
+released: 2022
+soc: MediaTek Dimensity 900
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

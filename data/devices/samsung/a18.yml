@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A18
+codenames: [a18]
+aliases: [SM-A185F, SM-A185N, SM-A185F/DS]
+released: 2026
+soc: Samsung Exynos 1610
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 9, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

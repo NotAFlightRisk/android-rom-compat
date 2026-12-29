@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A06 5G
+codenames: [a06x]
+aliases: [Galaxy M06 5G, Galaxy F06 5G, SM-A066B, SM-A066E, SM-A066M, SM-E066B, SM-M066B, SM-A066B/DS]
+released: 2025
+soc: MediaTek Dimensity 6300
+hardware: [5g, cellular, fingerprint]
+bootloader:
+  unlock: unknown

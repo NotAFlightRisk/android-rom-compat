@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy Z Flip 5G
+codenames: [bloomxq]
+aliases: [SM-F7070, SM-F707B, SM-F707N, SM-F707U, SM-F707U1, SM-F707W]
+released: 2020
+soc: Qualcomm SM8250-AB Snapdragon 865+
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A30s
+codenames: [a30s]
+aliases: [SM-A307FN, SM-A307G, SM-A307GN, SM-A307GT]
+released: 2019
+soc: Samsung Exynos 7904
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

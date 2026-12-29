@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M36 5G
+codenames: [m36x]
+aliases: [Galaxy F36 5G, Galaxy Jump4, SM-E366B, SM-M366K, SM-M366B, SM-M366B/DS]
+released: 2025
+soc: Samsung Exynos 1380
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

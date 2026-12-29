@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A20s
+codenames: [a20s]
+aliases: [SM-A2070, SM-A207F, SM-A207M]
+released: 2019
+soc: Qualcomm SDM450 Snapdragon 450
+hardware: [cellular, fingerprint]
+bootloader:
+  unlock: unknown

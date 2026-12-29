@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy XCover6 Pro
+codenames: [xcoverpro2]
+aliases: [SM-G736B, SM-G736U, SM-G736U1, SM-G736W, SM-G736B/DS]
+released: 2022
+soc: Qualcomm SM7325 Snapdragon 778G 5G
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

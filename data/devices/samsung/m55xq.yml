@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy M55 5G
+codenames: [m55xq]
+aliases: [Galaxy M55s 5G, Galaxy F55 5G, Galaxy C55 5G, SM-C5560, SM-E556B, SM-M556B, SM-M556E, SM-M558B, SM-M556B/DS]
+released: 2024
+soc: Qualcomm SM7450-AB Snapdragon 7 Gen 1
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

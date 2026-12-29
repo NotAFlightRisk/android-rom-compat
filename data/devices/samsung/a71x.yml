@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A71 5G
+codenames: [a71x]
+aliases: [Galaxy A Quantum, SM-A716S, SM-A7160, SM-A716B, SM-A716B/DS]
+released: 2020
+soc: Samsung Exynos 980
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

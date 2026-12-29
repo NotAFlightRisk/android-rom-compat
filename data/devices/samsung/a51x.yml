@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A51 5G
+codenames: [a51x]
+aliases: [SM-A5160, SM-A516B, SM-A516N, SM-A516U, SM-A516U1, SM-A516B/DS]
+released: 2020
+soc: Samsung Exynos 980
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

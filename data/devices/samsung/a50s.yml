@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A50s
+codenames: [a50s]
+aliases: [SM-A5070, SM-A507FN]
+released: 2019
+soc: Samsung Exynos 9611
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

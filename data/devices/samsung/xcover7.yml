@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy XCover7
+codenames: [xcover7]
+aliases: [SM-G556B, SM-G556B/DS]
+released: 2024
+soc: MediaTek Dimensity 6100+
+hardware: [5g, cellular, esim, nfc]
+bootloader:
+  unlock: unknown

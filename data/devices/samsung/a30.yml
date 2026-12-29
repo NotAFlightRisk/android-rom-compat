@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A30
+codenames: [a30]
+aliases: [SM-A305F, SM-A305FN, SM-A305G, SM-A305GN, SM-A305GT, SM-A305N, SM-A305YN]
+released: 2019
+soc: Samsung Exynos 7904
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
