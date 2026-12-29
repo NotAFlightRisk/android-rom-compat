@@ -8,4 +8,5 @@ bootloader:
   unlock: unknown
 relock:
   custom_key: yes
-  source: https://github.com/chenxiaolong/avbroot/issues/299#issuecomment-2161369977
+  notes: 'If you installed /e/OS 4.4.1 to 4.5.2, run "fastboot flashing get_unlock_ability" before locking it again. If it says 0, leave it unlocked, or it may lock for good.'
+  source: https://gitlab.e.foundation/e/os/android_vendor_eos/-/merge_requests/284
