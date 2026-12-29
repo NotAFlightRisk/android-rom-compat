@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 15, build: '4.4.2', checked: 2026-10-29, source: https://github.com/LineageOS/android_device_google_bonito/blob/9102be473e2c1d1ebefa1665bace015377bdd16a/bonito/proprietary-files-radio.txt#L79 }
+  esim: { status: broken, inferred: true, note: "An eSIM downloads but won't turn on, as its eSIM app is too old for this version of Android", android: 15, build: '4.6.1', checked: 2026-12-29, source: https://wiki.lineageos.org/quirks/esim/ }
