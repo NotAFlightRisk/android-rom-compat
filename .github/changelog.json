@@ -1,6 +1,11 @@
 {
-  "commit": "b76e0fb3a2ef2fca7826c3dce6f910f64a5f1b96",
+  "commit": "af940f6a421fdccb5f1a9860e234ad7f65596a91",
   "entries": [
+    {"date":"2026-12-30","commit":"af940f6","pr":388,"type":"device","id":"amazon/sunstone","name":"Fire Max 11","kind":"updated","fields":["aliases"]},
+    {"date":"2026-12-30","commit":"af940f6","pr":388,"type":"support","id":"amazon/quartz","rom":"stock","kind":"added"},
+    {"date":"2026-12-30","commit":"af940f6","pr":388,"type":"support","id":"amazon/raspite","rom":"stock","kind":"added"},
+    {"date":"2026-12-30","commit":"af940f6","pr":388,"type":"support","id":"amazon/sunstone","rom":"stock","kind":"added"},
+    {"date":"2026-12-30","commit":"af940f6","pr":388,"type":"support","id":"amazon/tungsten","rom":"stock","kind":"added"},
     {"date":"2026-12-30","commit":"b76e0fb","pr":387,"type":"support","id":"fairphone/fp4","rom":"calyxos","kind":"updated","fields":["features.5g"]},
     {"date":"2026-12-30","commit":"b76e0fb","pr":387,"type":"support","id":"fairphone/fp5","rom":"calyxos","kind":"updated","fields":["features.5g"]},
     {"date":"2026-12-30","commit":"b76e0fb","pr":387,"type":"support","id":"fairphone/fp6","rom":"calyxos","kind":"updated","fields":["features.5g"]},
