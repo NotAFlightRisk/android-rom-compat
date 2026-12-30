@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '2.7', checked: 2026-06-08, source: https://github.com/Sensei-Prjkt/android_device_xiaomi_rodin/blob/25b8d41023940c1719fb786f860f630886286a85/vendor.prop#L440 }

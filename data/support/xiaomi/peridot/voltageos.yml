@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '6.3', checked: 2026-11-14, source: https://github.com/VoltageOS-devices/device_xiaomi_peridot/blob/fcfb0600c97d2e938c0e8a986be88c428cdc390f/configs/props/odm.prop#L66 }

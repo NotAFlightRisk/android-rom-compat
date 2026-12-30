@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '11.9', checked: 2026-07-10, source: https://github.com/Evolution-X-Devices/device_google_laguna/blob/22248e4d99d37732fb49f501688446246c6553d3/vendor.prop#L176 }
   bluetooth_audio: { status: partial, note: "The phone freezes if a call comes in while Bluetooth is on, says Evolution X", android: 16, build: '11.9', checked: 2026-07-14, source: https://github.com/Evolution-X/OTA/blob/485042ed4415f148a9ec53f8d741996d52860356/changelogs/mustang.txt#L11 }

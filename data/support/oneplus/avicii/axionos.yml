@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: partial, note: "The app that handles 4G calls kept crashing for one owner on Jio in India", android: 16, build: '2.9', checked: 2026-12-25, source: https://github.com/AxionAOSP/issue_tracker/issues/460 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '2.9', checked: 2026-11-05, source: https://github.com/AxionAOSP-devices/android_device_oneplus_avicii/blob/5e941484e92632ead091c8973f0b13de21d9f0f1/configs/properties/vendor.prop#L256 }

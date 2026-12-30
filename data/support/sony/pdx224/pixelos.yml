@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '17.2', checked: 2026-12-28, source: https://github.com/PixelOS-Devices/android_device_sony_sm8450-common/blob/35ed3411e85ce152b97acd8fb556eb985ff06756/vendor.prop#L200 }

@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '13.1', checked: 2026-11-27, source: https://github.com/crdroidandroid/android_device_nothing_Spacewar/blob/8a17ff49aed5df27a5ab7846d878e8a6b016cff0/properties/vendor.prop#L238 }
   camera: { status: partial, note: "Nothing's camera app works, apart from portrait mode", android: 16, checked: 2025-12-30, source: https://github.com/crdroidandroid/android_vendor_crDroidOTA/blob/97a376ce16c8abb76074f1d635e4ee8d037cdc4b/Spacewar_changelog.txt }

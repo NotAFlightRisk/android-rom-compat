@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '11.11', checked: 2026-09-15, source: https://github.com/Evolution-X-Devices/device_google_gs101/blob/7da0b274fd6ad79147aa97b6e976cf510736329f/vendor.prop#L153 }

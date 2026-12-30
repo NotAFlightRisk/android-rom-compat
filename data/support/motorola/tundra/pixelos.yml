@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '17.0', checked: 2026-11-10, source: https://github.com/PixelOS-Devices/android_device_motorola_tundra/blob/f7655b01156da86c384b8dc75d94aaa89bbf9f63/props/system.prop#L63 }
