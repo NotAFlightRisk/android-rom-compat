@@ -168,6 +168,7 @@ test('the, work and 5G wrapped round a phone drop out too', () => {
   assert.deepEqual(names('does the pixel 7 support grapheneos'), ['Google Pixel 7']);
   assert.deepEqual(names('what roms work on pixel 7'), names('pixel 7'));
   assert.deepEqual(names('Samsung Galaxy S21 5G'), ['Samsung Galaxy S21']);
+  assert.deepEqual(names('Model number: SM-G991B'), ['Samsung Galaxy S21']);
 });
 
 test("a phone's whole name or alias finds it first, with or without 4G or 5G on the end", () => {
