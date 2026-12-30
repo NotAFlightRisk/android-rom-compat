@@ -2,3 +2,4 @@
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 16, build: '4.4.2', checked: 2026-10-28, source: https://github.com/LineageOS/android_device_google_raviole/blob/bb65efe2f3cd05e43cb66c3acca4556c01db01e0/oriole/proprietary-files.txt#L127 }
   vowifi: { status: working, note: "Checked in Canada", android: 16, checked: 2026-05-15, source: https://community.e.foundation/t/81844/1 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '4.5.1', checked: 2026-11-17, source: https://github.com/LineageOS/android_device_google_gs101/blob/51fa92a6d6bcc07c8ffcc17fb8b30e266f67f5db/device.mk#L78 }

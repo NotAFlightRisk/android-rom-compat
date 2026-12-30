@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 16, build: '4.3', checked: 2026-09-19, source: https://github.com/LineageOS/android_device_motorola_sm6375-common/blob/bd5689a1a3a43bb653bdd96a8ce7ca98853e6551/proprietary-files.txt#L843 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '4.5.1', checked: 2026-11-18, source: https://github.com/LineageOS/android_device_motorola_sm6375-common/blob/bd5689a1a3a43bb653bdd96a8ce7ca98853e6551/vendor.prop#L266 }

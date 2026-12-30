@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 15, build: '4.5.1', checked: 2026-11-19, source: https://github.com/LineageOS/android_device_samsung_sm7325-common/blob/7204b7d19612859df6133edee6aff41c9baa89be/vendor.prop#L202 }

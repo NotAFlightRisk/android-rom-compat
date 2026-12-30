@@ -2,3 +2,4 @@
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261017', checked: 2026-10-17, source: https://github.com/LineageOS/android_device_motorola_sm6375-common/blob/08b6b50ba78bfb545bd93314ce56e36936c7102a/proprietary-files.txt#L699 }
   vowifi: { status: working, note: "There's no Wi-Fi calling icon in the status bar", android: 17, build: '24.0-20261024', checked: 2026-10-25, source: https://github.com/LineageOS/issues/issues/928 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '24.0-20261226', checked: 2026-12-26, source: https://github.com/LineageOS/android_device_motorola_sm6375-common/blob/ea3f75db6a3e037ed4286c0890ffb433072e0540/vendor.prop#L265 }

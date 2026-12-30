@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 16, build: '4.3', checked: 2026-09-19, source: https://github.com/LineageOS/android_device_google_barbet/blob/ff714ade343f8206a3eccfba8d28e7d9d023012e/barbet/proprietary-files.txt#L123 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '4.5.1', checked: 2026-11-18, source: https://gitlab.e.foundation/e/devices/android_device_google_redbull/-/blob/624cb633d07c23873b5b6d45d1f4bbcf1e124ee0/device-common.mk#L514 }

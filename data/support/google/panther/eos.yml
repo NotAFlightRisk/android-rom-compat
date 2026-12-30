@@ -2,6 +2,7 @@
 features:
   volte: { status: working, note: "If your carrier supports it", android: 15, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1019 }
   vowifi: { status: working, note: "If your carrier supports it", android: 15, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1019 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 15, build: '4.5.2', checked: 2026-12-16, source: https://gitlab.e.foundation/e/devices/android_device_google_gs201/-/blob/412ac83b65795810aac32568fd8e6b30179d7b9c/device.mk#L133 }
   esim: { status: partial, note: "One owner's eSIM gets no mobile data, while their physical SIM is fine", android: 15, checked: 2026-12-20, source: https://gitlab.e.foundation/e/backlog/-/work_items/9098#note_1032867 }
   fingerprint: { status: working, android: 15, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1019 }
   nfc: { status: working, android: 15, build: '4.6-rc', checked: 2026-12-16, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1019 }

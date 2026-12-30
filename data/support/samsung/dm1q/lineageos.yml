@@ -2,3 +2,4 @@
 features:
   volte: { status: working, note: "Tested with calls both ways on the first SIM", android: 16, checked: 2026-09-27, source: https://github.com/LineageOS/android_device_samsung_sm8550-common/commit/d6c569cb766c5ba75e9a412c9ae5851e3ca2b317 }
   vowifi: { status: working, note: "An echo on speakerphone was fixed in September 2026", android: 16, checked: 2026-09-13, source: https://github.com/LineageOS/android_device_samsung_dm1q/commit/d5b927f9800b73f8b85f5daae8e8fa9cf28e9a67 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '24.0-20261224', checked: 2026-12-24, source: https://github.com/LineageOS/android_device_samsung_sm8550-common/blob/d7fa3c6bc2266081281c6b21c6d5225f4a544456/vendor.prop#L203 }

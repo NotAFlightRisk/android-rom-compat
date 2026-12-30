@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 14, build: '4.4.2', checked: 2026-10-29, source: https://github.com/LineageOS/android_device_xiaomi_sm8350-common/blob/299eb63dac9af6ca482eb16e81cfb238a20a0351/proprietary-files.txt#L321 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 14, build: '4.5.1', checked: 2026-11-19, source: https://github.com/LineageOS/android_device_xiaomi_sm8350-common/blob/299eb63dac9af6ca482eb16e81cfb238a20a0351/vendor.prop#L256 }

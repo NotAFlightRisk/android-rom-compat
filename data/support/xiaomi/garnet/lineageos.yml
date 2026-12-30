@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261125', checked: 2026-11-25, source: https://github.com/LineageOS/android_device_xiaomi_garnet/blob/0675e86a5edd4eaedb25538cbed16df2cfb39f97/proprietary-files.txt#L1751 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '24.0-20261223', checked: 2026-12-23, source: https://github.com/LineageOS/android_device_xiaomi_garnet/blob/0675e86a5edd4eaedb25538cbed16df2cfb39f97/props/system.prop#L14 }

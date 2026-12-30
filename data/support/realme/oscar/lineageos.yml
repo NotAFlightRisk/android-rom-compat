@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261102', checked: 2026-11-02, source: https://github.com/LineageOS/android_device_realme_sm6375-common/blob/636cfb9c1e0540777fed36400d38ed15831d44f3/proprietary-files.txt#L531 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '24.0-20261228', checked: 2026-12-28, source: https://github.com/LineageOS/android_device_realme_sm6375-common/blob/436cfd155a066eecec5e2b39b3b63ae1ddcae54d/vendor.prop#L203 }
   camera: { status: broken, note: "Only the front camera works, the rear ones aren't detected", android: 17, build: '24.0-20261221', checked: 2026-12-25, source: https://github.com/LineageOS/issues/issues/1158 }

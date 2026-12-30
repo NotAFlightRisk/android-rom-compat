@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, android: 16, build: '4.5', checked: 2026-11-06, source: https://gitlab.e.foundation/e/backlog/-/work_items/9747#note_984328 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '4.5.2', checked: 2026-12-16, source: https://gitlab.e.foundation/e/devices/android_device_oneplus_avicii/-/blob/5ad121809cebbf1aec0b030b3f07682e80926f8f/vendor.prop#L214 }
   bluetooth_audio: { status: working, note: "Needs 4.6 or newer, as alarms stuttered before it", android: 16, build: '4.6-rc', checked: 2026-12-14, source: https://gitlab.e.foundation/e/backlog/-/work_items/8836#note_1025336 }
   vowifi: { status: working, note: "If your carrier supports it", android: 16, build: '4.5.1', checked: 2026-12-10, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1009 }
   fingerprint: { status: working, android: 16, build: '4.5.1', checked: 2026-12-10, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1009 }
