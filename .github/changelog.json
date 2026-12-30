@@ -1,6 +1,8 @@
 {
-  "commit": "4b3967d5b9a47b6ef94e2551086720f6852b0fe3",
+  "commit": "8f32ee9648dd9400ace962205ce7e567200c787f",
   "entries": [
+    {"date":"2026-12-30","commit":"8f32ee9","pr":391,"type":"brand","id":"lenovo","name":"Lenovo","kind":"updated","fields":["bootloader"]},
+    {"date":"2026-12-30","commit":"8f32ee9","pr":391,"type":"brand","id":"oppo","name":"OPPO","kind":"updated","fields":["bootloader"]},
     {"date":"2026-12-30","commit":"4b3967d","pr":390,"type":"support","id":"fairphone/fp4","rom":"calyxos","kind":"updated","fields":["features.fingerprint"]},
     {"date":"2026-12-30","commit":"4b3967d","pr":390,"type":"support","id":"fairphone/fp5","rom":"calyxos","kind":"updated","fields":["features.fingerprint"]},
     {"date":"2026-12-30","commit":"4b3967d","pr":390,"type":"support","id":"itel/s666ln","rom":"axionos","kind":"updated","fields":["features.fingerprint"]},
