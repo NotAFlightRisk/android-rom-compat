@@ -49,6 +49,13 @@ const withoutIms = (codename, note) => ({
   source: `${WIKI}/${codename}/`,
 });
 
+const withoutEsim = (codename) => ({
+  status: 'broken',
+  inferred: true,
+  note: "Comes from LineageOS, which can't add or switch eSIMs on this phone",
+  source: `${WIKI}/${codename}/`,
+});
+
 /** What LineageOS says about a phone, for a ROM built from its code on the same Android */
 export function fromRules(builds, codename, android) {
   const build = builds.get(codename.toLowerCase());
@@ -64,5 +71,6 @@ export function fromRules(builds, codename, android) {
       ),
       vowifi: withoutIms(build.codename, 'Wi-Fi calling'),
     }),
+    ...(build.quirks.includes('esim') && { esim: withoutEsim(build.codename) }),
   };
 }

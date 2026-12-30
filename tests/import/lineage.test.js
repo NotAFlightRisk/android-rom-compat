@@ -7,6 +7,7 @@ const builds = officialBuilds([
   'codename: rtwo\nvariant: 1\nversions: [21]',
   'codename: rtwo\nvariant: 2\nversions: [23.0]\nquirks: [nfc]',
   'codename: RMX3031\nversions: [22.2]\nquirks: [ims]',
+  'codename: x1s\nversions: [23.2]\nquirks: [esim]',
 ]);
 
 test('every variant of a codename counts, in Android versions', () => {
@@ -41,4 +42,13 @@ test("calls are out where the wiki says LineageOS has no IMS, on the Android it'
     assert.equal(cell.source, 'https://wiki.lineageos.org/devices/RMX3031/');
   }
   assert.deepEqual(fromRules(builds, 'rmx3031', 16), {});
+});
+
+test("eSIM is out where the wiki says LineageOS can't add one", () => {
+  const { esim, volte } = fromRules(builds, 'x1s', 16);
+  assert.equal(esim.status, 'broken');
+  assert.equal(esim.inferred, true);
+  assert.equal(esim.source, 'https://wiki.lineageos.org/devices/x1s/');
+  assert.equal(volte, undefined);
+  assert.deepEqual(fromRules(builds, 'x1s', 15), {});
 });
