@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Xperia XZ
+codenames: [kagura]
+aliases: [F8331, F8332]
+released: 2016
+soc: Qualcomm MSM8996 Snapdragon 820
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

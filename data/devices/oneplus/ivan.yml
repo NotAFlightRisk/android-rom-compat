@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Nord CE 2 5G
+codenames: [ivan]
+aliases: [Nord CE 2, IV2201]
+released: 2022
+soc: MediaTek Dimensity 900
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: 10R
+codenames: [pickle]
+aliases: [OnePlus 10R 5G, OnePlus Ace, CPH2411, CPH2423, PGKM10]
+released: 2022
+soc: MediaTek Dimensity 8100-Max
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

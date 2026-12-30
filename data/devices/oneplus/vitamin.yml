@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Nord 3 5G
+codenames: [vitamin]
+aliases: [Nord 3, Ace 2V, CPH2491, CPH2493, PHP110]
+released: 2023
+soc: MediaTek Dimensity 9000
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
