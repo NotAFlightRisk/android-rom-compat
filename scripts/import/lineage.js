@@ -4,6 +4,7 @@ import { parse } from 'yaml';
 import { clone } from './fetch.js';
 
 const RULES = 'https://github.com/LineageOS/charter/blob/main/device-support-requirements.md';
+const WIKI = 'https://wiki.lineageos.org/devices';
 
 let texts;
 
@@ -26,7 +27,7 @@ export function officialBuilds(files) {
   const builds = new Map();
   for (const { codename, versions = [], quirks = [] } of files.map((text) => parse(text))) {
     const key = String(codename).toLowerCase();
-    const known = builds.get(key) ?? { android: [], quirks: [] };
+    const known = builds.get(key) ?? { codename, android: [], quirks: [] };
     known.android.push(...versions.map(androidOf));
     known.quirks.push(...quirks);
     builds.set(key, known);
@@ -41,7 +42,14 @@ const covered = (note, section) => ({
   source: `${RULES}#${section}`,
 });
 
-/** What LineageOS's rules cover on a ROM built from its code, where it builds that phone too */
+const withoutIms = (codename, note) => ({
+  status: 'broken',
+  inferred: true,
+  note: `Comes from LineageOS, which has no IMS here, so no ${note}`,
+  source: `${WIKI}/${codename}/`,
+});
+
+/** What LineageOS says about a phone, for a ROM built from its code on the same Android */
 export function fromRules(builds, codename, android) {
   const build = builds.get(codename.toLowerCase());
   if (!build?.android.includes(android)) return {};
@@ -49,5 +57,12 @@ export function fromRules(builds, codename, android) {
     fingerprint: covered('on phones that came with Android 6 or later', 'fingerprint-sensor'),
     ...(!build.quirks.includes('nfc') && { nfc: covered('wherever stock did', 'nfc') }),
     bluetooth_audio: covered("wherever stock did, though aptX isn't guaranteed", 'audio'),
+    ...(build.quirks.includes('ims') && {
+      volte: withoutIms(
+        build.codename,
+        '4G calls, and whether you can call at all depends on your carrier',
+      ),
+      vowifi: withoutIms(build.codename, 'Wi-Fi calling'),
+    }),
   };
 }
