@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '4.3', checked: 2026-12-12, source: https://github.com/Infinity-X-Devices/device_xiaomi_onyx/blob/11ece775d18fc093175191a7cb22c4c4ee5354cb/properties/odm.prop#L111 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '4.3', checked: 2026-12-12, source: https://github.com/Infinity-X-Devices/device_xiaomi_onyx/blob/338570a91686e60057a688a4daaedc06d5308b08/device.mk#L214 }

@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '11.10', checked: 2026-08-09, source: https://github.com/Evolution-X-Devices/device_oneplus_benz/blob/6c0775723706d23e0cdffe793e77cdb716fd7754/vendor.prop#L174 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 16, build: '11.10', checked: 2026-08-09, source: https://github.com/Evolution-X-Devices/device_oneplus_benz/blob/6c0775723706d23e0cdffe793e77cdb716fd7754/device.mk#L156 }

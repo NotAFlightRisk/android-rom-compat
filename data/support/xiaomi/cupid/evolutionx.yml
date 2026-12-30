@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '11.5.3', checked: 2026-02-22, source: https://github.com/Evolution-X-Devices/device_xiaomi_sm8450-common/blob/aab9c9b56255e95ec1048bf5327131daad9d23dd/properties/vendor.prop#L186 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 16, build: '11.5.3', checked: 2026-02-22, source: https://github.com/Evolution-X-Devices/device_xiaomi_sm8450-common/blob/e02aeb9bff93b9fd40825d280adb0fc2823ed8b2/common.mk#L151 }

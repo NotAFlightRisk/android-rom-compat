@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '2.9', checked: 2026-10-29, source: https://github.com/PaddleDroid/android_device_nothing_Pong/blob/10de1885664aa9dcf648ddeae21a8cdb864cdb9d/system_ext.prop#L72 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 16, build: '2.9', checked: 2026-10-29, source: https://github.com/PaddleDroid/android_device_nothing_Pong/blob/9851558768630d78dbc226ca19d98e33ba45f521/device.mk#L180 }

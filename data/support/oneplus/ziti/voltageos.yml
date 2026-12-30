@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '6.4', checked: 2026-12-23, source: https://github.com/VoltageOS-devices/device_oneplus_sm8350-common/blob/d0439e5087d044926495b1c6497c28fc01ac6e65/vendor.prop#L157 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '6.4', checked: 2026-12-23, source: https://github.com/VoltageOS-devices/device_oneplus_sm8350-common/blob/d0439e5087d044926495b1c6497c28fc01ac6e65/common.mk#L141 }

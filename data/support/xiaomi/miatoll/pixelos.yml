@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '17.2', checked: 2026-12-25, source: https://github.com/PixelOS-Devices/android_device_xiaomi_miatoll/blob/7496dc428878cf1e4ab341e8dd668da043dc2f43/device.mk#L233 }

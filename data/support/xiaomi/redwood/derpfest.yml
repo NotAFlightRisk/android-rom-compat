@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, checked: 2026-12-10, source: https://github.com/DerpFest-Devices/device_xiaomi_redwood/blob/4669030a3c7f1c714b09f3efb530d2618dec1068/configs/props/vendor.prop#L254 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, checked: 2026-12-10, source: https://github.com/DerpFest-Devices/device_xiaomi_redwood/blob/4669030a3c7f1c714b09f3efb530d2618dec1068/device.mk#L198 }

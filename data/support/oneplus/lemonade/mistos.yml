@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '5.2', checked: 2026-12-05, source: https://github.com/MistOS-Devices/device_oneplus_sm8350-common/blob/98efce6d1e71d60aa545b2d56e2ae66636b4ee8b/vendor.prop#L209 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '5.2', checked: 2026-12-05, source: https://github.com/MistOS-Devices/device_oneplus_sm8350-common/blob/e0ab10fdeed44c71ac04d603ddc74237ebb47c0e/common.mk#L169 }

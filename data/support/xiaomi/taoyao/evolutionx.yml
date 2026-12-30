@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '12.5', checked: 2026-12-22, source: https://github.com/Evolution-X-Devices/device_xiaomi_taoyao/blob/5acdf34df36a7fac0973825f2de1622853063a39/properties/vendor.prop#L281 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '12.5', checked: 2026-12-22, source: https://github.com/Evolution-X-Devices/device_xiaomi_taoyao/blob/5acdf34df36a7fac0973825f2de1622853063a39/device.mk#L210 }

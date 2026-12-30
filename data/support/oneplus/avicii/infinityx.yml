@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '4.3', checked: 2026-12-05, source: https://github.com/Infinity-X-Devices/device_oneplus_avicii/blob/be20a33ed7a9a7a658ff5ad13c8322f05e0e13e3/configs/properties/vendor.prop#L258 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '4.3', checked: 2026-12-05, source: https://github.com/Infinity-X-Devices/device_oneplus_avicii/blob/0eaa4cc430286a84e1cae51753bef9ee76c5237b/device.mk#L191 }

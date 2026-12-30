@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '17.2', checked: 2026-12-25, source: https://github.com/PixelOS-Devices/android_device_xiaomi_sm6150-common/blob/697c62b92418c0af9c65850a01ef0300ffdabe79/sm6150.mk#L155 }
   bluetooth_audio: { status: partial, note: 'Music plays, but alarms and ringtones are silent while Bluetooth headphones are connected', android: 17, build: '17.0-20261208', checked: 2026-12-15, source: https://github.com/PixelOS-AOSP/official_devices/issues/97 }

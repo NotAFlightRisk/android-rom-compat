@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 16, build: '11.6.3', checked: 2026-04-19, source: https://github.com/Evolution-X-Devices/device_xiaomi_sm6225-common/blob/9e40817f234587514547a05a0b6fad7a1a1802f0/common.mk#L220 }

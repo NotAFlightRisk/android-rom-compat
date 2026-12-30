@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 16, build: '4.7', checked: 2026-10-08, source: https://github.com/AlphaDroid-devices/device_xiaomi_sm6150-common/blob/6a22c0df254bbda1bdc2d2067440e4a54f22acaa/sm6150.mk#L149 }

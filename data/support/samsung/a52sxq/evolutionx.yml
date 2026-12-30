@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '12.4', checked: 2026-11-29, source: https://github.com/Evolution-X-Devices/device_samsung_sm7325-common/blob/2ed78fba93426497e5e3b2ef62c1d2470407d5ea/vendor.prop#L162 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '12.4', checked: 2026-11-29, source: https://github.com/Evolution-X-Devices/device_samsung_sm7325-common/blob/3df9cf71348a20a29c753c938d271bd0486097fb/common.mk#L285 }
