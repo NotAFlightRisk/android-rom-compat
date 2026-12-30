@@ -20,6 +20,7 @@ const XIAOMI = 'https://trust.mi.com/bff/psti/phone/online';
 const XIAOMI_PAGE = 'https://trust.mi.com/misrc/updates/detail?tab=phone';
 const ONEPLUS = 'https://www.oneplus.com/uk/psti';
 const ASUS = 'https://www.asus.com/support/faq/1056885/';
+const AMAZON = 'https://www.amazon.com/gp/help/customer/display.html?nodeId=G3YFLQ5Z33MZA6FT';
 const LG_NOTICE =
   'https://www.lg.com/us/support/announcements-detail/notice-on-termination-of-services-of-lg-electronics-mobile-phone-software-upgrade-update-center-and-lg-bridge-USNTC20250410200140';
 
@@ -118,6 +119,21 @@ export function asusReleases(html) {
     label: label.trim(),
     row: { security_until: `${year}-12-31`, source: ASUS },
   }));
+}
+
+/** Amazon's table groups its tablets by the date they're all supported until */
+export function amazonReleases(html) {
+  const text = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  const groups = text.matchAll(/((?:Fire [^,]+, \d{4} Release )+)(\d+) (\w+), (\d{4})/g);
+  return [...groups].flatMap(([, tablets, day, month, year]) => {
+    const security_until = monthOf(month, year).replace(/01$/, day.padStart(2, '0'));
+    const names = tablets.matchAll(/(Fire (?:HD |Max )?\d+(?: \w+)*) Generation \d+, (\d{4})/g);
+    return [...names].map(([, name, released]) => ({
+      brand: 'amazon',
+      label: `${name} (${released})`,
+      row: { security_until, source: AMAZON },
+    }));
+  });
 }
 
 /** The JSON object starting at a given index, found by counting braces outside strings */
@@ -225,7 +241,7 @@ export function fromCalyxos(devices, rows, ends) {
 }
 
 export default async function stock({ previous = {} } = {}) {
-  const brands = new Set([...Object.values(products), 'xiaomi', 'lg', 'asus']);
+  const brands = new Set([...Object.values(products), 'xiaomi', 'lg', 'asus', 'amazon']);
   const devices = loadData(DATA).devices.filter(({ brand }) => brands.has(brand));
 
   const releases = [];
@@ -260,6 +276,11 @@ export default async function stock({ previous = {} } = {}) {
     .catch(() => []);
   if (!asus.length) lost('asus.com', ASUS);
   releases.push(...asus);
+  const amazon = await fetchText(AMAZON)
+    .then(amazonReleases)
+    .catch(() => []);
+  if (!amazon.length) lost('amazon.com', AMAZON);
+  releases.push(...amazon);
   for (const page of motorolaPages) {
     const found = await fetchText(page.replace(/(\/web\/\d+)\//, '$1id_/'))
       .then((html) => motorolaReleases(html, page))
