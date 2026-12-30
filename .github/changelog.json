@@ -1,6 +1,10 @@
 {
-  "commit": "af940f6a421fdccb5f1a9860e234ad7f65596a91",
+  "commit": "aa446748036029b7bcc8ba63e7751dc54129a93b",
   "entries": [
+    {"date":"2026-12-30","commit":"aa44674","pr":389,"type":"brand","id":"realme","name":"Realme","kind":"updated","fields":["bootloader"]},
+    {"date":"2026-12-30","commit":"aa44674","pr":389,"type":"device","id":"ayn/odin2thor","name":"Thor","kind":"updated","fields":["bootloader"]},
+    {"date":"2026-12-30","commit":"aa44674","pr":389,"type":"device","id":"realme/rmx1801","name":"2 Pro","kind":"updated","fields":["bootloader"]},
+    {"date":"2026-12-30","commit":"aa44674","pr":389,"type":"device","id":"realme/rmx1851","name":"3 Pro","kind":"updated","fields":["bootloader"]},
     {"date":"2026-12-30","commit":"af940f6","pr":388,"type":"device","id":"amazon/sunstone","name":"Fire Max 11","kind":"updated","fields":["aliases"]},
     {"date":"2026-12-30","commit":"af940f6","pr":388,"type":"support","id":"amazon/quartz","rom":"stock","kind":"added"},
     {"date":"2026-12-30","commit":"af940f6","pr":388,"type":"support","id":"amazon/raspite","rom":"stock","kind":"added"},
