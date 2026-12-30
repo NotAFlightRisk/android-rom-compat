@@ -93,6 +93,9 @@
   name: Razer
 - key: realme
   name: Realme
+  bootloader:
+    notes: Phones bought in China unlock with realme's Deep Testing app, which takes a limited number of people a month while a model still gets updates. LineageOS says phones sold elsewhere can't.
+    source: https://wiki.lineageos.org/devices/pista/install/
 - key: retroid-pocket
   name: Retroid Pocket
 - key: samsung
