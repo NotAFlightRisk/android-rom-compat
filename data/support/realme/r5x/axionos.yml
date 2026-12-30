@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 16, build: '2.7', checked: 2026-06-09, source: https://github.com/amritorock/android_device_realme_r5x/blob/ce1fd6c8dcbd935061605f1a30d59293e4e770d0/device.mk#L127 }

@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '2.9', checked: 2026-10-28, source: https://github.com/moto-fogos/android_device_motorola_fogos/blob/1e29c5a32605659918c94adc66466d8856102b5e/props/vendor.prop#L284 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 16, build: '2.9', checked: 2026-10-28, source: https://github.com/moto-fogos/android_device_motorola_fogos/blob/1e29c5a32605659918c94adc66466d8856102b5e/device.mk#L273 }

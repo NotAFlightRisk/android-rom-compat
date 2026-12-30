@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '9', checked: 2026-12-12, source: https://github.com/RisingOS-Revived-devices/device_xiaomi_munch/blob/9c1e61d04f7ad466e68aeb098cbd65346053e31f/properties/vendor.prop#L290 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '9', checked: 2026-12-12, source: https://github.com/RisingOS-Revived-devices/device_xiaomi_munch/blob/9c1e61d04f7ad466e68aeb098cbd65346053e31f/device.mk#L203 }

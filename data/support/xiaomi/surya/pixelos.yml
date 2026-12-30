@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '17.0', checked: 2026-10-28, source: https://github.com/PixelOS-Devices/android_device_xiaomi_surya/blob/987bc93dbd20c73b4c44a52e6865f6e1135d9055/device.mk#L161 }

@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '17.0', checked: 2026-11-14, source: https://github.com/PixelOS-Devices/android_device_realme_nemo/blob/df527316d72577023c6951708bb3d939af0e9331/device.mk#L186 }

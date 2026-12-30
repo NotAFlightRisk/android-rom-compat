@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '17.0', checked: 2026-11-14, source: https://github.com/PixelOS-Devices/android_device_motorola_cancunf/blob/2cc92e9de1aa3e0d58e62ecdbbcd391be1e2d598/configs/properties/product.prop#L30 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '17.0', checked: 2026-11-14, source: https://github.com/PixelOS-Devices/android_device_motorola_cancunf/blob/f09fdec391b6f0b8e6d1f4a98ad36657a2c99ae2/device.mk#L316 }

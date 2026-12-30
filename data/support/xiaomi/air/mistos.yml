@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '5.2', checked: 2026-12-05, source: https://github.com/MistOS-Devices/android_device_xiaomi_air/blob/b874e0ed486a9314e917a1f0364d225c7818b1b5/properties/vendor.prop#L225 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '5.2', checked: 2026-12-05, source: https://github.com/MistOS-Devices/android_device_xiaomi_air/blob/9c0fef42dfcaeb85ca7b60af5f344dadb11f243d/device.mk#L134 }

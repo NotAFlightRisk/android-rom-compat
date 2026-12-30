@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '9', checked: 2026-12-13, source: https://github.com/RisingOS-Revived-devices/device_xiaomi_sunny/blob/b46e35711ca8ed2785f3d0968a36ffc4cc73787a/device.mk#L226 }

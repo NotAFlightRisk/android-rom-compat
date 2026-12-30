@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 16, build: '2.7', checked: 2026-07-08, source: https://github.com/KimelaZX/device_itel_S666LN/blob/c269b4f5e4a7140e934a81606850e8bd96ab7035/device.mk#L355 }

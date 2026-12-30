@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '12.4', checked: 2026-11-21, source: https://github.com/Evolution-X-Devices/device_motorola_sm6375-common/blob/bf6a379fa774fa57049374fa73bac991c9256bf0/vendor.prop#L265 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '12.4', checked: 2026-11-21, source: https://github.com/Evolution-X-Devices/device_motorola_sm6375-common/blob/7a3abf0c7f7620b6735dfce0ac381e840bebd088/common.mk#L222 }

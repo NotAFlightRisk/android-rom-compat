@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '8.0.6.20', checked: 2026-12-08, source: https://github.com/CalyxOS/device_fairphone_FP5/blob/42ca9f8182cf9ae1ad0466f5ba907a4ca604d9f8/vendor.prop#L173 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '8.0.6.20', checked: 2026-12-08, source: https://github.com/CalyxOS/device_fairphone_FP5/blob/7c6f5d8ddea3a655ed2c6dcea402eb740c74bd4d/device.mk#L144 }

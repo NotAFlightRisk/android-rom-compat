@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 16, build: '2.9', checked: 2026-10-31, source: https://github.com/AxionAOSP-devices/android_device_xiaomi_violet/blob/61103fbf35c50051b8b4fea19a735d028de83b20/device.mk#L168 }

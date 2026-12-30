@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 16, build: '2.9', checked: 2026-11-30, source: https://github.com/Saikrishna1504/device_redmi_begonia/blob/6359b609a4fbf23d7d8845485dd42cddacdde990/device.mk#L194 }

@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '11.6.2', checked: 2026-04-04, source: https://github.com/Evolution-X-Devices/device_oneplus_sm8250-common/blob/95c338d3bc02c9b92d5586c155feb132a2f8e058/vendor.prop#L221 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 16, build: '11.6.2', checked: 2026-04-04, source: https://github.com/Evolution-X-Devices/device_oneplus_sm8250-common/blob/95c338d3bc02c9b92d5586c155feb132a2f8e058/common.mk#L153 }

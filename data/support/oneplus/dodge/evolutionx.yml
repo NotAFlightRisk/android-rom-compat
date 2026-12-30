@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '12.5', checked: 2026-12-09, source: https://github.com/Evolution-X-Devices/device_oneplus_sm8750-common/blob/c6b9b30295de819a29720526cc8f3158fe588664/properties/vendor.prop#L236 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '12.5', checked: 2026-12-09, source: https://github.com/Evolution-X-Devices/device_oneplus_sm8750-common/blob/4578b49224dd35eb72b9bbc57df4dd19f3f94b68/common.mk#L206 }

@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '5.2', checked: 2026-11-20, source: https://github.com/MistOS-Devices/device_xiaomi_sm8350-common/blob/f8cdf35e267ea02bac9c2dcad78da3e92ecece53/vendor.prop#L253 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '5.2', checked: 2026-11-20, source: https://github.com/MistOS-Devices/device_xiaomi_sm8350-common/blob/f8cdf35e267ea02bac9c2dcad78da3e92ecece53/common.mk#L181 }

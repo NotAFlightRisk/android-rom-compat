@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '11.7', checked: 2026-05-14, source: https://github.com/Evolution-X-Devices/device_xiaomi_peridot/blob/f83c4ebdfcba68eb7a69acc90cdb1861880714f7/properties/odm.prop#L75 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 16, build: '11.7', checked: 2026-05-14, source: https://github.com/Evolution-X-Devices/device_xiaomi_peridot/blob/eb0c920c45c4fd00b72449ca2784ed5327e94382/device.mk#L208 }

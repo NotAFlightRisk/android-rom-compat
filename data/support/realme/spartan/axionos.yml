@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '2.9', checked: 2026-10-22, source: https://github.com/AxionAOSP-devices/android_device_realme_sm8250-common/blob/7c375656500939372a353ac883b3fcd709e6caa7/vendor.prop#L205 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 16, build: '2.9', checked: 2026-10-22, source: https://github.com/AxionAOSP-devices/android_device_realme_sm8250-common/blob/7c375656500939372a353ac883b3fcd709e6caa7/common.mk#L151 }

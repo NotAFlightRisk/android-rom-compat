@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '12.4', checked: 2026-11-30, source: https://github.com/Evolution-X-Devices/device_xiaomi_spes/blob/038fdf4ec61ca492d07268fceb4244a56cfe4713/device.mk#L64 }
   nfc: { status: working, inferred: true, note: Evolution X lists no known bugs for this build, android: 17, build: '12.4', checked: 2026-11-30, source: https://github.com/Evolution-X/OTA/blob/9afaa2712ae30b8309531edb81360db062cea0c8/changelogs/spes.txt#L8 }

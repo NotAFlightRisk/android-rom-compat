@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '17.0', checked: 2026-11-09, source: https://github.com/PixelOS-Devices/android_device_oneplus_sm8550-common/blob/963a732b440350f6e8115752e1df093bfbf2d4fb/properties/vendor.prop#L168 }
+  fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '17.0', checked: 2026-11-09, source: https://github.com/PixelOS-Devices/android_device_oneplus_sm8550-common/blob/963a732b440350f6e8115752e1df093bfbf2d4fb/common.mk#L161 }
