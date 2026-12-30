@@ -6,6 +6,7 @@ const builds = officialBuilds([
   'codename: FP4\nversions: [18.1, 22.2, 23.0, 23.2]',
   'codename: rtwo\nvariant: 1\nversions: [21]',
   'codename: rtwo\nvariant: 2\nversions: [23.0]\nquirks: [nfc]',
+  'codename: RMX3031\nversions: [22.2]\nquirks: [ims]',
 ]);
 
 test('every variant of a codename counts, in Android versions', () => {
@@ -30,4 +31,14 @@ test('and say nothing about another Android, or a phone LineageOS never built', 
 
 test('NFC the wiki lists as broken stays out', () => {
   assert.deepEqual(Object.keys(fromRules(builds, 'rtwo', 16)), ['fingerprint', 'bluetooth_audio']);
+});
+
+test("calls are out where the wiki says LineageOS has no IMS, on the Android it's built for", () => {
+  const { volte, vowifi } = fromRules(builds, 'rmx3031', 15);
+  for (const cell of [volte, vowifi]) {
+    assert.equal(cell.status, 'broken');
+    assert.equal(cell.inferred, true);
+    assert.equal(cell.source, 'https://wiki.lineageos.org/devices/RMX3031/');
+  }
+  assert.deepEqual(fromRules(builds, 'rmx3031', 16), {});
 });
