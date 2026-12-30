@@ -237,8 +237,8 @@ const ranking = (a, b) =>
   (b.device.released ?? 0) - (a.device.released ?? 0);
 
 const filler = new Set(
-  wordsOf(`4g 5g a an any best can custom do does for get i install is it my need of on rom roms run
-    runs software support supports that the there to what which will with work works`),
+  wordsOf(`4g 5g a an any best can custom do does for get i install is it model my name need number of on rom
+    roms run runs software support supports that the there to what which will with work works`),
 );
 
 /** The query without the words people wrap a phone in, like "roms for the" or "does it support" */
