@@ -1,6 +1,16 @@
 {
-  "commit": "b0c5572abb8738f1237229649f01d289f02e9c84",
+  "commit": "86bee1bd56177b189a1657e3c294f97b9ed1ae4b",
   "entries": [
+    {"date":"2026-12-30","commit":"86bee1b","pr":393,"type":"support","id":"google/blueline","rom":"eos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-30","commit":"86bee1b","pr":393,"type":"support","id":"google/blueline","rom":"iodeos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-30","commit":"86bee1b","pr":393,"type":"support","id":"google/bonito","rom":"eos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-30","commit":"86bee1b","pr":393,"type":"support","id":"google/crosshatch","rom":"eos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-30","commit":"86bee1b","pr":393,"type":"support","id":"google/sargo","rom":"eos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-30","commit":"86bee1b","pr":393,"type":"support","id":"samsung/x1s","rom":"eos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-30","commit":"86bee1b","pr":393,"type":"support","id":"samsung/y2s","rom":"eos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-30","commit":"86bee1b","pr":393,"type":"support","id":"samsung/z3s","rom":"eos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-30","commit":"86bee1b","pr":393,"type":"support","id":"xiaomi/spring","rom":"mistos","kind":"updated","fields":["features.esim"]},
+    {"date":"2026-12-30","commit":"86bee1b","pr":393,"type":"support","id":"xiaomi/veux","rom":"mistos","kind":"updated","fields":["features.esim"]},
     {"date":"2026-12-30","commit":"b0c5572","pr":392,"type":"device","id":"asus/i001d","name":"ROG Phone 2 (ZS660KL)","kind":"updated","fields":["hardware"]},
     {"date":"2026-12-30","commit":"b0c5572","pr":392,"type":"device","id":"asus/i01wd","name":"Zenfone 6 (ZS630KL)","kind":"updated","fields":["hardware"]},
     {"date":"2026-12-30","commit":"b0c5572","pr":392,"type":"device","id":"asus/x00td","name":"Zenfone Max Pro M1","kind":"updated","fields":["hardware"]},
