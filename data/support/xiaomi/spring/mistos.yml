@@ -2,3 +2,4 @@
 features:
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '5.2', checked: 2026-12-24, source: https://github.com/MistOS-Devices/android_device_xiaomi_spring/blob/f17fbd081ee2956832f9900ced239d1237e41f97/properties/system.prop#L14 }
   fingerprint: { status: working, inferred: true, note: "The build is set up for the phone's reader, so it should work", android: 17, build: '5.2', checked: 2026-12-24, source: https://github.com/MistOS-Devices/android_device_xiaomi_spring/blob/f17fbd081ee2956832f9900ced239d1237e41f97/device.mk#L151 }
+  esim: { status: broken, inferred: true, note: "Only the ones sold in Japan have an eSIM, and there's no app in these builds to set it up", android: 17, build: '5.2', checked: 2026-12-24, source: https://github.com/MistOS-Devices/android_device_xiaomi_spring/blob/f17fbd081ee2956832f9900ced239d1237e41f97/proprietary-files.txt }

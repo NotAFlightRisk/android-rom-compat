@@ -21,7 +21,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/sake/
     install: https://doc.e.foundation/devices/sake/install/
     features:
@@ -164,7 +164,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/pro1x/
     install: https://doc.e.foundation/devices/pro1x/install/
     features:
@@ -196,7 +196,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/akita/
     install: https://doc.e.foundation/devices/akita/install/
     features:
@@ -210,7 +210,7 @@ devices:
     android: 16
     relock: no
     firmware: "14"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/barbet/
     install: https://doc.e.foundation/devices/barbet/install/
     features:
@@ -224,7 +224,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/bluejay/
     install: https://doc.e.foundation/devices/bluejay/install/
     features:
@@ -245,6 +245,7 @@ devices:
       fingerprint: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it on phones that came with Android 6 or later", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#fingerprint-sensor }
       nfc: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#nfc }
       bluetooth_audio: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did, though aptX isn't guaranteed", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#audio }
+      esim: { status: broken, inferred: true, note: "Comes from LineageOS, which can't add or switch eSIMs on this phone", source: https://wiki.lineageos.org/devices/blueline/ }
       integrity: { status: basic, note: To be confirmed }
   google/bonito:
     status: active
@@ -259,6 +260,7 @@ devices:
       fingerprint: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it on phones that came with Android 6 or later", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#fingerprint-sensor }
       nfc: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#nfc }
       bluetooth_audio: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did, though aptX isn't guaranteed", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#audio }
+      esim: { status: broken, inferred: true, note: "Comes from LineageOS, which can't add or switch eSIMs on this phone", source: https://wiki.lineageos.org/devices/bonito/ }
       integrity: { status: basic, note: To be confirmed }
   google/bramble:
     status: active
@@ -266,7 +268,7 @@ devices:
     android: 16
     relock: no
     firmware: "14"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-22, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/bramble/
     install: https://doc.e.foundation/devices/bramble/install/
     features:
@@ -280,7 +282,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/caiman/
     install: https://doc.e.foundation/devices/caiman/install/
     features:
@@ -294,7 +296,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/cheetah/
     install: https://doc.e.foundation/devices/cheetah/install/
     features:
@@ -308,7 +310,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/comet/
     install: https://doc.e.foundation/devices/comet/install/
     features:
@@ -322,7 +324,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/coral/
     install: https://doc.e.foundation/devices/coral/install/
     features:
@@ -343,6 +345,7 @@ devices:
       fingerprint: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it on phones that came with Android 6 or later", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#fingerprint-sensor }
       nfc: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#nfc }
       bluetooth_audio: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did, though aptX isn't guaranteed", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#audio }
+      esim: { status: broken, inferred: true, note: "Comes from LineageOS, which can't add or switch eSIMs on this phone", source: https://wiki.lineageos.org/devices/crosshatch/ }
       integrity: { status: basic, note: To be confirmed }
   google/felix:
     status: active
@@ -350,7 +353,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/felix/
     install: https://doc.e.foundation/devices/felix/install/
     features:
@@ -364,7 +367,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/flame/
     install: https://doc.e.foundation/devices/flame/install/
     features:
@@ -378,7 +381,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/husky/
     install: https://doc.e.foundation/devices/husky/install/
     features:
@@ -392,7 +395,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/komodo/
     install: https://doc.e.foundation/devices/komodo/install/
     features:
@@ -406,7 +409,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/lynx/
     install: https://doc.e.foundation/devices/lynx/install/
     features:
@@ -433,7 +436,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/oriole/
     install: https://doc.e.foundation/devices/oriole/install/
     features:
@@ -461,7 +464,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/raven/
     install: https://doc.e.foundation/devices/raven/install/
     features:
@@ -509,6 +512,7 @@ devices:
       fingerprint: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it on phones that came with Android 6 or later", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#fingerprint-sensor }
       nfc: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#nfc }
       bluetooth_audio: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did, though aptX isn't guaranteed", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#audio }
+      esim: { status: broken, inferred: true, note: "Comes from LineageOS, which can't add or switch eSIMs on this phone", source: https://wiki.lineageos.org/devices/sargo/ }
       integrity: { status: basic, note: To be confirmed }
   google/shiba:
     status: active
@@ -572,7 +576,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/tokay/
     install: https://doc.e.foundation/devices/tokay/install/
     features:
@@ -586,7 +590,7 @@ devices:
     android: 16
     relock: no
     firmware: "10"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/heart/
     install: https://doc.e.foundation/devices/heart/install/
     features:
@@ -959,7 +963,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/avatrn/
     install: https://doc.e.foundation/devices/avatrn/install/
     features:
@@ -973,7 +977,7 @@ devices:
     android: 16
     relock: no
     firmware: 14/15
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/bangkk/
     install: https://doc.e.foundation/devices/bangkk/install/
     features:
@@ -987,7 +991,7 @@ devices:
     android: 16
     relock: no
     firmware: "11"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/bathena/
     install: https://doc.e.foundation/devices/bathena/install/
     features:
@@ -1043,7 +1047,7 @@ devices:
     android: 16
     relock: no
     firmware: "11"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/borneo/
     install: https://doc.e.foundation/devices/borneo/install/
     features:
@@ -1071,7 +1075,7 @@ devices:
     android: 16
     relock: no
     firmware: "11"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/capri/
     install: https://doc.e.foundation/devices/capri/install/
     features:
@@ -1085,7 +1089,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/caprip/
     install: https://doc.e.foundation/devices/caprip/install/
     features:
@@ -1099,7 +1103,7 @@ devices:
     android: 16
     relock: no
     firmware: "11"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/cebu/
     install: https://doc.e.foundation/devices/cebu/install/
     features:
@@ -1113,7 +1117,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/denver/
     install: https://doc.e.foundation/devices/denver/install/
     features:
@@ -1127,7 +1131,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/devon/
     install: https://doc.e.foundation/devices/devon/install/
     features:
@@ -1168,7 +1172,7 @@ devices:
     android: 16
     relock: no
     firmware: 14/15
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/fogo/
     install: https://doc.e.foundation/devices/fogo/install/
     features:
@@ -1182,7 +1186,7 @@ devices:
     android: 16
     relock: no
     firmware: 14/15
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/fogos/
     install: https://doc.e.foundation/devices/fogos/install/
     features:
@@ -1196,7 +1200,7 @@ devices:
     android: 16
     relock: no
     firmware: "10"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/guam/
     install: https://doc.e.foundation/devices/guam/install/
     features:
@@ -1210,7 +1214,7 @@ devices:
     android: 16
     relock: no
     firmware: "11"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/guamp/
     install: https://doc.e.foundation/devices/guamp/install/
     features:
@@ -1224,7 +1228,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/hawao/
     install: https://doc.e.foundation/devices/hawao/install/
     features:
@@ -1306,7 +1310,7 @@ devices:
     android: 16
     relock: no
     firmware: "14"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/miami/
     install: https://doc.e.foundation/devices/miami/install/
     features:
@@ -1320,7 +1324,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/milanf/
     install: https://doc.e.foundation/devices/milanf/install/
     features:
@@ -1361,7 +1365,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/nio/
     install: https://doc.e.foundation/devices/nio/install/
     features:
@@ -1431,7 +1435,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/rhode/
     install: https://doc.e.foundation/devices/rhode/install/
     features:
@@ -1444,7 +1448,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/rhodep/
     install: https://doc.e.foundation/devices/rhodep/install/
     features:
@@ -1471,7 +1475,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-22, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/rtwo/
     install: https://doc.e.foundation/devices/rtwo/install/
     features:
@@ -1543,7 +1547,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/Pong/
     install: https://doc.e.foundation/devices/Pong/install/
     features:
@@ -1557,7 +1561,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/Spacewar/
     install: https://doc.e.foundation/devices/Spacewar/install/
     features:
@@ -1672,7 +1676,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/TP1803/
     install: https://doc.e.foundation/devices/TP1803/install/
     features:
@@ -1686,7 +1690,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/aston/
     install: https://doc.e.foundation/devices/aston/install/
     features:
@@ -1700,7 +1704,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/audi/
     install: https://doc.e.foundation/devices/audi/install/
     features:
@@ -1714,7 +1718,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/avalon/
     install: https://doc.e.foundation/devices/avalon/install/
     features:
@@ -1738,7 +1742,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/benz/
     install: https://doc.e.foundation/devices/benz/install/
     features:
@@ -1766,7 +1770,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/caihong/
     install: https://doc.e.foundation/devices/caihong/install/
     features:
@@ -1794,7 +1798,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/corvette/
     install: https://doc.e.foundation/devices/corvette/install/
     features:
@@ -1808,7 +1812,7 @@ devices:
     android: 16
     relock: no
     firmware: 15/16
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/dodge/
     install: https://doc.e.foundation/devices/dodge/install/
     features:
@@ -1822,7 +1826,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/dre/
     install: https://doc.e.foundation/devices/dre/install/
     features:
@@ -1864,7 +1868,7 @@ devices:
     android: 16
     relock: no
     firmware: 15/16
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/erhai/
     install: https://doc.e.foundation/devices/erhai/install/
     features:
@@ -1892,7 +1896,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/giulia/
     install: https://doc.e.foundation/devices/giulia/install/
     features:
@@ -1906,7 +1910,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/giuliac/
     install: https://doc.e.foundation/devices/giuliac/install/
     features:
@@ -1920,7 +1924,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/guacamole/
     install: https://doc.e.foundation/devices/guacamole/install/
     features:
@@ -1934,7 +1938,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-22, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/guacamoleb/
     install: https://doc.e.foundation/devices/guacamoleb/install/
     features:
@@ -1948,7 +1952,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/gunnar/
     install: https://doc.e.foundation/devices/gunnar/install/
     features:
@@ -1962,7 +1966,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/hotdog/
     install: https://doc.e.foundation/devices/hotdog/install/
     features:
@@ -1976,7 +1980,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-22, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/hotdogb/
     install: https://doc.e.foundation/devices/hotdogb/install/
     features:
@@ -1990,7 +1994,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/instantnoodle/
     install: https://doc.e.foundation/devices/instantnoodle/install/
     features:
@@ -2004,7 +2008,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/instantnoodlep/
     install: https://doc.e.foundation/devices/instantnoodlep/install/
     features:
@@ -2018,7 +2022,7 @@ devices:
     android: 16
     relock: no
     firmware: 13/14
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/kebab/
     install: https://doc.e.foundation/devices/kebab/install/
     features:
@@ -2032,7 +2036,7 @@ devices:
     android: 16
     relock: no
     firmware: "14"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/larry/
     install: https://doc.e.foundation/devices/larry/install/
     features:
@@ -2046,7 +2050,7 @@ devices:
     android: 16
     relock: no
     firmware: 13/14
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-22, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/lemonade/
     install: https://doc.e.foundation/devices/lemonade/install/
     features:
@@ -2060,7 +2064,7 @@ devices:
     android: 16
     relock: no
     firmware: 13/14
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-22, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/lemonadep/
     install: https://doc.e.foundation/devices/lemonadep/install/
     features:
@@ -2074,7 +2078,7 @@ devices:
     android: 16
     relock: no
     firmware: 13/14
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/lemonades/
     install: https://doc.e.foundation/devices/lemonades/install/
     features:
@@ -2088,7 +2092,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/lexus/
     install: https://doc.e.foundation/devices/lexus/install/
     features:
@@ -2102,7 +2106,7 @@ devices:
     android: 16
     relock: no
     firmware: 13/14
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/martini/
     install: https://doc.e.foundation/devices/martini/install/
     features:
@@ -2116,7 +2120,7 @@ devices:
     android: 16
     relock: no
     firmware: "14"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/oscaro/
     install: https://doc.e.foundation/devices/oscaro/install/
     features:
@@ -2130,7 +2134,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/salami/
     install: https://doc.e.foundation/devices/salami/install/
     features:
@@ -2144,7 +2148,7 @@ devices:
     android: 16
     relock: no
     firmware: "16"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/waffle/
     install: https://doc.e.foundation/devices/waffle/install/
     features:
@@ -2184,7 +2188,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/nicole/
     install: https://doc.e.foundation/devices/nicole/install/
     features:
@@ -2198,7 +2202,7 @@ devices:
     android: 16
     relock: no
     firmware: "14"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/luigi/
     install: https://doc.e.foundation/devices/luigi/install/
     features:
@@ -2212,7 +2216,7 @@ devices:
     android: 16
     relock: no
     firmware: "14"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/oscar/
     install: https://doc.e.foundation/devices/oscar/install/
     features:
@@ -2226,7 +2230,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/a21s/
     install: https://doc.e.foundation/devices/a21s/install/
     features:
@@ -2272,7 +2276,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/a71/
     install: https://doc.e.foundation/devices/a71/install/
     features:
@@ -2320,7 +2324,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/beyond0lte/
     install: https://doc.e.foundation/devices/beyond0lte/install/
     features:
@@ -2334,7 +2338,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/beyond1lte/
     install: https://doc.e.foundation/devices/beyond1lte/install/
     features:
@@ -2348,7 +2352,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/beyond2lte/
     install: https://doc.e.foundation/devices/beyond2lte/install/
     features:
@@ -2362,7 +2366,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/beyondx/
     install: https://doc.e.foundation/devices/beyondx/install/
     features:
@@ -2392,7 +2396,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/d1/
     install: https://doc.e.foundation/devices/d1/install/
     features:
@@ -2406,7 +2410,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/d1x/
     install: https://doc.e.foundation/devices/d1x/install/
     features:
@@ -2420,7 +2424,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/d2s/
     install: https://doc.e.foundation/devices/d2s/install/
     features:
@@ -2434,7 +2438,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/d2x/
     install: https://doc.e.foundation/devices/d2x/install/
     features:
@@ -2466,7 +2470,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/f62/
     install: https://doc.e.foundation/devices/f62/install/
     features:
@@ -2480,7 +2484,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/gta4l/
     install: https://doc.e.foundation/devices/gta4l/install/
     features:
@@ -2496,7 +2500,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/gta4lwifi/
     install: https://doc.e.foundation/devices/gta4lwifi/install/
     features:
@@ -2510,7 +2514,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/gta4xl/
     install: https://doc.e.foundation/devices/gta4xl/install/
     features:
@@ -2526,7 +2530,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-22, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/gta4xlwifi/
     install: https://doc.e.foundation/devices/gta4xlwifi/install/
     features:
@@ -2583,7 +2587,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/gts7l/
     install: https://doc.e.foundation/devices/gts7l/install/
     features:
@@ -2599,7 +2603,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/gts7lwifi/
     install: https://doc.e.foundation/devices/gts7lwifi/install/
     features:
@@ -2647,7 +2651,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/r8q/
     install: https://doc.e.foundation/devices/r8q/install/
     features:
@@ -2661,7 +2665,7 @@ devices:
     android: 16
     maintainer: ronnz98
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/r8s/
     install: https://doc.e.foundation/devices/r8s/install/
     features:
@@ -2698,13 +2702,14 @@ devices:
     maintainer: ronnz98
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/x1s/
     install: https://doc.e.foundation/devices/x1s/install/
     features:
       fingerprint: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it on phones that came with Android 6 or later", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#fingerprint-sensor }
       nfc: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#nfc }
       bluetooth_audio: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did, though aptX isn't guaranteed", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#audio }
+      esim: { status: broken, inferred: true, note: "Comes from LineageOS, which can't add or switch eSIMs on this phone", source: https://wiki.lineageos.org/devices/x1s/ }
       integrity: { status: basic, note: To be confirmed }
   samsung/y2s:
     status: active
@@ -2712,13 +2717,14 @@ devices:
     android: 16
     maintainer: ronnz98
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/y2s/
     install: https://doc.e.foundation/devices/y2s/install/
     features:
       fingerprint: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it on phones that came with Android 6 or later", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#fingerprint-sensor }
       nfc: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#nfc }
       bluetooth_audio: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did, though aptX isn't guaranteed", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#audio }
+      esim: { status: broken, inferred: true, note: "Comes from LineageOS, which can't add or switch eSIMs on this phone", source: https://wiki.lineageos.org/devices/y2s/ }
       integrity: { status: basic, note: To be confirmed }
   samsung/z3s:
     status: active
@@ -2726,13 +2732,14 @@ devices:
     android: 16
     maintainer: ronnz98
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/z3s/
     install: https://doc.e.foundation/devices/z3s/install/
     features:
       fingerprint: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it on phones that came with Android 6 or later", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#fingerprint-sensor }
       nfc: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#nfc }
       bluetooth_audio: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did, though aptX isn't guaranteed", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#audio }
+      esim: { status: broken, inferred: true, note: "Comes from LineageOS, which can't add or switch eSIMs on this phone", source: https://wiki.lineageos.org/devices/z3s/ }
       integrity: { status: basic, note: To be confirmed }
   shift/axolotl:
     status: active
@@ -2858,7 +2865,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/pdx203/
     install: https://doc.e.foundation/devices/pdx203/install/
     features:
@@ -2872,7 +2879,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/pdx206/
     install: https://doc.e.foundation/devices/pdx206/install/
     features:
@@ -2914,7 +2921,7 @@ devices:
     android: 16
     relock: no
     firmware: "14"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/pdx223/
     install: https://doc.e.foundation/devices/pdx223/install/
     features:
@@ -2928,7 +2935,7 @@ devices:
     android: 16
     relock: no
     firmware: "14"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/pdx224/
     install: https://doc.e.foundation/devices/pdx224/install/
     features:
@@ -2942,7 +2949,7 @@ devices:
     android: 16
     relock: no
     firmware: "14"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/pdx225/
     install: https://doc.e.foundation/devices/pdx225/install/
     features:
@@ -2956,7 +2963,7 @@ devices:
     android: 16
     relock: no
     firmware: 14/15
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/pdx234/
     install: https://doc.e.foundation/devices/pdx234/install/
     features:
@@ -2970,7 +2977,7 @@ devices:
     android: 16
     relock: no
     firmware: 14/15
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/pdx235/
     install: https://doc.e.foundation/devices/pdx235/install/
     features:
@@ -2984,7 +2991,7 @@ devices:
     android: 16
     relock: no
     firmware: 14/15
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/pdx237/
     install: https://doc.e.foundation/devices/pdx237/install/
     features:
@@ -3088,7 +3095,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/alioth/
     install: https://doc.e.foundation/devices/alioth/install/
     features:
@@ -3156,7 +3163,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/cupid/
     install: https://doc.e.foundation/devices/cupid/install/
     features:
@@ -3169,7 +3176,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/davinci/
     install: https://doc.e.foundation/devices/davinci/install/
     features:
@@ -3196,7 +3203,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/diting/
     install: https://doc.e.foundation/devices/diting/install/
     features:
@@ -3209,7 +3216,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/earth/
     install: https://doc.e.foundation/devices/earth/install/
     features:
@@ -3235,7 +3242,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/fuxi/
     install: https://doc.e.foundation/devices/fuxi/install/
     features:
@@ -3248,7 +3255,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/garnet/
     install: https://doc.e.foundation/devices/garnet/install/
     features:
@@ -3262,7 +3269,7 @@ devices:
     android: 16
     relock: no
     firmware: "12"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/gauguin/
     install: https://doc.e.foundation/devices/gauguin/install/
     features:
@@ -3289,7 +3296,7 @@ devices:
     android: 16
     relock: no
     firmware: "11"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/ginkgo/
     install: https://doc.e.foundation/devices/ginkgo/install/
     features:
@@ -3345,7 +3352,7 @@ devices:
     android: 16
     relock: no
     firmware: "11"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/laurel_sprout/
     install: https://doc.e.foundation/devices/laurel_sprout/install/
     features:
@@ -3387,7 +3394,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/marble/
     install: https://doc.e.foundation/devices/marble/install/
     features:
@@ -3415,7 +3422,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/mayfly/
     install: https://doc.e.foundation/devices/mayfly/install/
     features:
@@ -3443,7 +3450,7 @@ devices:
     android: 16
     relock: no
     firmware: "10"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/Mi439/
     install: https://doc.e.foundation/devices/Mi439/install/
     features:
@@ -3456,7 +3463,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/Mi8917/
     install: https://doc.e.foundation/devices/Mi8917/install/
     features:
@@ -3469,7 +3476,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-23, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/Mi8937/
     install: https://doc.e.foundation/devices/Mi8937/install/
     features:
@@ -3498,7 +3505,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/mondrian/
     install: https://doc.e.foundation/devices/mondrian/install/
     features:
@@ -3562,7 +3569,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/nuwa/
     install: https://doc.e.foundation/devices/nuwa/install/
     features:
@@ -3643,7 +3650,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/rosemary/
     install: https://doc.e.foundation/devices/rosemary/install/
     features:
@@ -3682,7 +3689,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/socrates/
     install: https://doc.e.foundation/devices/socrates/install/
     features:
@@ -3708,7 +3715,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/sweet/
     install: https://doc.e.foundation/devices/sweet/install/
     features:
@@ -3722,7 +3729,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/thor/
     install: https://doc.e.foundation/devices/thor/install/
     features:
@@ -3761,7 +3768,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/tucana/
     install: https://doc.e.foundation/devices/tucana/install/
     features:
@@ -3775,7 +3782,7 @@ devices:
     android: 16
     relock: no
     firmware: "13"
-    latest: { version: 4.5.1, date: 2026-11-17, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/umi/
     install: https://doc.e.foundation/devices/umi/install/
     features:
@@ -3789,7 +3796,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/unicorn/
     install: https://doc.e.foundation/devices/unicorn/install/
     features:
@@ -3843,7 +3850,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/vermeer/
     install: https://doc.e.foundation/devices/vermeer/install/
     features:
@@ -3856,7 +3863,7 @@ devices:
     channel: community
     android: 16
     relock: no
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/violet/
     install: https://doc.e.foundation/devices/violet/install/
     features:
@@ -3884,7 +3891,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/zeus/
     install: https://doc.e.foundation/devices/zeus/install/
     features:
@@ -3898,7 +3905,7 @@ devices:
     android: 16
     relock: no
     firmware: "15"
-    latest: { version: 4.5.1, date: 2026-11-18, patch: 2026-11-01 }
+    latest: { version: 4.6.1, date: 2026-12-24, patch: 2026-12-01 }
     source: https://doc.e.foundation/devices/zizhan/
     install: https://doc.e.foundation/devices/zizhan/install/
     features:
