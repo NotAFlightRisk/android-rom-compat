@@ -53,6 +53,9 @@
   name: LeEco
 - key: lenovo
   name: Lenovo
+  bootloader:
+    notes: Lenovo's Chinese site gives out unlock files for some of its phones and tablets, if you have a Lenovo account. It says new models have to wait a while, and that some can't be unlocked at all.
+    source: https://www.zui.com/iunlock
 - key: lg
   name: LG
 - key: meizu
@@ -87,6 +90,9 @@
     source: https://www.oneplus.com/us/unlock_token
 - key: oppo
   name: OPPO
+  bootloader:
+    notes: OPPO's Deep Testing app unlocks some phones sold in mainland China, but none newer than 2021's. It doesn't cover phones sold elsewhere.
+    source: https://www.oppo.cn/shop/thread-402624020
 - key: osom
   name: OSOM
 - key: razer
