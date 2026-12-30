@@ -27,7 +27,8 @@ export const unlockWords = {
 /** The bootloader answer, with the device's own note, or the brand policy it shares */
 export function unlockFact({ bootloader, brand }) {
   const own = bootloader.notes || bootloader.source ? bootloader : undefined;
-  const policy = brand.bootloader?.unlock === bootloader.unlock ? brand.bootloader : undefined;
+  const { unlock = 'unknown' } = brand.bootloader ?? {};
+  const policy = unlock === bootloader.unlock ? brand.bootloader : undefined;
   const { notes, source } = own ?? policy ?? {};
   return {
     tone: lockTone[bootloader.unlock],

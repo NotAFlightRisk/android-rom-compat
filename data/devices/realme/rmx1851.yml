@@ -5,4 +5,6 @@ released: 2019
 soc: Qualcomm SDM710 Snapdragon 710
 hardware: [cellular, fingerprint]
 bootloader:
-  unlock: unknown
+  unlock: no
+  notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.
+  source: https://wiki.lineageos.org/devices/RMX1851/install/

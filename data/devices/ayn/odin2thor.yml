@@ -6,4 +6,6 @@ soc: Qualcomm Dragonwing™ QCS8550 (QCS8550)
 type: handheld
 hardware: []
 bootloader:
-  unlock: unknown
+  unlock: yes
+  notes: Unlocks with fastboot once OEM unlocking is on in developer options. LineageOS's install guide leaves this step out.
+  source: https://aynthoros.github.io/

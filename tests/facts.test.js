@@ -86,6 +86,13 @@ test("the bootloader keeps the device's own note, or borrows the brand policy it
     source: 'https://a.test',
   });
   assert.equal(unlockFact({ bootloader: { unlock: 'no' }, brand }).note, undefined);
+  const split = { bootloader: { notes: 'Only some unlock.', source: 'https://b.test' } };
+  assert.deepEqual(unlockFact({ bootloader: { unlock: 'unknown' }, brand: split }), {
+    tone: 'unknown',
+    text: 'Unknown',
+    note: 'Only some unlock.',
+    source: 'https://b.test',
+  });
 });
 
 test('a device page answers in one sentence, and never says more than the data', () => {
