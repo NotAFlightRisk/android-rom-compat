@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Xperia 10 II
+codenames: [pdx201]
+aliases: [XQ-AU42, XQ-AU51, XQ-AU52]
+released: 2020
+soc: Qualcomm SM6125 Snapdragon 665
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

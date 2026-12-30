@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Nord 2T 5G
+codenames: [karen]
+aliases: [Nord 2T, CPH2399, CPH2401]
+released: 2022
+soc: MediaTek Dimensity 1300
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

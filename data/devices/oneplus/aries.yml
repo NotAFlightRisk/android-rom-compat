@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Pad
+codenames: [aries]
+aliases: [OnePlus Pad, OPD2203]
+released: 2023
+soc: MediaTek Dimensity 9000
+type: tablet
+hardware: []
+bootloader:
+  unlock: unknown

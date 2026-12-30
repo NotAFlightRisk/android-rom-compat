@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Xperia 1
+codenames: [griffin]
+aliases: [J8110, J8170, J9110, J9150, J9180]
+released: 2019
+soc: Qualcomm SM8150 Snapdragon 855
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

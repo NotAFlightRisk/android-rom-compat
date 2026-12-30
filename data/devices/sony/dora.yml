@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Xperia X Performance
+codenames: [dora]
+aliases: [F8131, F8132]
+released: 2016
+soc: Qualcomm MSM8996 Snapdragon 820
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

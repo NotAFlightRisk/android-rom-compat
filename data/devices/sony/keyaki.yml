@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Xperia XZs
+codenames: [keyaki]
+aliases: [G8231, G8232]
+released: 2017
+soc: Qualcomm MSM8996 Snapdragon 820
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
