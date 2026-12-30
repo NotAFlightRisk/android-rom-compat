@@ -4,7 +4,7 @@ codenames: [frogger]
 aliases: [A069]
 released: 2026
 soc: Qualcomm SM7635-AC Snapdragon 7s Gen 4
-hardware: [5g, cellular, fingerprint, nfc]
+hardware: [5g, cellular, esim, fingerprint, nfc]
 bootloader:
   unlock: yes
   source: https://github.com/crdroidandroid/install_docs/blob/6bc21dc262ba5e5faeed31bb7d9f9cd79ff85a0b/13/frogger.md#L4

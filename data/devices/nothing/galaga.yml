@@ -4,6 +4,6 @@ codenames: [galaga]
 aliases: [A001]
 released: 2025
 soc: MediaTek Dimensity 7300 Pro
-hardware: [5g, cellular, fingerprint, nfc]
+hardware: [5g, cellular, esim, fingerprint, nfc]
 bootloader:
   unlock: unknown

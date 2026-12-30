@@ -3,7 +3,7 @@ name: ROG Phone 2 (ZS660KL)
 codenames: [i001d]
 released: 2019
 soc: Qualcomm SM8150-AC Snapdragon 855+
-hardware: [cellular, fingerprint]
+hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: no
   notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.

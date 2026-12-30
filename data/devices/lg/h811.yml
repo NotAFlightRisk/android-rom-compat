@@ -3,7 +3,7 @@ name: G4 (T-Mobile)
 codenames: [h811]
 released: 2015
 soc: Qualcomm MSM8992 Snapdragon 808
-hardware: [cellular]
+hardware: [cellular, nfc]
 bootloader:
   unlock: yes
   source: https://wiki.lineageos.org/devices/h811/install/

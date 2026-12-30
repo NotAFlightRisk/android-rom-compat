@@ -4,6 +4,6 @@ codenames: [rmx2020]
 aliases: [Narzo 10A, RMX2027]
 released: 2020
 soc: MediaTek Helio G70
-hardware: [cellular, fingerprint]
+hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown
