@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '3.12', checked: 2026-09-15, source: https://github.com/Infinity-X-Devices/device_google_zuma/blob/45a14a5c306279e0b99100845361276671a19454/device.mk#L95 }

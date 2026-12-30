@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '17.0', checked: 2026-12-08, source: https://github.com/PixelOS-Devices/android_device_xiaomi_sm8250-common/blob/94f947ec41005617a3ecd1f86400e528d66d71df/vendor_phone.prop#L24 }

@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '4.7', checked: 2026-09-24, source: https://github.com/AlphaDroid-devices/device_xiaomi_sm8350-common/blob/f96f46e70214b1bb27141130a54bed57656816e7/vendor.prop#L270 }

@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 16, build: '2.9', checked: 2026-10-20, source: https://github.com/Ace-5-Testing/device_oneplus_sm8650-common/blob/080aa1eb780d92b07a000f30f5aaf3d399a31875/vendor.prop#L263 }
   fingerprint: { status: partial, note: 'Recognises your finger, but unlocking KeePassDX with it can fail', android: 16, build: '2.9-20261021', checked: 2026-11-27, source: https://github.com/AxionAOSP/issue_tracker/issues/442 }

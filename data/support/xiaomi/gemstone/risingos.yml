@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '9', checked: 2026-12-11, source: https://github.com/RisingOS-Revived-devices/device_xiaomi_stone/blob/6e50b85fe3c2f2f48ae8b757341e4ff05106398b/system.prop#L42 }

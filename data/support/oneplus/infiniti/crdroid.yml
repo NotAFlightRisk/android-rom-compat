@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, note: "Update first, as calls could get stuck on builds before 28 December", android: 17, build: '13.2', checked: 2026-12-29, source: https://github.com/crdroidandroid/issue_tracker/issues/1336#issuecomment-8173907178 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '13.2', checked: 2026-12-28, source: https://github.com/crdroidandroid/android_device_oneplus_sm8850-common/blob/07477751bd25aec087092a3e2e784618c2ab852f/properties/vendor.prop#L235 }

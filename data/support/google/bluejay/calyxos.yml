@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '8.0.6.20', checked: 2026-12-08, source: https://github.com/CalyxOS/device_google_gs101/blob/a016292560a44b02babe168ee5b2378a8e14b70c/vendor.prop#L161 }
   fingerprint: { status: working, android: 17, build: '8.0.0.0', checked: 2026-09-14, source: https://gitlab.com/CalyxOS/calyxos/-/issues/3649 }
   bluetooth_audio: { status: working, note: Calls and media, android: 17, build: '8.0.0.0', checked: 2026-09-14, source: https://gitlab.com/CalyxOS/calyxos/-/issues/3649 }
   esim: { status: partial, note: "One owner's eSIM stopped working after the 8.0.5.21 update, though adding one has worked for another", android: 17, build: '8.0.5.21', checked: 2026-11-17, source: https://gitlab.com/CalyxOS/calyxos/-/issues/3715 }

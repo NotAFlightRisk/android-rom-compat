@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '12.4', checked: 2026-11-29, source: https://github.com/Evolution-X-Devices/device_xiaomi_sm8850-common/blob/98310d6cb945d6ca3d76a8bf2932dc83b0f65b0a/configs/properties/odm.prop#L109 }
   bluetooth_audio: { status: partial, note: Evolution X lists LE Audio as a known bug, android: 17, build: '12.4', checked: 2026-11-29, source: https://github.com/Evolution-X/OTA/blob/71b7217b1120d6cd732f5dd53515a09998d1f392/changelogs/myron.txt#L10 }

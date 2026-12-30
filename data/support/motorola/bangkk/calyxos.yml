@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '8.0.6.20', checked: 2026-12-08, source: https://github.com/CalyxOS/device_motorola_sm6375-common/blob/83c19e9675cc0044271d38db277cd2d3f451a26d/vendor.prop#L268 }
   fingerprint: { status: working, android: 17, build: '8.0.0.0', checked: 2026-09-23, source: https://gitlab.com/CalyxOS/calyxos/-/issues/3631 }
   bluetooth_audio: { status: working, note: Calls and media, android: 17, build: '8.0.0.0', checked: 2026-09-23, source: https://gitlab.com/CalyxOS/calyxos/-/issues/3631 }

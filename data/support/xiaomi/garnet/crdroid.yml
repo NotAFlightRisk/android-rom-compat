@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '13.2', checked: 2026-12-11, source: https://github.com/crdroidandroid/android_device_xiaomi_garnet/blob/8fbaf0bb3d0b4b3714bee7fbb5b9ab483268f3a6/props/system.prop#L15 }
