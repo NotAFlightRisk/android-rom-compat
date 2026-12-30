@@ -3,7 +3,7 @@ name: G4 (International)
 codenames: [h815]
 released: 2015
 soc: Qualcomm MSM8992 Snapdragon 808
-hardware: [cellular]
+hardware: [cellular, nfc]
 bootloader:
   unlock: no
   notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.

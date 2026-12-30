@@ -4,6 +4,6 @@ codenames: [f62]
 aliases: [Galaxy M62, SM-E625F, SM-E625F/DS, SM-M625F, SM-M625F/DS, M62]
 released: 2021
 soc: Samsung Exynos 9825
-hardware: [cellular, fingerprint]
+hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown

@@ -3,7 +3,7 @@ name: Z9 Max
 codenames: [nx512j]
 released: 2015
 soc: Qualcomm MSM8939 Snapdragon 615
-hardware: [cellular]
+hardware: [cellular, nfc]
 bootloader:
   unlock: yes
   source: https://wiki.lineageos.org/devices/nx512j/install/

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Xperia 10 III
 codenames: [pdx213]
-aliases: [XQ-BT44, XQ-BT52]
+aliases: [XQ-BT44, XQ-BT52, Xperia 10 III Lite]
 released: 2021
 soc: Qualcomm SM6350 Snapdragon 690 5G
-hardware: [5g, cellular, fingerprint, nfc]
+hardware: [5g, cellular, esim, fingerprint, nfc]
 bootloader:
   unlock: unknown

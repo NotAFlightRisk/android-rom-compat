@@ -3,7 +3,7 @@ name: Zenfone 6 (ZS630KL)
 codenames: [i01wd]
 released: 2019
 soc: Qualcomm SM8150 Snapdragon 855
-hardware: [cellular, fingerprint]
+hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: no
   notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.
