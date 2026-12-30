@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import {
+  amazonReleases,
   asusReleases,
   fromCalyxos,
   join,
@@ -233,6 +234,21 @@ test("ASUS's list runs support to the end of the year it gives", () => {
     { brand: 'asus', label: 'ROG Phone 3', row: { security_until: '2022-12-31', source } },
     { brand: 'asus', label: 'Zenfone 8 FLIP', row: { security_until: '2023-12-31', source } },
   ]);
+});
+
+test("Amazon's table gives every tablet in a row the same date", () => {
+  const html = `<th>Amazon Fire Tablets</th><th>Software Security Updates at Least Through</th>
+    <td><li>Fire HD 8 <a>Generation 12, 2022 Release</a></li>
+    <li>Fire HD 8 Kids Pro <a>Generation 12, 2022 Release</a></li></td><td>28 January, 2029</td>
+    <td><li>Fire Max 11 <a>Generation 13, 2023 Release</a></li></td><td>5 July, 2030</td>`;
+  assert.deepEqual(
+    amazonReleases(html).map(({ label, row }) => [label, row.security_until]),
+    [
+      ['Fire HD 8 (2022)', '2029-01-28'],
+      ['Fire HD 8 Kids Pro (2022)', '2029-01-28'],
+      ['Fire Max 11 (2023)', '2030-07-05'],
+    ],
+  );
 });
 
 test("a row from a page it couldn't read stays, rather than whatever stood in for it", () => {

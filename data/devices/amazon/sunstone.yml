@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Fire Max 11
 codenames: [sunstone]
-aliases: [KFSNWI]
+aliases: [Fire Max 11 (2023), KFSNWI]
 released: 2023
 soc: MediaTek MT8188J
 type: tablet
