@@ -2,6 +2,7 @@
 features:
   volte: { status: working, note: "If your carrier supports it", android: 14, build: '4.5.2', checked: 2026-12-18, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1023 }
   vowifi: { status: partial, note: "Comes and goes since /e/OS 4.3, and calls over it can cut out", android: 14, build: '4.4', checked: 2026-11-06, source: https://gitlab.e.foundation/e/backlog/-/work_items/9719 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 14, build: '4.5.2', checked: 2026-12-16, source: https://gitlab.e.foundation/e/devices/android_device_shift_otter/-/blob/2258419766f715c71c1d6bee8b22f47bed16cd4f/vendor.prop#L175 }
   fingerprint: { status: partial, note: "You can't add a fingerprint with the bootloader locked until you recalibrate the sensor", android: 14, build: '4.4.2', checked: 2026-11-08, source: https://gitlab.e.foundation/e/backlog/-/work_items/9852 }
   nfc: { status: working, android: 14, build: '4.5.2', checked: 2026-12-18, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1023 }
   bluetooth_audio: { status: working, android: 14, build: '4.5.2', checked: 2026-12-18, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1023 }

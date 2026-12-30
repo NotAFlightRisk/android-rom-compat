@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261031', checked: 2026-10-31, source: https://github.com/LineageOS/android_device_oneplus_benz/blob/40c2259e081c653d49cce6bb94359091984fe405/proprietary-files.txt#L1893 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '24.0-20261226', checked: 2026-12-26, source: https://github.com/LineageOS/android_device_oneplus_benz/blob/5a831a87e8a17d256fd8486e2de8077b2a9e452d/properties/vendor.prop#L171 }

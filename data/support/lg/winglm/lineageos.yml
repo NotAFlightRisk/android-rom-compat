@@ -2,3 +2,4 @@
 features:
   volte: { status: working, android: 17, checked: 2026-12-18, source: https://github.com/LineageOS/lineage_wiki/commit/507a9e5cc7981a4599bc87111c7a834f13779ec9 }
   vowifi: { status: working, android: 17, checked: 2026-12-18, source: https://github.com/LineageOS/lineage_wiki/commit/507a9e5cc7981a4599bc87111c7a834f13779ec9 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '24.0-20261223', checked: 2026-12-23, source: https://github.com/LineageOS/android_device_lge_sm7250-common/blob/89f7a06558969d55eec1f5f75f5b8069fc47ad7c/vendor.prop#L239 }

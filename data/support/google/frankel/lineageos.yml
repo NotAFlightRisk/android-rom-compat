@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261026', checked: 2026-10-26, source: https://github.com/LineageOS/android_device_google_muzel/blob/60f3d1ade4062cec3609023357eba8fcccc9e74a/frankel/proprietary-files.txt#L161 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '24.0-20261228', checked: 2026-12-28, source: https://github.com/LineageOS/android_device_google_laguna/blob/968b1bed2f85d43a232beb6bc6acb5eefccbcc0e/vendor.prop#L201 }
   esim: { status: partial, note: "One owner's eSIM only gets a 2G signal, with no mobile data", android: 17, build: '24.0-20261116', checked: 2026-11-26, source: https://github.com/LineageOS/issues/issues/1210 }

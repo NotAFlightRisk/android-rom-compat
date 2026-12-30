@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 13, build: '4.5.1', checked: 2026-11-20, source: https://github.com/LineageOS/android_device_nubia_sm7250-common/blob/e57819fd7c365e5246f7d406bdd0999d38cd7ef4/vendor.prop#L188 }
   bluetooth_audio: { status: broken, inferred: true, note: "Builds since 4.4 have a bug that drops Bluetooth headphones and speakers", android: 13, build: '4.5.1', checked: 2026-11-20, source: https://github.com/LineageOS/android_packages_modules_Bluetooth/commit/5cdc61982bb486da0b55adee7b710f7209bd6e6e }

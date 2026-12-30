@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 15, build: '4.5.1', checked: 2026-11-18, source: https://github.com/LineageOS/android_device_xiaomi_sm8250-common/blob/1f60b5ddd2de3f04c1996f1cafe9de41e4a51805/vendor_phone.prop#L23 }

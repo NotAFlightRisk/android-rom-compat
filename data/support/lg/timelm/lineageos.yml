@@ -1,3 +1,4 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: partial, inferred: true, note: "LineageOS only added this in December 2026, so calls may still be patchy on some carriers", android: 17, checked: 2026-12-18, source: https://github.com/LineageOS/lineage_wiki/commit/ad1e73eba4c7d32e6ebb58215acf375069549f78 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '24.0-20261227', checked: 2026-12-27, source: https://github.com/LineageOS/android_device_lge_timelm/blob/8edf676c4bd4d4a32ee692b315cf091428dcbef8/vendor.prop#L255 }

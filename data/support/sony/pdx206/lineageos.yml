@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../../../schema/support.json
 features:
   volte: { status: working, android: 17, build: '24.0-20261107', checked: 2026-11-09, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/156 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '24.0-20261226', checked: 2026-12-26, source: https://github.com/LineageOS/android_device_sony_sm8250-common/blob/6e475087f56d0f131e6680f367ab615f7efd53b6/vendor.prop#L223 }
   fingerprint: { status: working, android: 17, build: '24.0-20261107', checked: 2026-11-09, source: https://github.com/NotAFlightRisk/android-rom-compat/issues/156 }

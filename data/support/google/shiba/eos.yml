@@ -2,6 +2,7 @@
 features:
   volte: { status: working, note: If your carrier supports it, android: 16, checked: 2026-10-16, source: https://murena.com/shop/smartphones/premium-refurbished/murena-pixel-8-refurbished/ }
   vowifi: { status: working, note: If your carrier supports it, android: 16, checked: 2026-10-16, source: https://murena.com/shop/smartphones/premium-refurbished/murena-pixel-8-refurbished/ }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 15, build: '4.5.2', checked: 2026-12-16, source: https://gitlab.e.foundation/e/devices/android_device_google_zuma/-/blob/ad0e5ba6013b4d57342618ca0d3546ce8ed95930/device.mk#L144 }
   fingerprint: { status: working, android: 15, build: '4.5.1', checked: 2026-12-10, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1011 }
   nfc: { status: working, android: 15, build: '4.5.1', checked: 2026-12-10, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1011 }
   bluetooth_audio: { status: working, android: 15, build: '4.5.1', checked: 2026-12-10, source: https://gitlab.e.foundation/e/qa/test-cases/-/work_items/1011 }
