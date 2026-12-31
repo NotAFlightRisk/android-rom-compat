@@ -3,6 +3,6 @@ name: moto g14
 codenames: [cancun]
 released: 2023
 soc: Unisoc T616
-hardware: [cellular, fingerprint]
+hardware: [cellular, fingerprint, nfc]
 bootloader:
   unlock: unknown
