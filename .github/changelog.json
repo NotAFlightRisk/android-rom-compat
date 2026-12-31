@@ -1,6 +1,7 @@
 {
-  "commit": "f7336a57c170cbfbafe91832426ebe285e255ff4",
+  "commit": "2904e3b19b5739ae999228e47e3e6bebf0407a9b",
   "entries": [
+    {"date":"2026-12-31","commit":"2904e3b","pr":395,"type":"support","id":"xiaomi/elish","rom":"lineageos","kind":"updated","fields":["features.fingerprint"]},
     {"date":"2026-12-31","commit":"f7336a5","pr":394,"type":"device","id":"bq/tenshi","name":"Aquaris U Plus","kind":"updated","fields":["hardware"]},
     {"date":"2026-12-31","commit":"f7336a5","pr":394,"type":"device","id":"huawei/anne","name":"P20 Lite","kind":"updated","fields":["hardware"]},
     {"date":"2026-12-31","commit":"f7336a5","pr":394,"type":"device","id":"huawei/figo","name":"P Smart","kind":"updated","fields":["hardware"]},
