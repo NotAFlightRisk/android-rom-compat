@@ -1,12 +1,13 @@
 import { isName } from './text.js';
 
-/** Lower case, no accents, "+" spelt out, split at gaps and digits: "S23+ 5G" is s 23 plus 5g */
+/** Lower case, no accents, "+" spelt out, III as 3, split at gaps and digits: "S23+ 5G" is s 23 plus 5g */
 export const wordsOf = (text) =>
   text
     .normalize('NFKD')
     .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
     .replace(/\+/g, ' plus ')
+    .replace(/\bi{2,3}\b/g, (numeral) => numeral.length)
     .match(/[45]g(?![a-z\d])|[a-z]+|\d+/g) ?? [];
 
 /** The words of a URL's segments after its section: "pixel%208" is pixel 8, not pixel 208 */
@@ -91,15 +92,20 @@ export function prepare(index) {
   const vocabulary = new Set();
   const devices = index.devices.map((device) => {
     const aliases = device.aliases ?? [];
+    const otherNames = aliases.filter(isName);
     const words = wordsOf(device.name);
-    const otherWords = wordsOf(aliases.filter(isName).join(' '));
+    const otherWords = wordsOf(otherNames.join(' '));
     const codes = [...device.codenames, ...aliases.filter((alias) => !isName(alias))].map(compact);
     for (const word of [...words, ...otherWords, ...codes]) vocabulary.add(word);
     const joins = joinsOf(words);
-    const otherJoins = aliases.filter(isName).flatMap((alias) => joinsOf(wordsOf(alias)));
+    const otherJoins = otherNames.flatMap((alias) => joinsOf(wordsOf(alias)));
     const network = networkOf(device.hardware);
     const brand = index.brands.find(({ key }) => key === device.brand)?.name ?? '';
-    const names = [device.name, device.name.replace(brand, ''), ...aliases.filter(isName)];
+    const names = [
+      device.name,
+      device.name.replace(brand, ''),
+      ...otherNames.flatMap((alias) => [alias, `${brand} ${alias}`]),
+    ];
     const wholes = names.map(compact);
     const endings = names.flatMap(endingsOf);
     return { ...device, words, otherWords, joins, otherJoins, codes, network, wholes, endings };
@@ -163,11 +169,13 @@ export function readQuery(query, { roms, features, vocabulary }) {
 }
 
 /** How well one query word fits a device, or 0 if it doesn't */
-function fit(word, { words, otherWords, joins, otherJoins, codes, network }) {
+function fit(word, { words, otherWords, joins, otherJoins, codes, network }, isLast) {
   if (codes.includes(word)) return 6;
   if (words.includes(word) || joins.includes(word) || word === network) return 4;
   if (word === 'lte' && (network === '4g' || words.includes('4g'))) return 3;
   if (otherWords.includes(word) || otherJoins.includes(word)) return 3;
+  // Only the last number can be half typed, or "a12 5g" is an Exynos 1280
+  if (!isLast && /^\d+$/.test(word)) return 0;
   if (words.some((own) => own.startsWith(word))) return 2;
   if (otherWords.some((own) => own.startsWith(word))) return 1;
   if (word.length > 2 && codes.some((code) => code.startsWith(word))) return 1;
@@ -176,14 +184,20 @@ function fit(word, { words, otherWords, joins, otherJoins, codes, network }) {
 
 const total = (fits) => fits.reduce((sum, points) => sum + points, 0);
 
-/** Where a code sits in the words, as "Galaxy SM-G991B" splits into galaxy sm g 991 b */
-function codeRun(words, codes) {
+const fitsOf = (words, device) => words.map((word, i) => fit(word, device, i === words.length - 1));
+
+/** An "a18 5g" is a phone, where an "a185g" is a model number */
+const endsInNetwork = (words) => /^[45]g$/.test(words.at(-1));
+
+/** What's left around each code in the words, as "Galaxy SM-G991B" splits into galaxy sm g 991 b */
+function* aroundCodes(words, codes) {
   for (let from = 0; from < words.length; from++) {
     for (let to = words.length; to > from + 1; to--) {
-      const run = words.slice(from, to).join('');
-      const tail = /^[a-z]/.test(run) && run.length > 3;
+      const part = words.slice(from, to);
+      const run = part.join('');
+      const tail = /^[a-z]/.test(run) && run.length > 3 && !endsInNetwork(part);
       if (/\d/.test(run) && codes.some((code) => code === run || (tail && code.endsWith(run)))) {
-        return [from, to];
+        yield [...words.slice(0, from), ...words.slice(to)];
       }
     }
   }
@@ -193,22 +207,23 @@ function codeRun(words, codes) {
 function score(words, device) {
   const whole = words.join('');
   const { wholes, endings, codes, network } = device;
+  if (wholes[0] === whole) return 101;
   if ([...wholes, ...codes].includes(whole)) return 100;
   if (wholes.some((name) => name + network === whole || name === whole + network)) return 99;
-  const fits = words.map((word) => fit(word, device));
+  const fits = fitsOf(words, device);
   const with4g = whole.replace(/lte$/, '4g');
   const ending =
     wholes.includes(with4g + network) ||
     endings.some((name) => name === whole || name + network === with4g);
-  if (fits.every(Boolean)) return total(fits) + (ending ? 50 : 0);
+  const called = wholes.some((name) => name + network === with4g);
+  if (fits.every(Boolean)) return total(fits) + (ending ? 50 : 0) + (called ? 0.5 : 0);
   if (network === '5g' && endings.includes(whole.replace(/(4g|lte)$/, ''))) return 40;
-  const run = codeRun(words, device.codes);
-  if (run) {
-    const rest = [...words.slice(0, run[0]), ...words.slice(run[1])];
-    const restFits = rest.map((word) => fit(word, device));
+  for (const rest of aroundCodes(words, codes)) {
+    const restFits = fitsOf(rest, device);
     if (restFits.every(Boolean)) return 50 + total(restFits);
   }
-  return whole.length > 3 && device.codes.some((code) => code.includes(whole)) ? 5 : 0;
+  const partOfCode = whole.length > 3 && !endsInNetwork(words);
+  return partOfCode && codes.some((code) => code.includes(whole)) ? 5 : 0;
 }
 
 /** A search link that works even when the host serves only the static files */
@@ -298,8 +313,8 @@ function reading(catalogue, query, filters) {
 
 /** Everything fitting the query and dropdowns, best first, and a picked ROM counts as typed */
 export function search(catalogue, typed, filters = {}) {
-  // Dual-SIM Galaxies show their model as "SM-A515F/DS"
-  const query = typed.replace(/\/dsn?\b/gi, '');
+  // Dual-SIM Galaxies show their model as "SM-A515F/DS", and shops say "4G LTE"
+  const query = typed.replace(/[/ -]ds[nm]?\b/gi, '').replace(/\b4g\W*lte\b/gi, 'lte');
   const strict = reading(catalogue, query, filters);
   // Filler only goes when nothing fits with it in, since "a" and "i" turn up in phone names too
   const { words, roms, features, named, devices } = strict.devices.length
