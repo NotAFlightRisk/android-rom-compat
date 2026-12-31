@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  fingerprint: { status: broken, note: "There's no fingerprint option in settings, as the build leaves out the software for the reader", android: 17, build: '24.0-20261225', checked: 2026-12-30, source: https://github.com/LineageOS/issues/issues/1328#issuecomment-8224240783 }
