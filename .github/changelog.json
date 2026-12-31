@@ -1,6 +1,8 @@
 {
-  "commit": "7e0704b81789b5e6db6ba7326a63a0a964df19cb",
+  "commit": "4d8c7eade6a9ec4b49785cd2b471f851d598d516",
   "entries": [
+    {"date":"2026-12-31","commit":"4d8c7ea","pr":397,"type":"device","id":"motorola/cancun","name":"moto g14","kind":"updated","fields":["hardware"]},
+    {"date":"2026-12-31","commit":"4d8c7ea","pr":397,"type":"device","id":"samsung/a10","name":"Galaxy A10","kind":"updated","fields":["hardware"]},
     {"date":"2026-12-31","commit":"7e0704b","pr":396,"type":"device","id":"xiaomi/hongkong","name":"18 Pro","kind":"added"},
     {"date":"2026-12-31","commit":"7e0704b","pr":396,"type":"device","id":"xiaomi/madrid","name":"18 Pro Max","kind":"added"},
     {"date":"2026-12-31","commit":"7e0704b","pr":396,"type":"device","id":"xiaomi/ruyi","name":"MIX Flip","kind":"added"},
