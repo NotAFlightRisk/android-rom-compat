@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Galaxy Tab Pro 8.4
 codenames: [mondrianwifi]
+aliases: [SM-T320]
 released: 2014
 soc: Qualcomm MSM8974 Snapdragon 800
 type: tablet

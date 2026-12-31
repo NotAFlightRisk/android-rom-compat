@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Galaxy A18 (Helio)
+codenames: [a18m]
+aliases: [SM-A185G]
+released: 2026
+soc: MediaTek Helio G99+
+hardware: [cellular, fingerprint, nfc]
+bootloader:
+  unlock: no
+  notes: Launched with One UI 9, and Samsung took unlocking out in One UI 8.
+  source: https://github.com/salvogiangri/UN1CA/discussions/129

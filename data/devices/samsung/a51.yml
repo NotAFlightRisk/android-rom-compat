@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Galaxy A51 4G
 codenames: [a51]
+aliases: [SM-A515F]
 released: 2019
 soc: Samsung Exynos 9611
 hardware: [cellular, fingerprint, nfc]

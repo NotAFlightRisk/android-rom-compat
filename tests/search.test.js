@@ -79,7 +79,7 @@ test('codenames and model numbers find their phone, however they are typed', () 
   for (const query of ['lynx', 'pixel7a', 'Pixel 7A']) {
     assert.equal(names(query)[0], 'Google Pixel 7a');
   }
-  for (const query of ['SM-G991B', 'smg991b', 'g991b']) {
+  for (const query of ['SM-G991B', 'SM-G991B/DS', 'smg991b', 'g991b']) {
     assert.deepEqual(names(query), ['Samsung Galaxy S21']);
   }
 });

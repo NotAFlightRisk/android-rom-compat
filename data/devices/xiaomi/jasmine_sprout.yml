@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Mi A2
 codenames: [jasmine_sprout]
+aliases: [M1804D2SG, M1804D2SI]
 released: 2018
 soc: Qualcomm SDM660 Snapdragon 660
 hardware: [cellular, fingerprint]
