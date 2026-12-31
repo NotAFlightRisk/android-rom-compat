@@ -201,6 +201,7 @@ function score(words, device) {
     wholes.includes(with4g + network) ||
     endings.some((name) => name === whole || name + network === with4g);
   if (fits.every(Boolean)) return total(fits) + (ending ? 50 : 0);
+  if (network === '5g' && endings.includes(whole.replace(/(4g|lte)$/, ''))) return 40;
   const run = codeRun(words, device.codes);
   if (run) {
     const rest = [...words.slice(0, run[0]), ...words.slice(run[1])];
@@ -296,7 +297,9 @@ function reading(catalogue, query, filters) {
 }
 
 /** Everything fitting the query and dropdowns, best first, and a picked ROM counts as typed */
-export function search(catalogue, query, filters = {}) {
+export function search(catalogue, typed, filters = {}) {
+  // Dual-SIM Galaxies show their model as "SM-A515F/DS"
+  const query = typed.replace(/\/dsn?\b/gi, '');
   const strict = reading(catalogue, query, filters);
   // Filler only goes when nothing fits with it in, since "a" and "i" turn up in phone names too
   const { words, roms, features, named, devices } = strict.devices.length

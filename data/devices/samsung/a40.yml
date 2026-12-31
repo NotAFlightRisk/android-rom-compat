@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Galaxy A40
 codenames: [a40]
+aliases: [SM-A405FM, SM-A405FN, SM-A405S]
 released: 2019
 soc: Samsung Exynos 7904
 hardware: [cellular, fingerprint, nfc]

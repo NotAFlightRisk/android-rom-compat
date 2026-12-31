@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Galaxy A10
 codenames: [a10]
+aliases: [SM-A105F, SM-A105FN, SM-A105G, SM-A105M, SM-A105N]
 released: 2019
 soc: Samsung Exynos 7884
 hardware: [cellular, nfc]

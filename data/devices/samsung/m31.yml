@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Galaxy M31
 codenames: [m31]
+aliases: [SM-M315F]
 released: 2020
 soc: Samsung Exynos 9611
 hardware: [cellular, fingerprint, nfc]

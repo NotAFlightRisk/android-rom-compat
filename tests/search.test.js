@@ -79,7 +79,7 @@ test('codenames and model numbers find their phone, however they are typed', () 
   for (const query of ['lynx', 'pixel7a', 'Pixel 7A']) {
     assert.equal(names(query)[0], 'Google Pixel 7a');
   }
-  for (const query of ['SM-G991B', 'smg991b', 'g991b']) {
+  for (const query of ['SM-G991B', 'SM-G991B/DS', 'smg991b', 'g991b']) {
     assert.deepEqual(names(query), ['Samsung Galaxy S21']);
   }
 });
@@ -221,6 +221,7 @@ test('LTE on the end means 4G, but a name that says LTE comes first', () => {
       device('Samsung Galaxy S5 LTE (G900F)', { hardware: ['cellular'] }),
       device('Samsung Galaxy A20s', { hardware: ['cellular'] }),
       device('Samsung Galaxy S20 (4G/5G)', { brand: 'samsung', hardware: ['5g', 'cellular'] }),
+      device('Samsung Galaxy A23', { hardware: ['cellular'] }),
       device('Samsung Galaxy S23', { hardware: ['5g', 'cellular'] }),
     ],
   });
@@ -229,6 +230,7 @@ test('LTE on the end means 4G, but a name that says LTE comes first', () => {
   assert.equal(first('galaxy s5 lte'), 'Samsung Galaxy S5 LTE (G900F)');
   assert.equal(first('galaxy s20 lte'), 'Samsung Galaxy S20 (4G/5G)');
   assert.equal(first('galaxy s23 lte'), 'Samsung Galaxy S23');
+  assert.equal(first('galaxy s23 4g'), 'Samsung Galaxy S23');
 });
 
 test('a phone name that happens to hold one of those words still counts', () => {

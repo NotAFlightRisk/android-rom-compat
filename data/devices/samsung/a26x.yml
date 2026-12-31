@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
-name: Galaxy A26 5G
+name: Galaxy A26 5G (Exynos 1380)
+slug: galaxy-a26-5g
 codenames: [a26x]
 aliases: [SM-A266B, SM-A266B/DS, SM-A266U, SM-A266U1, SM-S266V]
 released: 2025

@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
 name: Galaxy A20
 codenames: [a20]
+aliases: [SM-A205F, SM-A205FN, SM-A205G, SM-A205GN, SM-A205YN]
 released: 2019
 soc: Samsung Exynos 7884
 hardware: [cellular, fingerprint, nfc]

@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../schema/device.json
-name: Galaxy A18
+name: Galaxy A18 (Exynos)
+slug: galaxy-a18
 codenames: [a18]
 aliases: [SM-A185F, SM-A185N, SM-A185F/DS]
 released: 2026
