@@ -221,6 +221,7 @@ test('LTE on the end means 4G, but a name that says LTE comes first', () => {
       device('Samsung Galaxy S5 LTE (G900F)', { hardware: ['cellular'] }),
       device('Samsung Galaxy A20s', { hardware: ['cellular'] }),
       device('Samsung Galaxy S20 (4G/5G)', { brand: 'samsung', hardware: ['5g', 'cellular'] }),
+      device('Samsung Galaxy A23', { hardware: ['cellular'] }),
       device('Samsung Galaxy S23', { hardware: ['5g', 'cellular'] }),
     ],
   });
@@ -229,6 +230,7 @@ test('LTE on the end means 4G, but a name that says LTE comes first', () => {
   assert.equal(first('galaxy s5 lte'), 'Samsung Galaxy S5 LTE (G900F)');
   assert.equal(first('galaxy s20 lte'), 'Samsung Galaxy S20 (4G/5G)');
   assert.equal(first('galaxy s23 lte'), 'Samsung Galaxy S23');
+  assert.equal(first('galaxy s23 4g'), 'Samsung Galaxy S23');
 });
 
 test('a phone name that happens to hold one of those words still counts', () => {

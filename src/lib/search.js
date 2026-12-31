@@ -201,6 +201,7 @@ function score(words, device) {
     wholes.includes(with4g + network) ||
     endings.some((name) => name === whole || name + network === with4g);
   if (fits.every(Boolean)) return total(fits) + (ending ? 50 : 0);
+  if (network === '5g' && endings.includes(whole.replace(/(4g|lte)$/, ''))) return 40;
   const run = codeRun(words, device.codes);
   if (run) {
     const rest = [...words.slice(0, run[0]), ...words.slice(run[1])];
