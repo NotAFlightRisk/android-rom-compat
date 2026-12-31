@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: MIX Flip
+codenames: [ruyi]
+aliases: [2405CPX3DG, 2405CPX3DC]
+released: 2024
+soc: Qualcomm SM8650 Snapdragon 8 Gen 3
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown
