@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Mi 11 Ultra
+codenames: [star]
+aliases: [M2102K1G, M2102K1C]
+released: 2021
+soc: Qualcomm SM8350 Snapdragon 888
+hardware: [5g, cellular, fingerprint, nfc]
+bootloader:
+  unlock: unknown

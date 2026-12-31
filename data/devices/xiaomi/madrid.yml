@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: 18 Pro Max
+codenames: [madrid]
+aliases: [2611FPNFAG, 2611FPNFAR, M154FF]
+released: 2026
+soc: Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: 18 Pro
+codenames: [hongkong]
+aliases: [2609BPN61G, 2609BPN61I, M610BB]
+released: 2026
+soc: Qualcomm Snapdragon 8 Elite Gen 6
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: unknown
