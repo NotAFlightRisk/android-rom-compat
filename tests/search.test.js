@@ -209,6 +209,28 @@ test("a phone's whole name or alias finds it first, with or without 4G or 5G on 
   assert.equal(first('s21'), 'Samsung Galaxy S21 5G (Exynos)');
 });
 
+test('LTE on the end means 4G, but a name that says LTE comes first', () => {
+  const phones = prepare({
+    roms: [],
+    brands: [{ key: 'samsung', name: 'Samsung' }],
+    features: [],
+    devices: [
+      device('Samsung Galaxy S9', { hardware: ['cellular'] }),
+      device('Samsung Galaxy Tab S9 (LTE/5G)', { hardware: ['5g', 'cellular'] }),
+      device('Samsung Galaxy S5 (International 3G)', { hardware: ['cellular'] }),
+      device('Samsung Galaxy S5 LTE (G900F)', { hardware: ['cellular'] }),
+      device('Samsung Galaxy A20s', { hardware: ['cellular'] }),
+      device('Samsung Galaxy S20 (4G/5G)', { brand: 'samsung', hardware: ['5g', 'cellular'] }),
+      device('Samsung Galaxy S23', { hardware: ['5g', 'cellular'] }),
+    ],
+  });
+  const first = (query) => search(phones, query).devices[0]?.name;
+  assert.equal(first('galaxy s9 lte'), 'Samsung Galaxy S9');
+  assert.equal(first('galaxy s5 lte'), 'Samsung Galaxy S5 LTE (G900F)');
+  assert.equal(first('galaxy s20 lte'), 'Samsung Galaxy S20 (4G/5G)');
+  assert.equal(first('galaxy s23 lte'), 'Samsung Galaxy S23');
+});
+
 test('a phone name that happens to hold one of those words still counts', () => {
   assert.deepEqual(names('samsung a52'), ['Samsung Galaxy A52 4G']);
   assert.deepEqual(names('poco x3 pro'), ['Xiaomi POCO X3 Pro']);
