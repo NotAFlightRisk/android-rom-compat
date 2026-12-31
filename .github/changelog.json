@@ -1,6 +1,10 @@
 {
-  "commit": "2904e3b19b5739ae999228e47e3e6bebf0407a9b",
+  "commit": "7e0704b81789b5e6db6ba7326a63a0a964df19cb",
   "entries": [
+    {"date":"2026-12-31","commit":"7e0704b","pr":396,"type":"device","id":"xiaomi/hongkong","name":"18 Pro","kind":"added"},
+    {"date":"2026-12-31","commit":"7e0704b","pr":396,"type":"device","id":"xiaomi/madrid","name":"18 Pro Max","kind":"added"},
+    {"date":"2026-12-31","commit":"7e0704b","pr":396,"type":"device","id":"xiaomi/ruyi","name":"MIX Flip","kind":"added"},
+    {"date":"2026-12-31","commit":"7e0704b","pr":396,"type":"device","id":"xiaomi/star","name":"Mi 11 Ultra","kind":"added"},
     {"date":"2026-12-31","commit":"2904e3b","pr":395,"type":"support","id":"xiaomi/elish","rom":"lineageos","kind":"updated","fields":["features.fingerprint"]},
     {"date":"2026-12-31","commit":"f7336a5","pr":394,"type":"device","id":"bq/tenshi","name":"Aquaris U Plus","kind":"updated","fields":["hardware"]},
     {"date":"2026-12-31","commit":"f7336a5","pr":394,"type":"device","id":"huawei/anne","name":"P20 Lite","kind":"updated","fields":["hardware"]},
