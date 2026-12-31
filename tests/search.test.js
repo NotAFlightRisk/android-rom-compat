@@ -79,7 +79,7 @@ test('codenames and model numbers find their phone, however they are typed', () 
   for (const query of ['lynx', 'pixel7a', 'Pixel 7A']) {
     assert.equal(names(query)[0], 'Google Pixel 7a');
   }
-  for (const query of ['SM-G991B', 'SM-G991B/DS', 'smg991b', 'g991b']) {
+  for (const query of ['SM-G991B', 'SM-G991B/DS', 'SM-G991B/DSM', 'smg991b', 'g991b']) {
     assert.deepEqual(names(query), ['Samsung Galaxy S21']);
   }
 });
@@ -89,6 +89,38 @@ test('a model number still finds its phone with the brand or name in front', () 
     assert.deepEqual(names(query), ['Samsung Galaxy S21']);
   }
   assert.deepEqual(names('pixel SM-G991B'), []);
+});
+
+test('5G, a model number or the brand around a name still finds the right phone', () => {
+  const phones = prepare({
+    roms: [],
+    brands: [
+      { key: 'samsung', name: 'Samsung' },
+      { key: 'xiaomi', name: 'Xiaomi' },
+    ],
+    features: [],
+    devices: [
+      device('Samsung Galaxy S III'),
+      device('Samsung Galaxy A12', { codenames: ['a12'], aliases: ['SM-A125F'] }),
+      device('Samsung Galaxy A18 (Exynos)', { codenames: ['a18'], aliases: ['SM-A185F'] }),
+      device('Samsung Galaxy A18 (Helio)', { codenames: ['a18m'], aliases: ['SM-A185G'] }),
+      device('Samsung Galaxy A26 5G (Exynos 1280)', { hardware: ['5g', 'cellular'] }),
+      device('Xiaomi Poco X2', {
+        brand: 'xiaomi',
+        aliases: ['Redmi K30'],
+        hardware: ['cellular'],
+      }),
+      device('Xiaomi Redmi K30 5G', { brand: 'xiaomi', hardware: ['5g', 'cellular'] }),
+    ],
+  });
+  const found = (query) => search(phones, query).devices.map(({ name }) => name);
+  assert.equal(found('galaxy a12 5g')[0], 'Samsung Galaxy A12');
+  assert.equal(found('galaxy a18 5g').length, 2);
+  assert.deepEqual(found('a185g'), ['Samsung Galaxy A18 (Helio)']);
+  assert.deepEqual(found('Samsung Galaxy A12 SM-A125F/DS'), ['Samsung Galaxy A12']);
+  assert.equal(found('xiaomi redmi k30 4g')[0], 'Xiaomi Poco X2');
+  assert.deepEqual(found('galaxy s3'), ['Samsung Galaxy S III']);
+  assert.deepEqual(found('galaxy s iii'), ['Samsung Galaxy S III']);
 });
 
 test('a ROM or feature in the query keeps only the phones where it fits', () => {
@@ -223,10 +255,14 @@ test('LTE on the end means 4G, but a name that says LTE comes first', () => {
       device('Samsung Galaxy S20 (4G/5G)', { brand: 'samsung', hardware: ['5g', 'cellular'] }),
       device('Samsung Galaxy A23', { hardware: ['cellular'] }),
       device('Samsung Galaxy S23', { hardware: ['5g', 'cellular'] }),
+      device('Motorola moto z', { hardware: ['cellular'], ended: true }),
+      device('Motorola moto z2 force', { aliases: ['moto z (2018)'], hardware: ['cellular'] }),
     ],
   });
   const first = (query) => search(phones, query).devices[0]?.name;
+  assert.equal(first('motorola moto z lte'), 'Motorola moto z');
   assert.equal(first('galaxy s9 lte'), 'Samsung Galaxy S9');
+  assert.equal(first('galaxy s9 4g lte'), 'Samsung Galaxy S9');
   assert.equal(first('galaxy s5 lte'), 'Samsung Galaxy S5 LTE (G900F)');
   assert.equal(first('galaxy s20 lte'), 'Samsung Galaxy S20 (4G/5G)');
   assert.equal(first('galaxy s23 lte'), 'Samsung Galaxy S23');
