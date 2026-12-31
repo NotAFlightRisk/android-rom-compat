@@ -4,7 +4,7 @@ codenames: [oscarc]
 aliases: [RMX3478]
 released: 2022
 soc: Qualcomm SM6375 Snapdragon 695
-hardware: [5g, cellular, fingerprint, nfc]
+hardware: [5g, cellular, fingerprint]
 bootloader:
   unlock: no
   notes: No official way to unlock it, so installing a ROM means an unofficial method, at your own risk.

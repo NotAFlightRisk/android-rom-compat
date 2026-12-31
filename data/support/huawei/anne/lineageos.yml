@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  nfc: { status: working, inferred: true, note: "Only the ANE-LX1 has NFC", android: 9, checked: 2026-12-31, source: https://media.dustin.eu/media/d200001002286301/p20-lite-quickstartguide.pdf#page=2 }

@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  nfc: { status: working, inferred: true, note: "Only the FIG-LX1 has NFC", android: 9, checked: 2026-12-31, source: https://imei.org/phone-model-lookup/huawei-p-smart_2958 }
