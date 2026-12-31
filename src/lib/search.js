@@ -166,6 +166,7 @@ export function readQuery(query, { roms, features, vocabulary }) {
 function fit(word, { words, otherWords, joins, otherJoins, codes, network }) {
   if (codes.includes(word)) return 6;
   if (words.includes(word) || joins.includes(word) || word === network) return 4;
+  if (word === 'lte' && (network === '4g' || words.includes('4g'))) return 3;
   if (otherWords.includes(word) || otherJoins.includes(word)) return 3;
   if (words.some((own) => own.startsWith(word))) return 2;
   if (otherWords.some((own) => own.startsWith(word))) return 1;
@@ -195,7 +196,10 @@ function score(words, device) {
   if ([...wholes, ...codes].includes(whole)) return 100;
   if (wholes.some((name) => name + network === whole || name === whole + network)) return 99;
   const fits = words.map((word) => fit(word, device));
-  const ending = endings.some((name) => name === whole || name + network === whole);
+  const with4g = whole.replace(/lte$/, '4g');
+  const ending =
+    wholes.includes(with4g + network) ||
+    endings.some((name) => name === whole || name + network === with4g);
   if (fits.every(Boolean)) return total(fits) + (ending ? 50 : 0);
   const run = codeRun(words, device.codes);
   if (run) {
@@ -237,7 +241,7 @@ const ranking = (a, b) =>
   (b.device.released ?? 0) - (a.device.released ?? 0);
 
 const filler = new Set(
-  wordsOf(`4g 5g a an any best can custom do does for get i install is it model my name need number of on rom
+  wordsOf(`4g 5g a an any best can custom do does for get i install is it lte model my name need number of on rom
     roms run runs software support supports that the there to what which will with work works`),
 );
 
