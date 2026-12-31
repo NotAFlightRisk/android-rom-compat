@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  nfc: { status: working, inferred: true, note: "The Le Pro3 Elite (LEX722) doesn't have NFC", android: 11, checked: 2026-12-31, source: https://devicebeast.com/phones/le-pro3-elite }
