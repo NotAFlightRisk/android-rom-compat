@@ -1,6 +1,8 @@
 {
-  "commit": "f786bdc5232933cfd129ddf6a6235a5c4108a650",
+  "commit": "6ab7594c20ccda0d4b8540fe0915b6e59beb8b39",
   "entries": [
+    {"date":"2027-01-01","commit":"6ab7594","pr":401,"type":"support","id":"motorola/ellis","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2027-01-01","commit":"6ab7594","pr":401,"type":"support","id":"oneplus/infiniti","rom":"crdroid","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-31","commit":"f786bdc","pr":399,"type":"device","id":"samsung/a10","name":"Galaxy A10","kind":"updated","fields":["aliases"]},
     {"date":"2026-12-31","commit":"f786bdc","pr":399,"type":"device","id":"samsung/a18","name":"Galaxy A18 (Exynos)","kind":"updated","fields":["name","slug"]},
     {"date":"2026-12-31","commit":"f786bdc","pr":399,"type":"device","id":"samsung/a18m","name":"Galaxy A18 (Helio)","kind":"added"},
