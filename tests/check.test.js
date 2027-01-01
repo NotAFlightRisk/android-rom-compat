@@ -99,6 +99,19 @@ test('builds from the future are caught', () => {
   expectProblem(/devices\.acme\/comet\.latest\.date: can't be in the future/);
 });
 
+test('hand-written build and checked dates from the future are caught', () => {
+  const data = loadData('tests/fixtures/good');
+  const support = data.support.find((entry) => entry.file.endsWith('/handmadeos.yml'));
+  support.data.latest = { version: '9.9', date: '2999-01-01' };
+  support.data.features = {
+    volte: { status: 'working', checked: '2999-03-01', source: 'tested' },
+  };
+  assert.deepEqual(
+    check(data).map(({ path, message }) => `${path}: ${message}`),
+    ["latest.date: can't be in the future", "features.volte.checked: can't be in the future"],
+  );
+});
+
 test('reports dataset files with the wrong YAML extension', () => {
   expectProblem(/devices\/acme\/ignored\.yaml data files must end in \.yml/);
 });

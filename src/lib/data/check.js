@@ -151,7 +151,9 @@ export function check(data) {
         report(file, path, `"${key}" isn't a feature in data/features.yml`);
         continue;
       }
-      const { value, note, variant } = cellValue(raw);
+      const { value, note, variant, checked } = cellValue(raw);
+      if (typeof checked === 'string' && checked > today)
+        report(file, `${path}.checked`, "can't be in the future");
       if (variant && !rom?.variants?.some((known) => known.key === variant)) {
         report(file, `${path}.variant`, `there's no "${variant}" build listed for this ROM`);
       }
@@ -219,6 +221,7 @@ export function check(data) {
     if (!validate('support', entry) && !isObject(entry.data)) continue;
 
     const { features: cells, ...facts } = entry.data;
+    if (facts.latest?.date > today) report(file, 'latest.date', "can't be in the future");
     if (documented.has(`${device}:${romKey}`)) {
       for (const field of Object.keys(facts)) {
         report(file, field, `comes from data/upstream/${romKey}.yml, so only features go here`);
