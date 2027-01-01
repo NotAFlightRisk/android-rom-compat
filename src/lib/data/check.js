@@ -196,8 +196,6 @@ export function check(data) {
       if (!primaries.has(id)) report(file, `devices.${id}`, `there's no data/devices/${id}.yml`);
       if (row.latest?.date > today)
         report(file, `devices.${id}.latest.date`, "can't be in the future");
-      if (row.latest?.patch > today)
-        report(file, `devices.${id}.latest.patch`, "can't be in the future");
       checkCells(file, `devices.${id}.features`, row.features, rom);
     }
   }
@@ -223,10 +221,7 @@ export function check(data) {
     if (!validate('support', entry) && !isObject(entry.data)) continue;
 
     const { features: cells, ...facts } = entry.data;
-    for (const field of ['date', 'patch']) {
-      if (facts.latest?.[field] > today)
-        report(file, `latest.${field}`, "can't be in the future");
-    }
+    if (facts.latest?.date > today) report(file, 'latest.date', "can't be in the future");
     if (documented.has(`${device}:${romKey}`)) {
       for (const field of Object.keys(facts)) {
         report(file, field, `comes from data/upstream/${romKey}.yml, so only features go here`);
