@@ -1,10 +1,20 @@
-import { BROWSER_UA, androidOf, fetchMetadata, fetchText, mapLimit, patchOf } from '../fetch.js';
+import {
+  BROWSER_UA,
+  androidOf,
+  fetchJson,
+  fetchMetadata,
+  fetchText,
+  mapLimit,
+  patchOf,
+} from '../fetch.js';
 import { fromRules, officialBuilds, wikiTexts } from '../lineage.js';
-import { upsertDevice, withoutBrand } from '../store.js';
+import { brandsOf, upsertDevice, withoutBrand } from '../store.js';
 
 const SOURCE = 'https://iode.tech/iodeos-official-supported-devices/';
 const INSTALL = 'https://iode.tech/installation/';
 const OTA = 'https://ota.iode.tech';
+const NEWS = 'https://gitlab.iode.tech/ota/news/-/raw/dev/posts.json';
+const RECENT = 90 * 24 * 60 * 60 * 1000;
 
 const columns = {
   brand: /^brand$/i,
@@ -156,11 +166,53 @@ async function fetchLatest(feed) {
   return major && major !== feed.major ? ((await fetchBuild({ ...feed, major })) ?? build) : build;
 }
 
+/** Codenames the changelog has had an update for lately that the table doesn't list yet */
+export function unlisted(posts, entries, now = Date.now()) {
+  const listed = new Set(entries.map(({ device }) => device.codenames[0]));
+  const codenames = posts
+    .filter(({ category, date }) => category === 'update' && now - Date.parse(date) < RECENT)
+    .flatMap(({ device }) => device);
+  return [...new Set(codenames)].filter((codename) => !listed.has(codename.toLowerCase()));
+}
+
+/** A phone's feed from the newest version it has a release build on */
+async function newestFeed(codename, majors) {
+  for (const major of majors) {
+    const feed = { codename, major };
+    if (await fetchBuild(feed)) return feed;
+  }
+}
+
+/** Entries for the phones only the changelog names, as long as we have a page for them */
+async function fetchUnlisted(entries) {
+  const posts = await fetchJson(NEWS);
+  const majors = [...new Set(entries.flatMap(({ feed }) => feed?.major ?? []))];
+  majors.sort((a, b) => b - a);
+  const found = [];
+  const unplaced = [];
+  for (const codename of unlisted(posts, entries)) {
+    const lower = codename.toLowerCase();
+    const brands = brandsOf(lower);
+    const feed = brands.length === 1 && (await newestFeed(codename, majors));
+    if (feed) {
+      found.push({
+        brand: brands[0],
+        device: { name: lower, codenames: [lower] },
+        row: { status: 'active', relock: 'unknown', source: feedUrls(feed)[0], install: INSTALL },
+        feed,
+      });
+    } else unplaced.push(codename);
+  }
+  return { found, unplaced };
+}
+
 export default async function iodeos({ previous }) {
   const html = await fetchText(SOURCE, { headers: { 'user-agent': BROWSER_UA } });
-  const entries = parseTable(html);
+  const table = parseTable(html);
+  const extra = await fetchUnlisted(table);
+  const entries = [...table, ...extra.found];
   const androidOfMajor = Object.fromEntries(
-    entries.map(({ row, feed }) => [feed?.major, row.android]),
+    table.map(({ row, feed }) => [feed?.major, row.android]),
   );
   const found = entries.flatMap(({ brand, device, row, feed }) => {
     const key = upsertDevice(brand, device);
@@ -194,6 +246,11 @@ export default async function iodeos({ previous }) {
     };
   });
 
-  const note = failures.length && `OTA feed failed ${failures.length} times (${failures[0]})`;
+  const note = [
+    failures.length && `OTA feed failed ${failures.length} times (${failures[0]})`,
+    extra.unplaced.length && `no page or build for ${extra.unplaced.join(', ')}`,
+  ]
+    .filter(Boolean)
+    .join('; ');
   return { devices, ...(note && { note }) };
 }

@@ -78,6 +78,17 @@ devices:
       volte: working
       vowifi: working
       5g: working
+  google/blazer:
+    status: active
+    relock: unknown
+    android: 17
+    latest: { version: "8.1", date: 2027-01-01, patch: 2026-12-01 }
+    source: https://ota.iode.tech/v8-release/blazer.json
+    install: https://iode.tech/installation/
+    features:
+      fingerprint: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it on phones that came with Android 6 or later", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#fingerprint-sensor }
+      nfc: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#nfc }
+      bluetooth_audio: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did, though aptX isn't guaranteed", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#audio }
   google/bluejay:
     status: active
     android: 17
@@ -106,6 +117,17 @@ devices:
       esim: { status: broken, inferred: true, note: "Comes from LineageOS, which can't add or switch eSIMs on this phone", source: https://wiki.lineageos.org/devices/blueline/ }
       volte: working
       vowifi: working
+  google/bramble:
+    status: active
+    relock: unknown
+    android: 17
+    latest: { version: "8.1", date: 2027-01-01, patch: 2026-12-01 }
+    source: https://ota.iode.tech/v8-release/bramble.json
+    install: https://iode.tech/installation/
+    features:
+      fingerprint: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it on phones that came with Android 6 or later", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#fingerprint-sensor }
+      nfc: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#nfc }
+      bluetooth_audio: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did, though aptX isn't guaranteed", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#audio }
   google/caiman:
     status: active
     android: 17
@@ -147,6 +169,17 @@ devices:
       bluetooth_audio: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did, though aptX isn't guaranteed", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#audio }
       volte: working
       vowifi: working
+  google/frankel:
+    status: active
+    relock: unknown
+    android: 17
+    latest: { version: "8.1", date: 2027-01-01, patch: 2026-12-01 }
+    source: https://ota.iode.tech/v8-release/frankel.json
+    install: https://iode.tech/installation/
+    features:
+      fingerprint: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it on phones that came with Android 6 or later", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#fingerprint-sensor }
+      nfc: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#nfc }
+      bluetooth_audio: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did, though aptX isn't guaranteed", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#audio }
   google/husky:
     status: active
     android: 17
@@ -189,6 +222,17 @@ devices:
       volte: working
       vowifi: working
       5g: working
+  google/mustang:
+    status: active
+    relock: unknown
+    android: 17
+    latest: { version: "8.1", date: 2027-01-01, patch: 2026-12-01 }
+    source: https://ota.iode.tech/v8-release/mustang.json
+    install: https://iode.tech/installation/
+    features:
+      fingerprint: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it on phones that came with Android 6 or later", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#fingerprint-sensor }
+      nfc: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#nfc }
+      bluetooth_audio: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did, though aptX isn't guaranteed", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#audio }
   google/oriole:
     status: active
     android: 17
@@ -259,6 +303,17 @@ devices:
       volte: working
       vowifi: working
       5g: working
+  google/stallion:
+    status: active
+    relock: unknown
+    android: 17
+    latest: { version: "8.1", date: 2027-01-01, patch: 2026-12-01 }
+    source: https://ota.iode.tech/v8-release/stallion.json
+    install: https://iode.tech/installation/
+    features:
+      fingerprint: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it on phones that came with Android 6 or later", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#fingerprint-sensor }
+      nfc: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#nfc }
+      bluetooth_audio: { status: working, inferred: true, note: "Comes from LineageOS, which has to support it wherever stock did, though aptX isn't guaranteed", source: https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#audio }
   google/sunfish:
     status: active
     android: 17
@@ -765,6 +820,13 @@ devices:
     features:
       volte: { status: broken, note: iodéOS lists VoLTE and VoWiFi as not working here }
       vowifi: { status: broken, note: iodéOS lists VoLTE and VoWiFi as not working here }
+  volla/ansuz:
+    status: active
+    relock: unknown
+    android: 17
+    latest: { version: "8.1", date: 2027-01-01, patch: 2026-12-01 }
+    source: https://ota.iode.tech/v8-release/ansuz.json
+    install: https://iode.tech/installation/
   xiaomi/apollon:
     status: active
     android: 17
