@@ -1,6 +1,14 @@
 {
-  "commit": "abb153f753cc8fce2292864c378bb1528bcf554b",
+  "commit": "1900fda9563b0c6c7cae1fecf4b781f20068b6be",
   "entries": [
+    {"date":"2027-01-02","commit":"1900fda","pr":406,"type":"support","id":"motorola/kiev","rom":"lineageos","kind":"updated","fields":["features.volte","features.5g"]},
+    {"date":"2027-01-02","commit":"1900fda","pr":406,"type":"support","id":"motorola/manaus","rom":"lineageos","kind":"updated","fields":["features.volte","features.5g"]},
+    {"date":"2027-01-02","commit":"1900fda","pr":406,"type":"support","id":"motorola/nairo","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2027-01-02","commit":"1900fda","pr":406,"type":"support","id":"motorola/racer","rom":"lineageos","kind":"updated","fields":["features.volte","features.5g","features.fingerprint"]},
+    {"date":"2027-01-02","commit":"1900fda","pr":406,"type":"support","id":"motorola/rav","rom":"pixelos","kind":"updated","fields":["features.fingerprint"]},
+    {"date":"2027-01-02","commit":"1900fda","pr":406,"type":"support","id":"motorola/smith","rom":"lineageos","kind":"updated","fields":["features.volte","features.5g"]},
+    {"date":"2027-01-02","commit":"1900fda","pr":406,"type":"support","id":"realme/balese","rom":"pixelos","kind":"updated","fields":["features.5g","features.fingerprint"]},
+    {"date":"2027-01-02","commit":"1900fda","pr":406,"type":"support","id":"xiaomi/duchamp","rom":"lineageos","kind":"updated","fields":["features.volte","features.5g"]},
     {"date":"2027-01-02","commit":"abb153f","pr":405,"type":"device","id":"volla/ansuz","name":"Phone Plinius","kind":"added"},
     {"date":"2027-01-02","commit":"abb153f","pr":405,"type":"support","id":"google/blazer","rom":"iodeos","kind":"added"},
     {"date":"2027-01-02","commit":"abb153f","pr":405,"type":"support","id":"google/bramble","rom":"iodeos","kind":"added"},
