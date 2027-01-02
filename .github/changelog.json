@@ -1,6 +1,14 @@
 {
-  "commit": "6ab7594c20ccda0d4b8540fe0915b6e59beb8b39",
+  "commit": "fef5174e59cfc304da717a113bd2884f2d3d3c2d",
   "entries": [
+    {"date":"2027-01-02","commit":"fef5174","pr":403,"type":"device","id":"motorola/ali","name":"moto g6","kind":"updated","fields":["name"]},
+    {"date":"2027-01-02","commit":"fef5174","pr":403,"type":"device","id":"motorola/cypfq","name":"moto g51 5G","kind":"updated","fields":["name","aliases"]},
+    {"date":"2027-01-02","commit":"fef5174","pr":403,"type":"device","id":"motorola/hanoip","name":"moto g60/g40 fusion","kind":"updated","fields":["name","aliases","slug"]},
+    {"date":"2027-01-02","commit":"fef5174","pr":403,"type":"device","id":"motorola/penang","name":"moto g53 5G","kind":"updated","fields":["name","aliases"]},
+    {"date":"2027-01-02","commit":"fef5174","pr":403,"type":"device","id":"motorola/potter","name":"moto g5 plus","kind":"updated","fields":["name"]},
+    {"date":"2027-01-02","commit":"fef5174","pr":403,"type":"device","id":"motorola/sanders","name":"moto g5s plus","kind":"updated","fields":["name"]},
+    {"date":"2027-01-02","commit":"fef5174","pr":403,"type":"device","id":"retroid-pocket/rpduoliteplus","name":"Retroid Pocket Duo Lite Plus","kind":"added"},
+    {"date":"2027-01-02","commit":"fef5174","pr":403,"type":"support","id":"oneplus/infiniti","rom":"lineageos","kind":"updated","fields":["features.esim"]},
     {"date":"2027-01-01","commit":"6ab7594","pr":401,"type":"support","id":"motorola/ellis","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2027-01-01","commit":"6ab7594","pr":401,"type":"support","id":"oneplus/infiniti","rom":"crdroid","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-31","commit":"f786bdc","pr":399,"type":"device","id":"samsung/a10","name":"Galaxy A10","kind":"updated","fields":["aliases"]},
