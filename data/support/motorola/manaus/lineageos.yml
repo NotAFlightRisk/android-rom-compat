@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../schema/support.json
+features:
+  volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20270101', checked: 2027-01-01, source: https://github.com/LineageOS/android_device_motorola_mt6879-common/blob/e3fce7a58e99d46413f330d4ceb6c9841113fa74/proprietary-files.txt#L560 }
+  5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '24.0-20270101', checked: 2027-01-01, source: https://github.com/LineageOS/android_device_motorola_mt6879-common/blob/e3fce7a58e99d46413f330d4ceb6c9841113fa74/vendor.prop#L247 }
