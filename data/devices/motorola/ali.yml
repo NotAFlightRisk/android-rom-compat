@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../../schema/device.json
-name: Moto G6
+name: moto g6
 codenames: [ali]
 released: 2018
 soc: Qualcomm SDM450 Snapdragon 450

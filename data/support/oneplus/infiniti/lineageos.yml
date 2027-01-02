@@ -2,3 +2,4 @@
 features:
   volte: { status: working, inferred: true, note: "Ships the phone's own IMS, so it should work if your carrier supports it", android: 17, build: '24.0-20261014', checked: 2026-10-14, source: https://github.com/LineageOS/android_device_oneplus_sm8850-common/blob/b4ec1bdd43433bd953910f59b296773a0a0e67a3/proprietary-files-phone.txt#L274 }
   5g: { status: working, inferred: true, note: "On by default, so it should work if your carrier supports it on this phone", android: 17, build: '24.0-20261223', checked: 2026-12-23, source: https://github.com/LineageOS/android_device_oneplus_sm8850-common/blob/8ee2e5e4b090abf496ef36194dd1df3498ff6cc2/properties/vendor.prop#L234 }
+  esim: { status: working, note: "On builds before 30 December 2026, restart the phone after turning eSIMs on", android: 17, build: '24.0-20261230', checked: 2027-01-01, source: https://github.com/LineageOS/issues/issues/1319#issuecomment-8272714097 }
