@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schema/device.json
+name: Phone Plinius
+codenames: [ansuz]
+released: 2026
+soc: MediaTek Dimensity 7300
+hardware: [5g, cellular, esim, fingerprint, nfc]
+bootloader:
+  unlock: yes
+  source: https://community.iode.tech/t/installing-iodeos-on-volla-phone-plinius-currently-running-volla-os/9130/2

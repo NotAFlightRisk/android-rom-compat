@@ -1,7 +1,13 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { feedUrls, latestBuild, metadataOf, parseTable } from '../../scripts/import/sources/iodeos.js';
+import {
+  feedUrls,
+  latestBuild,
+  metadataOf,
+  parseTable,
+  unlisted,
+} from '../../scripts/import/sources/iodeos.js';
 
 const html = readFileSync('tests/fixtures/feeds/iodeos.html', 'utf8');
 const feed = (name) => readFileSync(`tests/fixtures/feeds/iodeos-ota-${name}.json`, 'utf8');
@@ -93,4 +99,14 @@ test('old style feeds give the version and date from the file name', () => {
   assert.deepEqual(latestBuild(feed('poplar')), expected);
   assert.deepEqual(latestBuild(JSON.stringify({ response: [older, build] })), expected);
   assert.equal(latestBuild('{ "response": [] }'), undefined);
+});
+
+test('phones only in recent updates are picked out of the changelog', () => {
+  const posts = [
+    { category: 'update', date: '2026-06-01T11:00:00.000Z', device: ['oldphone'] },
+    { category: 'news', date: '2027-01-01T11:00:00.000Z', device: ['newsonly'] },
+    { category: 'update', date: '2026-12-04T11:00:00.000Z', device: ['frankel', 'Hawao'] },
+    { category: 'update', date: '2027-01-01T11:00:00.000Z', device: ['tegu', 'frankel', 'FP9'] },
+  ];
+  assert.deepEqual(unlisted(posts, entries, Date.parse('2027-01-02')), ['frankel', 'FP9']);
 });
