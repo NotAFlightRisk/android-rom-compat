@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../schema/device.json
-name: Moto G53 5G
+name: moto g53 5G
 codenames: [penang]
-aliases: [G53j 5G, G53s 5G, G53y 5G]
+aliases: [moto g53, moto g53j 5G, moto g53s 5G, moto g53y 5G, XT2335-1, XT2335-2, XT2335-3, XT2335-4, XT2335-5, XT2335-6]
 released: 2022
 soc: Qualcomm SM4350-AC Snapdragon 480+
 hardware: [5g, cellular, esim, fingerprint, nfc]

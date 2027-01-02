@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../../schema/device.json
-name: Moto G5 Plus
+name: moto g5 plus
 codenames: [potter]
 released: 2017
 soc: Qualcomm MSM8953 Snapdragon 625

@@ -1,7 +1,8 @@
 # yaml-language-server: $schema=../../../schema/device.json
-name: Moto G60/G40F
+name: moto g60/g40 fusion
+slug: moto-g60-g40f
 codenames: [hanoip]
-aliases: [Moto G60, Moto G40 Fusion, XT2147-1]
+aliases: [moto g60, moto g40 fusion, XT2147-1]
 released: 2021
 soc: Qualcomm SM7150-AC Snapdragon 732G
 hardware: [cellular, fingerprint, nfc]
