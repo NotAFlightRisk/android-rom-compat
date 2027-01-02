@@ -1,6 +1,13 @@
 {
-  "commit": "c7a9d55e3475ba07795789b7bc4028ff2e57e1c4",
+  "commit": "abb153f753cc8fce2292864c378bb1528bcf554b",
   "entries": [
+    {"date":"2027-01-02","commit":"abb153f","pr":405,"type":"device","id":"volla/ansuz","name":"Phone Plinius","kind":"added"},
+    {"date":"2027-01-02","commit":"abb153f","pr":405,"type":"support","id":"google/blazer","rom":"iodeos","kind":"added"},
+    {"date":"2027-01-02","commit":"abb153f","pr":405,"type":"support","id":"google/bramble","rom":"iodeos","kind":"added"},
+    {"date":"2027-01-02","commit":"abb153f","pr":405,"type":"support","id":"google/frankel","rom":"iodeos","kind":"added"},
+    {"date":"2027-01-02","commit":"abb153f","pr":405,"type":"support","id":"google/mustang","rom":"iodeos","kind":"added"},
+    {"date":"2027-01-02","commit":"abb153f","pr":405,"type":"support","id":"google/stallion","rom":"iodeos","kind":"added"},
+    {"date":"2027-01-02","commit":"abb153f","pr":405,"type":"support","id":"volla/ansuz","rom":"iodeos","kind":"added"},
     {"date":"2027-01-02","commit":"c7a9d55","pr":404,"type":"device","id":"motorola/penang","name":"moto g53 5G","kind":"updated","fields":["aliases"]},
     {"date":"2027-01-02","commit":"c7a9d55","pr":404,"type":"device","id":"motorola/smith","name":"razr 5G","kind":"updated","fields":["aliases"]},
     {"date":"2027-01-02","commit":"c7a9d55","pr":404,"type":"support","id":"daylight/jagar","rom":"lineageos","kind":"updated","fields":["maintainer"]},
